@@ -38,7 +38,7 @@ the single highest-value follow-up task** — see `docs/06-backfill-plan.md`.
 ```
 .
 ├── README.md                      ← you are here
-├── docs/
+├── docs/                          THE METHOD (read in order the first time)
 │   ├── 01-methodology.md          End-to-end process, start to finish
 │   ├── 02-research-prompt.md      The exact research brief to run per country
 │   ├── 03-sheet-reference.md      Exact rows, columns, titles, dropdown values
@@ -48,17 +48,41 @@ the single highest-value follow-up task** — see `docs/06-backfill-plan.md`.
 │   ├── 07-source-link-highlighting.md  Optional "jump-to-text" source links
 │   ├── 08-verification.md         What to check before calling a country done
 │   └── SKILL-reference.md         Deep reference (full workbook context)
+├── moe/                           THE MULTI-AGENT UPGRADE (optional, higher accuracy)
+│   ├── 00-architecture.md         Expert roster, routing, the cross-check gate
+│   ├── agents/                    8 ready-to-paste agent role briefs
+│   └── demo/                      A real run — incl. errors the gate caught
 ├── templates/
 │   └── research-output-template.md     Shape every research file to this
 ├── examples/
 │   ├── research_ethiopia_uganda.md     Real research outputs — copy the bar
 │   ├── research_mauritius_tanzania.md
-│   └── research_namibia.md
+│   └── research_namibia.md             (cross-check audited; corrections applied)
 └── CHECKLIST.md                   Per-country tick-list (print this)
 ```
 
-Read the docs in numeric order the first time. After that, `CHECKLIST.md` plus
+Read `docs/` in numeric order the first time. After that, `CHECKLIST.md` plus
 `docs/03-sheet-reference.md` are all you need per country.
+
+---
+
+## Two ways to run this
+
+**A. Solo / manual (baseline).** One person follows `docs/` start to finish.
+Fully sufficient — this is how Morocco→Tanzania were built.
+
+**B. Mixture-of-Experts (higher accuracy).** Split the work across specialist
+agents — two parallel domain researchers, then a **Cross-Check / Verification
+agent** that independently re-fetches every source and verdicts each row
+`PASS / FLAG / FAIL / UNVERIFIABLE` before anything reaches the sheet, then
+synthesis → entry → QA. See **[`moe/`](moe/)**.
+
+Why B exists: run against Namibia's already-"finished" research, the gate
+returned **24 PASS · 7 FLAG · 0 FAIL · 3 UNVERIFIABLE** and caught real errors
+(a wrong university enrolment and faculty count, an unsupported "52%" statistic,
+an over-stated institute headcount, a stale ranking) that ordinary review had
+missed. Those corrections are now applied in `examples/research_namibia.md`.
+Whichever mode you use, the data-quality rules in `docs/05` are identical.
 
 ---
 
@@ -67,11 +91,15 @@ Read the docs in numeric order the first time. After that, `CHECKLIST.md` plus
 1. **Pick the next country** from the Country Workplan tab (status ≠ Done).
 2. **Research it** → `docs/02-research-prompt.md`. Save output as
    `research_<country>.md` shaped like `templates/research-output-template.md`.
-3. **Create the tab**: duplicate the last country tab, rename it, clear the old
+   *(MoE mode: dispatch the two research experts in parallel — `moe/agents/`.)*
+3. **Cross-check the sources** → run the verification pass before entry.
+   *(MoE mode: `moe/agents/crosscheck-verification-expert.md`. Solo mode: at
+   minimum re-open every source URL and confirm it states the figure.)*
+4. **Create the tab**: duplicate the last country tab, rename it, clear the old
    data, overwrite the four titles → `docs/04-data-entry-pipeline.md`.
-4. **Fill Tables 1, 2, 3** using the row map in `docs/03-sheet-reference.md` and
-   the rules in `docs/05-data-quality-rules.md`.
-5. **Verify** → `docs/08-verification.md`, then set the country to **Done** in
+5. **Fill Tables 1, 2, 3** using the row map in `docs/03-sheet-reference.md` and
+   the rules in `docs/05-data-quality-rules.md`. Enter only what passed step 3.
+6. **Verify** → `docs/08-verification.md`, then set the country to **Done** in
    the Workplan tab.
 
 ---

@@ -8,6 +8,15 @@ One country, start to finish. Full detail behind each step is in `docs/`.
 - [ ] Unverifiable points left blank; "data gaps" list written
 - [ ] Cumulative (SCImago) vs annual labelled; dated figures flagged
 
+## Cross-check the sources (moe/ — the gate, do this BEFORE entry)
+- [ ] Every sourced row independently re-verified: URL resolves **and** the page
+      actually states the claim
+- [ ] Load-bearing figures (R&D %, funding totals, ecosystem rank) confirmed
+      against a second source
+- [ ] Each row verdicted `PASS / FLAG / FAIL / UNVERIFIABLE`
+- [ ] `FLAG` rows corrected or blanked; **no `FAIL` row enters the sheet**
+- [ ] Verdict report saved (if running the MoE pipeline)
+
 ## Create the tab (docs/04)
 - [ ] Duplicated the last country tab
 - [ ] Renamed the copy to the country (Cmd+A on the tab name, macOS)
