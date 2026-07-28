@@ -2,6 +2,14 @@
 
 Research date: July 2026. Blank cells = no reliable source found; deliberately left empty rather than estimated.
 
+> **Cross-check audited.** This file was audited by the MoE Cross-Check /
+> Verification Expert (see [`../moe/demo/namibia_crosscheck_report.md`](../moe/demo/namibia_crosscheck_report.md)):
+> **24 PASS · 7 FLAG · 0 FAIL · 3 UNVERIFIABLE** across 34 sourced rows — no dead
+> or fabricated URLs. The FLAGged rows have been **corrected or blanked below**
+> and are marked `[corrected after cross-check]`. Load-bearing figures (R&D %,
+> researchers/million, internet penetration, uranium share, JABU raise, Hyphen
+> value) were confirmed exactly against independent second sources.
+
 ---
 
 ## TABLE 1 — Ecosystem Snapshot Indicators
@@ -16,7 +24,7 @@ Research date: July 2026. Blank cells = no reliable source found; deliberately l
 | Citations / H-index | 174,103 citations; H-index 152 | Cumulative, Scopus data March 2026 | https://www.scimagojr.com/countrysearch.php?country=NA |
 | Number of research centers | | Several exist; no verified national count | |
 | Researchers per million inhabitants | 224.8 (2022) | Very low vs global norms | https://data.worldbank.org/indicator/SP.POP.SCIE.RD.P6?locations=NA |
-| University research focus areas | Green hydrogen, marine/fisheries, mining | UNAM NGHRI has 6 centres, 67 academics | https://www.unam.edu.na/nghri |
+| University research focus areas | Green hydrogen, marine/fisheries, mining | UNAM hosts NGHRI (hydrogen) and SANUMARC (marine) | https://www.unam.edu.na/nghri |
 | Number of patents | | No verified recent national filing count | |
 | Research commercialisation | NCRST runs IP rights & tech transfer unit | Nascent function | https://www.ncrst.na/what-we-do/rsti-coordination-support/intellectual-property-rights/ |
 
@@ -27,8 +35,8 @@ Research date: July 2026. Blank cells = no reliable source found; deliberately l
 | Annual STEM graduates | | No verified national figure | |
 | Annual PhD graduates | | No verified figure | |
 | Engineers and scientists | | No verified stock figure | |
-| DeepTech talent pool | NUST enrolment 17,546 (2024) | Four faculties incl. Engineering, Computing | https://en.wikipedia.org/wiki/Namibia_University_of_Science_and_Technology |
-| STEM enrolment trend | NUST reports 52% STEM enrolment increase | Institution-reported, 5-year window | https://en.wikipedia.org/wiki/Namibia_University_of_Science_and_Technology |
+| DeepTech talent pool | NUST ~10,500 students | Six faculties incl. Engineering, Computing `[corrected after cross-check]` | https://en.wikipedia.org/wiki/Namibia_University_of_Science_and_Technology |
+| STEM enrolment trend | | *Removed: "52% increase" not supported by the cited page* `[corrected after cross-check]` | |
 | Brain drain | | Widely cited but no verified figure | |
 | University clubs / student innovation | | Not verified | |
 | Gender balance | | No verified STEM gender split | |
@@ -51,7 +59,7 @@ Research date: July 2026. Blank cells = no reliable source found; deliberately l
 
 | Indicator | Finding | Note | Source |
 |---|---|---|---|
-| Number of startups tracked | 46 startups (2025 index) | Whole ecosystem, not deep tech only | https://www.startupblink.com/startup-ecosystem/namibia |
+| Number of startups tracked | 46 startups (2025 index) | Live page now shows 52; figures move — cite the dated report `[corrected after cross-check]` | https://www.startupblink.com/startup-ecosystem/namibia |
 | DeepTech startups / exits | | No verified deep tech count or exits | |
 | Notable startups | JABU, Lynkwise, FundRoof | B2B e-commerce and fintech lead | https://www.startupblink.com/top-startups/namibia |
 | Sectors of activity | Fintech, e-commerce/logistics, agritech, renewables | Little hard-science venture activity | https://www.startupblink.com/startup-ecosystem/namibia |
@@ -93,7 +101,7 @@ Research date: July 2026. Blank cells = no reliable source found; deliberately l
 
 | Indicator | Finding | Note | Source |
 |---|---|---|---|
-| StartupBlink global rank | #85 globally (2025), up 2 places | Best-ever ranking for Namibia | https://www.startupblink.com/startup-ecosystem/namibia |
+| StartupBlink global rank | #85 globally (2025 index), up 2 places | Pinned to 2025 report; live page now shows #94 `[corrected after cross-check]` | https://www.startupblink.com/startup-ecosystem/namibia |
 | Regional rank | 2nd in Southern Africa, after South Africa | Stable since 2024 | https://www.startupblink.com/startup-ecosystem/namibia |
 | Top city | Windhoek 512th globally, up 104 places | Strongest growth in Southern Africa | https://www.startupblink.com/startup-ecosystem/windhoek-na |
 | Ecosystem growth | +5.3% in 2025 | StartupBlink index measure | https://www.startupblink.com/startup-ecosystem/namibia |
@@ -118,14 +126,14 @@ Research date: July 2026. Blank cells = no reliable source found; deliberately l
 
 | Name | Type | Primary sector | Description | Website | Note |
 |---|---|---|---|---|---|
-| Namibia University of Science and Technology (NUST) | University | Engineering, computing | Namibia's dedicated science and technology university | https://www.nust.na/ | 17,546 enrolments (2024) |
+| Namibia University of Science and Technology (NUST) | University | Engineering, computing | Namibia's dedicated science and technology university | https://www.nust.na/ | ~10,500 students, six faculties `[corrected after cross-check]` |
 | University of Namibia (UNAM) | University | Multidisciplinary | Largest national university; hosts research institutes | https://www.unam.edu.na/ | Leads green hydrogen research institute |
 
 ### Research Institutes
 
 | Name | Type | Primary sector | Description | Website | Note |
 |---|---|---|---|---|---|
-| Namibia Green Hydrogen Research Institute (NGHRI) | University institute | Green hydrogen | National hub for hydrogen R&D and skills | https://www.unam.edu.na/nghri | 67 academics, 6 centres, 14 project areas |
+| Namibia Green Hydrogen Research Institute (NGHRI) | University institute | Green hydrogen | National hub for hydrogen R&D and skills | https://www.unam.edu.na/nghri | Cited page lists 4 named staff, 3 pilot projects `[corrected after cross-check]` |
 | SANUMARC — Sam Nujoma Marine and Coastal Resources Research Centre | University research centre | Marine, fisheries | Marine and coastal resources research centre | https://www.unam.edu.na/sam-nujoma-marine-and-coastal-resources-research-centre-sanumarc | Est. 2001; UNU-INRA operating unit |
 | H.E.S.S. — High Energy Stereoscopic System | International observatory | Astrophysics | Gamma-ray telescope array in Khomas Highland | https://www.mpi-hd.mpg.de/HESS/ | 230+ scientists, 41 institutes, 15 countries |
 
