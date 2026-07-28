@@ -21,6 +21,13 @@ starting — some may have been partially improved since.
 (Tunisia, Algeria, Somalia, Rwanda and everything from Morocco onward were built
 with the full pipeline and are the reference standard.)
 
+> **Fastest way to audit an existing country:** point the
+> [Cross-Check / Verification agent](../moe/agents/crosscheck-verification-expert.md)
+> at its research file or tab. It returns a per-row `PASS/FLAG/FAIL` report and a
+> prioritized must-fix list, which *is* your backfill work order. See
+> [`../moe/demo/namibia_crosscheck_report.md`](../moe/demo/namibia_crosscheck_report.md)
+> for what that output looks like.
+
 ## How to backfill one country
 
 Do **not** rebuild the tab from scratch — you'd lose good actor data. Instead:

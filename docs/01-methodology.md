@@ -70,6 +70,20 @@ Row/column map: `docs/03-sheet-reference.md`. Typing mechanics:
   maturity, strengths, gaps, most promising areas, ecosystem model,
   classification, what to investigate next.
 
+## Phase 3.5 — Cross-check the sources (the gate)
+
+**Do this before anything reaches the sheet.** Independently re-verify every
+sourced row: the URL must resolve *and* the page must actually state the claim.
+Second-source the load-bearing figures (R&D %, funding totals, ecosystem rank).
+Verdict each row `PASS / FLAG / FAIL / UNVERIFIABLE`; correct or blank the FLAGs,
+and never enter a FAIL.
+
+Running the **MoE pipeline** (`../moe/`) does this with a dedicated
+[Cross-Check / Verification agent](../moe/agents/crosscheck-verification-expert.md).
+It is worth it: on Namibia it caught a wrong university enrolment/faculty count,
+an unsupported "52%" statistic, an over-stated institute headcount and a stale
+ranking — in research that had already been treated as finished.
+
 ## Phase 4 — Verify and close out
 
 `docs/08-verification.md`. Screenshot each band, confirm the sector chips render,
@@ -79,5 +93,5 @@ Country Workplan tab.
 
 ## Phase 5 — Optional polish
 
-`docs/07-source-link-highlighting.md`: upgrade Table 1 source URLs so a click
+`07-source-link-highlighting.md`: upgrade Table 1 source URLs so a click
 jumps to and highlights the exact figure on the page. Nice-to-have, not required.

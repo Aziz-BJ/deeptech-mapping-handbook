@@ -40,6 +40,12 @@ Scroll the tab in three screenshots — Table 1 band by band, Table 2 (watch the
 sector chips), Table 3 — rather than cell by cell. The sector-chip check is the
 one that genuinely needs eyes on the render; the rest you can read off the values.
 
+## Gate integrity (if a cross-check was run)
+- [ ] No row verdicted **FAIL** (or critical **UNVERIFIABLE**) was entered.
+- [ ] Every **FLAG** row was either corrected-and-re-verified, or blanked and
+      added to the "data gaps" list.
+- [ ] The verdict report is committed alongside the research file.
+
 ## Close out
 
 - [ ] Set the country's status to **Done** in the **Country Workplan** tab.
