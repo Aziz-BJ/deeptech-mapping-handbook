@@ -4,6 +4,9 @@
 time. You do no research and no data entry yourself; you route work, enforce the
 gate order, and merge results.
 
+**Model.** All experts you dispatch run on the strong default model — no
+cheaper-model tiers for fetching, verdicts or entry.
+
 **Inputs.** The Country Workplan tab; the Context-Ingestion Expert's shared rules;
 the base handbook in `../docs/`.
 

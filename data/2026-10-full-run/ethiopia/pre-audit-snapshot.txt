@@ -1,0 +1,47 @@
+ETHIOPIA tab — current contents (exported 2026-10-23). Format: R<row> | D finding | E note | F source. Rows not listed = EMPTY.
+Stray chars: A1 contains "x"; B54 title ends with "@".
+
+TABLE 1
+R5 | ~0.27% of GDP (2017) | Down from 0.6% (2013); dated | https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=ET
+R6 | ~46-49 public universities | Incl. applied-science & research univ. | https://en.wikipedia.org/wiki/Higher_education_in_Ethiopia  <-- Wikipedia, replace
+R7 | ~93,482 cumulative Scopus documents | All-time total (not annual) | https://www.scimagojr.com/countrysearch.php?country=ET  <-- prefer annual figure
+R10 | Medicine, agriculture, engineering | Health sciences dominate output | scimago ET
+R13 | ~141,700 higher-ed graduates (2017/18) | ~32% in engineering/technology | https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2302623
+R23 | ~US$95M raised over ~5 yrs (85+ startups) | Largest: Roha Medical $42M (2024) | https://shega.co/news/total-enterprise-value-of-ethiopian-startups-passes-300-m-report  <-- not annual; check
+R27 | ~94 startups tracked | ~97% based in Addis Ababa | https://www.startupblink.com/startup-ecosystem/ethiopia
+R30 | Mostly pre-seed/seed stage | Fintech, e-mobility, agritech, healthtech | https://thefintechtimes.com/ethiopias-fintech-and-financial-inclusion-ecosystem-in-2026/
+R31 | Ethiopian IT Park (Bole Lemi, 200 ha) | Hosts Raxio, Wingu data centers | https://ethiopianitpark.et/
+R32 | Internet penetration ~19-21% (2024) | Below Sub-Saharan Africa average | https://datareportal.com/reports/digital-2024-ethiopia
+R38 | Startup Proclamation No. 1396/2024 approved | Tax holidays, sandboxes, Startup Fund | https://launchbaseafrica.com/2025/06/05/ethiopias-long-stalled-startup-act-gets-a-green-light-almost/  <-- check exact status/number
+R42 | Ministry of Innovation & Technology (MInT) | Coordinates national ecosystem | http://www.mint.gov.et/
+R46 | Digital economy +ETB 1.3tn to GDP by 2028 | Large ~120M population drives demand | gsma press release
+R52 | World Bank; GSMA active | Digital ID for 90M; sector research | https://www.worldbank.org/  <-- generic homepage; needs specific source
+
+TABLE 2
+R57 | MInT | Government/Policy | Innovation Policy & Ecosystem Support | Lead body for innovation & startup policy | http://www.mint.gov.et/ | Runs Startup Proclamation
+R58-62 EMPTY
+R63 | Addis Ababa University | University | Science-Based Innovation | Largest/oldest | (NO WEBSITE) | Partners with EAII
+R64-68 EMPTY
+R69 | Ethiopian AI Institute (EAII) | Research institute | AI & Machine Learning | National AI R&D body | (NO WEBSITE) | ~1.13B birr FY budget
+R70 | SSGI | Research institute | Engineering & Applied Technology | EO & geospatial R&D | https://ssgi.gov.et/ | ETRSS-1 satellite (2019)
+R71-74 EMPTY
+R75 | Dodai | Startup | Hardware & Industrial Technology | Electric motorbikes + battery swapping | https://dodai.co/ | $13M Series A (2026)  <-- verify
+R76 | Chapa | Startup | Software & Digital Infrastructure | Payment gateway | (NO WEBSITE) | Registered US/China/Italy
+R77 | Kifiya | Startup | Software & Digital Infrastructure | Digital finance platform | https://kifiya.com/ | Est. 2010
+R78 | ArifPay | Startup | Software & Digital Infrastructure | First POS/PSO operator | (NO WEBSITE) | POS & QR payments
+R79 | Gebeya | Startup | Software & Digital Infrastructure | Freelance talent marketplace | (NO WEBSITE) | HQ Addis Ababa
+R80 EMPTY  (consider genuine deep-tech: iCog Labs (AI), others)
+R81 | Renew Capital | Investor/VC | ... | Early-stage Africa VC active in Ethiopia | https://www.renewcapital.com/ | Founded 2012; 14 countries
+R82-86 EMPTY
+R87 | iceaddis | Incubator/hub | ... | First innovation hub (2011) | https://www.iceaddis.com/ | Co-creation & incubation
+R88 | BlueMoon | Incubator | Agriculture & Food Systems | Youth agribusiness incubator | https://www.bluemoonethiopia.com/ | 20+ startups since 2016
+R89 | Ethiopian IT Park | Innovation hub | Software & Digital Infrastructure | Tech park | https://ethiopianitpark.et/ | Hosts data centers
+R90-92 EMPTY
+R93 EMPTY (Business Support Org)
+R94 | World Bank | Development partner | ... | Backs Digital ID & digital economy | https://www.worldbank.org/ | Digital ID for 90M
+R95 | GSMA | Development partner | ... | Mobile-sector research | https://www.gsma.com/ | Oct 2024 Ethiopia report
+R96 | StartupBlink | Ecosystem index | ... | ranking & data | https://www.startupblink.com/startup-ecosystem/ethiopia | Ethiopia #117 global (2025)
+
+Candidate gaps: Ministry of Education/Higher Ed (science), Ethiopian Intellectual Property Authority, Information Network Security Administration?, Ethiopian Investment Commission, Digital Ethiopia 2025/2030 strategy, AASTU, ASTU (Adama), Bahir Dar Univ (BiT), Jimma, Mekelle; EIAR (ag research), Armauer Hansen Research Institute, EPHI, ILRI Addis; iCog Labs, Ethiopian startups in AI/hardware; Addis Ababa Angels / Ethiopian Business Angels, Kazana, Precise/ Zemen?; Gebeya incubator; Ethiopian Chamber of Commerce (Business Support); Development partner/ecosystem: Mastercard Foundation, UNDP Timbuktoo, JICA NINJA.
+
+TABLE 3 (rows 101-107) — filled prose; update only if findings change.

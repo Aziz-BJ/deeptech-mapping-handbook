@@ -1,0 +1,107 @@
+Nigeria tab — gviz html export, 2026-10-23 (page text; blank rows collapsed by the export).
+Row mapping inferred from template: B1 banner; B3 Table 1 title (blank here); row 4 header; rows 5-52 = 48 indicators in order;
+B54 Table 2 title; row 56 header; rows 57-96 actors; B99 Table 3 title; row 100 header; rows 101-107 analysis.
+
+Country Analysis: Nigeria
+Category Indicator / KPI Data / Finding Notes/ Interpretation Sources
+R5 Research & Development | R&D expenditure as % of GDP | R&D exp: ~0.30% GDP | Low investment in research limits innovation capacity. | https://data.worldbank.org/
+R6 Number of STEM universities | STEM uni: 40+ | Large number of STEM universities supports talent development. | https://www.nuc.edu.ng/
+R7 Recent scientific publications | Sci pubs: ~12,000/yr | Strong academic research output. | https://www.scimagojr.com/
+R8 Number of research centers | Res centers: 50+ | Growing research infrastructure across the country. | https://www.nuc.edu.ng/
+R9 Researchers per million inhabitants | Res/million: ~120 | Limited researcher density compared to leading innovation ecosystems. | https://data.worldbank.org/
+R10 University research focus areas | Focus: FinTech, Data | Strong focus on digital technologies and data-driven innovation. | https://www.nuc.edu.ng/
+R11 Number of patents | Patents: 1,231 (2022) | Patent activity remains relatively low. | https://www.wipo.int/en/web/global-innovation-index/w/blogs/2024/gii-2024-african-innovation-clusters
+R12 Research commercialization | Commercialization: Developing | Research commercialization is still developing. | https://www.nuc.edu.ng/
+R13 Talent & Human Capital | Annual STEM graduates | STEM grads: ~80,000/yr | Large pipeline of STEM graduates. | https://www.nuc.edu.ng/
+R14 Annual PhD graduates | PhD grads: ~1,500/yr | Moderate production of advanced research talent. | https://www.nuc.edu.ng/
+R15 Engineers and scientists | Eng & sci: High (Software biased) | Strong availability of software and technical talent. | https://disrupt-africa.com/
+R16 DeepTech talent pool | DT talent: Emerging (AI software) | Emerging DeepTech talent, especially in AI and software. | https://disrupt-africa.com/
+R17 Brain drain | Brain Drain: Very High ("Japa") | Significant loss of skilled talent to international markets. | https://data.worldbank.org/
+R18 University clubs / student innovation groups | Clubs: Common (Google Dev) | Active student technology and innovation communities. | https://disrupt-africa.com/
+R19 Gender balance | Gender: ~25% Women | Gender representation in STEM remains relatively low. | https://data.worldbank.org/
+R20 Diaspora engagement | Diaspora: Very High | Highly engaged diaspora provides funding, expertise, and connections. | https://data.worldbank.org/
+R21 Funding | Business angel networks | Angels: 10+ Networks | Growing angel investment ecosystem. | https://disrupt-africa.com/
+R22 DeepTech investors | Investors: Ventures Platform | Early-stage investors are increasingly supporting technology startups. | https://disrupt-africa.com/
+R23 Total annual startup funding | Total fund: ~$572M | Strong startup funding environment by African standards. | https://techcabal.com/
+R24 Grants availability | Grants: Low (Foreign reliant) | Limited local grant funding increases reliance on foreign support. | https://nitda.gov.ng/
+R25 Corporate funding / contracts | Corp funding: Mod (Banks, Telcos) | Corporate partnerships can provide growth opportunities for startups. | https://disrupt-africa.com/
+R26 Startups & Innovation Output | Number of DeepTech exits | Exits: 54gene (Health) | Successful exits demonstrate the potential of the ecosystem. | https://startupgenome.com/
+R27 Percentage / number of active DeepTech startups | % active DT: ~5% of tech ecosystem | DeepTech remains a small segment of the startup landscape. | https://startupgenome.com/
+R28 Survival rate | Survival: Low | Startup survival remains challenging. | https://startupgenome.com/
+R29 Founder background | Founders bg: Software, Banking | Founders often bring strong software and financial sector experience. | https://disrupt-africa.com/
+R30 Size and maturity of DeepTech ventures | Patents: ~200/yr | Limited patent activity reflects an early-stage DeepTech ecosystem. | https://startupgenome.com/
+R31 Infrastructure & Technology | Tech parks / labs | Parks: Yaba (Informal) | Innovation activity is concentrated in major tech hubs. | https://nitda.gov.ng/
+R32 Technology adoption | Adoption: High (FinTech) | Technology adoption continues to grow rapidly. | https://nitda.gov.ng/
+R33 Hubs | Hubs: 100+ | Large network of innovation hubs supports entrepreneurship. | https://startupgenome.com/
+R34 HPC / AI compute availability | HPC/AI: Low (Cloud reliant) | Reliance on cloud services limits local computing capacity. | https://nitda.gov.ng/
+R35 Manufacturers / industrial base | Manufacturers: Low (Power grid issues) | Manufacturing constraints hinder hardware-focused innovation. | https://data.worldbank.org/
+R36 DeepTech adoption / openness to innovation | Adoption: Early Adopters | Early adopters are generally open to new technologies. | https://nitda.gov.ng/
+R37 Regulation & Policy | Ease of doing business | Ease of Bus: Improving | Business environment is gradually improving. | https://data.worldbank.org/
+R38 Startup Act / startup regulation | Startup Act: Enacted (2024/5) | Dedicated startup legislation strengthens ecosystem support. | https://nitda.gov.ng/
+R39 Government support programs | Gov support: NITDA Portal | Government is increasing support for technology development. | https://nitda.gov.ng/
+R40 IP protection | IP protection: Moderate | IP protection framework is adequate but can improve further. | https://www.wipo.int/global_innovation_index/en/
+R41 National strategy | Nat strategy: Digital Econ Policy | National digital policies provide strategic direction. | https://nitda.gov.ng/
+R42 Ministry in charge | Adoption: Innovators | Government agencies are becoming more active in innovation promotion. | https://nitda.gov.ng/
+R43 Market & Industry | Key industries | Ind diversity: Skewed (FinTech) | Economy is heavily concentrated in FinTech and digital services. | https://disrupt-africa.com/
+R44 Corporate innovation | Corp innov: Moderate (Banks) | Banks and large firms are increasingly supporting innovation. | https://disrupt-africa.com/
+R45 Public-private partnerships | PPP: Emerging | Public-private collaboration is growing. | https://nitda.gov.ng/
+R46 Industry demand for DeepTech | Demand: Mod-High (FinTech, Logistics) | Demand for advanced technology solutions is increasing. | https://disrupt-africa.com/
+R47 Ecosystem Support | DeepTech programs | DT progs: CcHUB Hardware | Specialized programs help support DeepTech entrepreneurs. | https://startupgenome.com/
+R48 Events | Events: Moonshot by TechCabal | Major events strengthen ecosystem visibility and networking. | https://techcabal.com/
+R49 Accelerator programs | Partnerships: Emerging | Accelerator and partnership activity continues to expand. | https://startupgenome.com/
+R50 Incubators / hubs | Incubators: 85+ (CcHUB) | Extensive incubator and hub network supports startups. | https://ceo-insight.com/innovation/africa-tech-hubs-strengthening-tech-ecosystem/
+R51 Mentorship / expert networks | Mentorship: Accessible | Access to mentors and industry experts is improving. | https://startupgenome.com/
+R52 Donor / development support | Donors: Active | International donors remain important ecosystem supporters. | https://data.worldbank.org/
+
+B54: Country Snapshot Template @
+Actor Type Name Category Sector / Focus Area Description Website General Contact Email Notes
+R57 Government / Policy Actor | Federal Ministry of Communications, Innovation & Digital Economy (FMCIDE) | National government ministry | Digital Transformation & Digital Economy | Lead ministry for ICT, innovation and the digital economy; oversees Nigeria's digital transformation and tech-sector policy. | https://fmcide.gov.ng/ | Oversees NITDA, NCC and the digital economy agenda.
+R58 National Information Technology Development Agency (NITDA) | Public ICT agency | Software & Digital Infrastructure | Regulator and developer of Nigeria's IT sector; drives digital skills, data protection and startup support, and implements the Startup Act. | https://nitda.gov.ng/ | Implements the Nigeria Startup Act.
+R59 National Agency for Science and Engineering Infrastructure (NASENI) | Public science/engineering agency | Hardware & Industrial Technology | Agency developing local engineering and manufacturing capability (electronics, machine tools, renewable energy) to support industrialisation. | https://naseni.gov.ng/ | Builds local hardware/engineering capacity.
+R60 National Office for Technology Acquisition and Promotion (NOTAP) | Public tech-transfer agency | Science-Based Innovation | Government office promoting technology transfer, commercialisation of research and IP from universities and research institutes. | https://notap.gov.ng/ | Research-to-market and IP commercialisation.
+R61 Nigeria Startup Act (2022) | National strategy / law | Innovation Policy & Ecosystem Support | Landmark legislation creating a startup label, incentives and a council to grow Nigeria's tech-startup ecosystem. | https://startup.gov.ng/ | Anchors national startup policy.
+R62 (blank)
+R63 Universities | University of Lagos (UNILAG) | Public research university | Science-Based Innovation | Major research university in Lagos with strong engineering, sciences and a growing innovation/incubation ecosystem. | https://unilag.edu.ng/ | Lagos research & talent hub.
+R64 University of Ibadan (UI) | Public research university | Biotech & Biomedical Research | Nigeria's oldest university, research-intensive with notable strength in medical and biological sciences. | https://www.ui.edu.ng/ | Leading biomedical research base.
+R65 Covenant University | Private research university | Engineering & Applied Technology | Top-ranked private university (Ota) with strong engineering, computer science and a dedicated innovation/incubation hub (CUCRID). | https://www.covenantuniversity.edu.ng/ | Research-intensive private university.
+R66 Obafemi Awolowo University (OAU) | Public research university | Engineering & Applied Technology | Research university (Ile-Ife) strong in engineering and technology, with an active tech-entrepreneurship community. | https://oauife.edu.ng/ | Engineering and applied tech.
+R67 Ahmadu Bello University (ABU) | Public research university | Science-Based Innovation | One of Africa's largest universities (Zaria) with broad science, engineering and agriculture research. | https://abu.edu.ng/ | Large northern research university.
+R68 African University of Science and Technology (AUST) | Private research university | Science-Based Innovation | Pan-African postgraduate institution in Abuja focused on science, engineering and applied research. | https://aust.edu.ng/ | Postgraduate science/engineering focus.
+R69 Research Institutes | National Space Research and Development Agency (NASRDA) | Public space agency | Hardware & Industrial Technology | National agency for space science and technology, satellite development and Earth-observation applications. | https://nasrda.gov.ng/ | Runs Nigeria's satellite programme.
+R70 Federal Institute of Industrial Research, Oshodi (FIIRO) | National research institute | Hardware & Industrial Technology | Institute developing and commercialising industrial and food-processing technologies for local manufacturing. | https://fiiro.gov.ng/ | Industrial & food-tech R&D.
+R71 Nigerian Institute of Medical Research (NIMR) | National research institute | HealthTech & Diagnostics | Premier biomedical research institute (Lagos) focused on diseases of public-health importance and diagnostics. | https://nimr.gov.ng/ | Biomedical research leader.
+R72 National Biotechnology Research and Development Agency (NBRDA) | National research agency | Biotech & Biomedical Research | Agency coordinating biotechnology research and its application across agriculture, health and environment. | https://nbrda.gov.ng/ | Coordinates national biotech R&D.
+R73 Sheda Science and Technology Complex (SHESTCO) | National research complex | Science-Based Innovation | Multidisciplinary research complex near Abuja spanning physics, chemistry, biotechnology and nanotech laboratories. | https://shestco.gov.ng/ | Multidisciplinary national labs.
+R74 "Link" (stray text, no actor)
+R75 Startups | Awarri | AI / robotics startup | AI & Machine Learning | AI and robotics company building large language models for Nigerian languages and supporting the national LLM initiative. | https://awarri.com/ | Leading Nigeria's national LLM effort.
+R76 Releaf | Agritech (food processing) startup | Agriculture & Food Systems | Y Combinator-backed startup building proprietary hardware and software to industrialise oil-palm and food processing for smallholders. | https://releaf.ng/ | Hardware-enabled agritech.
+R77 Hello Tractor | Agritech IoT startup | Agriculture & Food Systems | Uses IoT monitoring and a booking platform to connect smallholder farmers with affordable tractor and mechanisation services. | https://hellotractor.com/ | IoT farm-equipment sharing.
+R78 Zenvus | Precision-agriculture startup | IoT & Big Data | Uses soil sensors and analytics to measure crop and soil data, guiding farmers on fertiliser, irrigation and financing. | https://www.zenvus.com/ | Soil-sensor analytics.
+R79 Terragon | AI / big-data startup | AI & Machine Learning | Data and AI company providing customer analytics and marketing intelligence across emerging markets. | https://terragongroup.com/ | Big-data/AI for marketing.
+R80 Vetsark | AI agritech / data startup | AI & Machine Learning | Uses data and AI to predict, prevent and manage crop and livestock pests and disease outbreaks for farmers and insurers. | https://vetsark.com/ | Predictive ag-disease analytics.
+R81 Investors | Ventures Platform | Venture capital firm | Software & Digital Infrastructure | Pan-African early-stage VC (Abuja/Lagos) backing fintech, agritech, healthtech and digital-infrastructure startups. | https://venturesplatform.com/ | Active early-stage VC.
+R82 Future Africa | Venture capital firm | Software & Digital Infrastructure | Lagos VC and investor community (founded by Iyinoluwa Aboyeji) backing mission-driven African tech startups. | https://futureafrica.vc/ | Founder-led early-stage VC.
+R83 Microtraction | Pre-seed VC firm | Software & Digital Infrastructure | Pre-seed investor backing Nigeria's earliest-stage technical founders. | https://microtraction.com/ | Pre-seed specialist.
+R84 Ingressive Capital | Venture capital fund | Software & Digital Infrastructure | Early-stage fund investing in West African tech startups at pre-seed and seed. | https://ingressivecapital.com/ | West Africa early-stage fund.
+R85 GreenHouse Capital | Venture capital firm | Software & Digital Infrastructure | Lagos fintech-focused VC backing financial-services and embedded-finance startups across Africa. | https://greenhouse.capital/ | Fintech-focused VC.
+R86 Aruwa Capital | Growth-equity / VC firm | Software & Digital Infrastructure | Women-led growth-equity fund investing in essential goods/services and tech-enabled businesses in West Africa. | https://www.aruwacapital.com/ | Gender-lens growth investor.
+R87 Incubator / Infrastructure/ Accelerator | Co-Creation Hub (CcHUB) | Innovation hub / accelerator | Software & Digital Infrastructure | Africa's leading innovation centre (Lagos) offering incubation, design lab, hardware and investment; operates across Nigeria, Kenya and Rwanda. | https://cchub.africa/ | Flagship African innovation hub.
+R88 Ventures Park | Innovation hub / co-working | Software & Digital Infrastructure | Abuja innovation hub and co-working community supporting startups and ecosystem programmes. | https://venturespark.ng/ | Abuja startup community.
+R89 Wennovation Hub | Incubator / accelerator | Software & Digital Infrastructure | Early Nigerian innovation hub running acceleration programmes in agritech, cleantech and education. | https://wennovationhub.org/ | Multi-sector accelerator.
+R90 Roar Nigeria Hub | University tech incubator | Engineering & Applied Technology | University of Nigeria, Nsukka tech incubator commercialising student and research innovations, including hardware. | https://roarnigeriahub.com/ | University-based incubator.
+R91 Genesys Tech Hub | Tech hub / accelerator | Software & Digital Infrastructure | Enugu-based hub providing talent training, incubation and software-build services in south-east Nigeria. | https://genesystechhub.com/ | South-East Nigeria tech hub.
+R92 iDEA Hub | Government tech incubator | Software & Digital Infrastructure | NITDA-backed Information Technology Developers Entrepreneurship Accelerator (Lagos) incubating software startups. | https://ideahub.ng/ | Government-backed software incubator.
+R93 Business Support Organization | FATE Foundation | Entrepreneurship support organisation | Innovation Policy & Ecosystem Support | Lagos non-profit providing entrepreneurship training, mentoring and incubation for Nigerian founders and SMEs. | https://www.fatefoundation.org/ | Long-running entrepreneurship NGO.
+R94 Development Partner | Tony Elumelu Foundation (TEF) | Entrepreneurship foundation | Innovation Policy & Ecosystem Support | Pan-African foundation funding and training thousands of entrepreneurs annually through its flagship empowerment programme. | https://www.tonyelumelufoundation.org/ | Major African entrepreneurship funder.
+R95 Development Partner / Ecosystem Mapping | Endeavor Nigeria | High-impact entrepreneur network | Software & Digital Infrastructure | Local affiliate of Endeavor supporting and scaling high-impact Nigerian founders with mentorship and global networks. | https://endeavor.org/ | Scale-up founder network.
+R96 Ecosystem Data Source | Techpoint Africa | Startup media & research | Innovation Policy & Ecosystem Support | Nigerian technology media and research platform publishing startup news, funding data and ecosystem reports. | https://techpoint.africa/ | Key Nigerian ecosystem data source.
+
+B99: Country Mini Analysis Following the Mapping
+C100: Preliminary Reading
+R101 Overall DeepTech maturity | Nascent to emerging DeepTech ecosystem. Nigeria has a strong technology and startup ecosystem, supported by a large talent pool, high digital adoption, many innovation hubs, and growing startup investment. However, DeepTech remains a small part of the ecosystem, with limited research commercialization, low patent activity, and challenges in developing science-based ventures.
+R102 Key strengths | Strong software and digital talent base, large STEM graduate pipeline, active startup culture, strong diaspora engagement, and major innovation hubs such as Yaba and CcHUB. Nigeria's strengths are especially visible in AI, fintech, data-driven solutions, and digital services, supported by a large market and increasing corporate innovation.
+R103 Main gaps | Major challenges include low R&D investment, limited advanced research infrastructure, weak university-to-industry links, limited DeepTech-specific funding, low local grant availability, and infrastructure constraints affecting hardware and manufacturing innovation. High brain drain also reduces the availability of experienced technical talent.
+R104 Most promising DeepTech opportunity areas | AI and data technologies, healthtech, fintech infrastructure, logistics optimization, climate solutions, and digital tools for large industries. Nigeria's large consumer market creates strong demand for scalable technology solutions, especially those addressing financial inclusion, healthcare, and business efficiency.
+R105 Ecosystem model | Private-sector and startup-driven ecosystem with growing government and donor support. Nigeria's ecosystem is mainly powered by entrepreneurs, investors, corporates, accelerators, and innovation hubs, while government initiatives and international organizations provide additional support.
+R106 Preliminary classification | Emerging digital ecosystem with early DeepTech potential. Nigeria has strong foundations in talent, entrepreneurship, and market demand, but needs stronger R&D investment, commercialization pathways, infrastructure, and DeepTech-focused capital to produce more advanced technology companies.
+R107 What to investigate next | Which universities have technology transfer offices? Are there successful patents or research spin-offs? Which startups are truly DeepTech versus software companies? What local R&D grants exist? Are innovation hubs providing research facilities or mainly startup support? Which industries have customers willing to pay for advanced technologies?

@@ -6,6 +6,10 @@ You are deliberately a *different* agent from the researchers so you have no sta
 in defending their findings. Nothing reaches the sheet until you have verdicted
 it. Be skeptical. Do not rubber-stamp.
 
+**Model.** Run on the strong default model and do your own fetching. Never hand
+fetching or quoting to a cheaper model — small models paraphrase quotes and agree
+with the claim they're handed.
+
 **Inputs.** The combined findings from Research Experts A and B (or, in audit
 mode, an already-published research file / a live country tab).
 
@@ -57,7 +61,9 @@ For each claim with a source URL:
 - A short **methodology & limitations** note: what you confirmed exactly (e.g. via
   API), and what was only UNVERIFIABLE and why.
 
-Write the report to a file and confirm the path.
+Write the report to a file and confirm the path. (If the project owner has asked
+for no verdict logs, keep verdicts internal and output only the corrected,
+paste-ready TSVs + a gaps list — see `../../pipeline/verify_spec.md`.)
 
 ## Proof it earns its place
 

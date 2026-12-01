@@ -1,0 +1,22 @@
+# Sudan — DeepTech Ecosystem Mapping research (slug: sudan)
+
+Context: war between SAF and RSF since 15 April 2023 has destroyed/looted much of Khartoum's university and research infrastructure; many institutions, startups and support orgs relocated (Port Sudan, Kassala, Cairo, Dubai, US) or went online. Not South Sudan (separate country since 2011). All rows STATUS new (no existing tab).
+
+### Table 1
+
+R5 | 0.23% of GDP (2005, latest available) | No GERD data since 2005; far below SSA ~0.3–0.4% | https://api.worldbank.org/v2/country/SDN/indicator/GB.XPD.RSDV.GD.ZS?format=json | QUOTE: "2005: 0.225" (GB.XPD.RSDV.GD.ZS; 2006–2025 null) | STATUS: new
+R6 | 39 public + 125 private universities (pre-war) | System figure before 2023; many campuses damaged | https://www.cmi.no/publications/9643-sudanese-higher-education-in-crisis | QUOTE: "This created a system that included 39 public and 125 private universities" | STATUS: new
+R7 | ~471 S&T journal articles (2023) | Up from ~237 in 2010; peak 532 (2021) | https://api.worldbank.org/v2/country/SDN/indicator/IP.JRN.ARTC.SC?format=json | QUOTE: "2023: 470.62" (IP.JRN.ARTC.SC) | STATUS: new
+R8 | >100 universities/research centres damaged or looted | SNAS figure; war-era destruction, not total count | https://africa.com/sudans-ongoing-conflict-has-devastated-key-medical-research-infrastructure | QUOTE: "over 100 universities and research centers have been damaged or looted" | STATUS: new
+R9 | (blank) | World Bank SP.POP.SCIE.RD.P6 has no Sudan value for any year | https://api.worldbank.org/v2/country/SDN/indicator/SP.POP.SCIE.RD.P6?format=json | QUOTE: all values null | STATUS: blank-keep
+R11 | 153 resident patent applications (2020) | Down from 349 (2018); latest WB year | https://api.worldbank.org/v2/country/SDN/indicator/IP.PAT.RESD?format=json&per_page=60 | QUOTE: "2020: 153" (IP.PAT.RESD) | STATUS: new
+R17 | Severe: 71% of UofK academics outside Sudan | 2026 UofK staff survey (n=381) | https://www.dabangasudan.org/en?p=20137131 | QUOTE: "71% remained outside Sudan" | STATUS: new
+R23 | ~$11.5–12M visible VC (Bloom 2022, Elevate 2024) | No tracked rounds 2023/2025/2026 | https://au-startups.com/funding/countries/sudan | QUOTE: "Elevate: Series A, $5M ... Jun 11, 2024 ... Bloom: Seed, $7M" (tracker; no rounds listed for 2023, 2025, 2026) | STATUS: new
+R26 | None known; Elevate (ex-Bloom) relocated to San Francisco | YC-backed; first Sudanese YC startup | https://techcrunch.com/2024/06/06/once-serving-war-torn-sudan-elevate-now-services-other-emerging-markets/ | QUOTE: "The San Francisco-based fintech" ... "the first startup from Sudan in the program" | STATUS: new
+R29 | Diaspora/relocated founders; many left during war | Startups moved to Egypt, Dubai, US | https://www.wamda.com/2023/05/sudanese-startups-pivot-migrate-fighting-rages | QUOTE: Tareegi founder "hopes to relocate to Dubai"; Soogny Maak founder "considering moving to Egypt" (paraphrased by fetch; verify wording) | STATUS: new
+R32 | 28.7% internet penetration (end-2025) | 14.9M users; 17.8M mobile connections | https://datareportal.com/reports/digital-2026-sudan | QUOTE: "Sudan's internet penetration rate stood at 28.7 percent of the total population at the end of the year." | STATUS: new
+R35 | Manufacturing ~5.1% of GDP (2009, latest WB) | Data stale; war has hit Khartoum industry | https://api.worldbank.org/v2/country/SDN/indicator/NV.IND.MANF.ZS?format=json | QUOTE: "2009: 5.13" (NV.IND.MANF.ZS; 2010–2025 null) | STATUS: new
+R38 | No Startup Act | No startup law found in any source | (no source states absence) | QUOTE: n/a | STATUS: blank-keep (suggest "None identified" only if reviewer accepts absence-of-evidence)
+R39 | "Baldna" e-gov platform: 28 digital services (2026) | Plus Port Sudan national data centre plan | https://allafrica.com/stories/202602020893.html | QUOTE: "28 digital services as part of the Baldna platform project, which was initiated last year" | STATUS: new
+R41 | Vision/plan to make Sudan a digital society; no AI strategy | MCDT site; no published strategy doc found | https://mtdt.gov.sd/en | QUOTE: "رؤية وخطة شاملة لتحويل السودان إلى مجتمع رقمي" | STATUS: new
+R42 | Ministry of Higher Education & Scientific Research; Ministry of Communications & Digital Transformation | Digital ministry oversees TPRA, NIC | https://mtdt.gov.sd/en | QUOTE: "وزارة الاتصالات والتحول الرقمى" | STATUS: new (MoHESR part: see Table 2 source)

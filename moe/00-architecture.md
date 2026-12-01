@@ -14,6 +14,16 @@ errors in already-"finished" research.
 
 ---
 
+## Model policy (v3): no cheaper models
+
+Every expert in this roster runs on the **strong default model**. Earlier
+versions let a small/cheap model fetch pages and return quotes while the strong
+model only ruled; that is removed. Small models paraphrase quotes, agree with the
+claim they're handed and miss lapsed/spam domains — the very errors the gate
+exists to catch. The verifier must still be a **different agent** from the
+researchers. For the leaner variant that built all 54 countries, see
+`../docs/09-full-run-2026-10.md` and `../pipeline/`.
+
 ## The expert roster
 
 | # | Expert | Mandate (narrow on purpose) | Spec |
@@ -103,7 +113,7 @@ is a **gate**, not a suggestion.
 A single research pass optimizes for coverage and tends to accept the first
 plausible source. Narrow experts:
 - go deeper per domain (better sources, correct cumulative-vs-annual labelling),
-- are cheaper to run in parallel, and
+- run in parallel (each on the strong model), and
 - make the cross-checker's job tractable because each hands over a small,
   well-scoped set of claims.
 

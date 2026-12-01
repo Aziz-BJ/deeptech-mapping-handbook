@@ -1,0 +1,79 @@
+Source: gviz out:html, sheet=Tanzania, range A1:I110, read 2026-10-23 (text extraction; blank rows collapse, row numbers mapped to template layout 5-52 / 57-96 / 101-107)
+
+x Counntry Analysis: Tanzania
+(1) Country Snapshot — Tanzania
+Category Indicator / KPI Data / Finding Notes/ Interpretation Sources
+Research & Development R&D expenditure as % of GDP 0.52% of GDP (2022) Below 1% national target https://www.statista.com/statistics/1345215/gross-domestic-expenditure-on-randd-as-percentage-of-gdp-in-tanzania/
+Number of STEM universities
+Recent scientific publications ~40,098 cumulative Scopus documents H-index 262; not annual https://www.scimagojr.com/countrysearch.php?country=TZ
+Number of research centers COSTECH (est. 1986) coordinates research Registers/funds research; runs NFAST https://en.wikipedia.org/wiki/Tanzania_Commission_for_Science_and_Technology
+Researchers per million inhabitants
+University research focus areas
+Number of patents
+Research commercialization
+Talent & Human Capital Annual STEM graduates
+Annual PhD graduates
+Engineers and scientists
+DeepTech talent pool
+Brain drain
+University clubs / student innovation groups
+Gender balance
+Diaspora engagement
+Funding Business angel networks
+DeepTech investors
+Total annual startup funding US$43M (Q3 2024); 3rd in Africa Up from $25M (2023) https://www.tanzaniainvest.com/economy/startups-attract-us-43-million-funding-q3-2024
+Grants availability NFAST (grants/loans) under COSTECH Public research fund https://en.wikipedia.org/wiki/Tanzania_Commission_for_Science_and_Technology
+Corporate funding / contracts
+Startups & Innovation Output Number of DeepTech exits
+Percentage / number of active DeepTech startups ~61 startups tracked Growing ecosystem https://www.startupblink.com/startup-ecosystem/tanzania
+Survival rate
+Founder background
+Size and maturity of DeepTech ventures SaaS, AgriTech, e-commerce, HealthTech, FinTech Top sectors (TSA 2024) https://tsa.co.tz/storage/documents/w9Fsk1RQDCUKtfNiUXxOGijbCajKBHeuB8SNKwxx.pdf
+Infrastructure & Technology Tech parks / labs
+Technology adoption
+Hubs Buni Hub (COSTECH, est. 2011) 350+ members; mini fab lab https://digestafrica.com/tanzania-innovation-ecosystem
+HPC / AI compute availability
+Manufacturers / industrial base
+DeepTech adoption / openness to innovation
+Regulation & Policy Ease of doing business
+Startup Act / startup regulation First National Startup Policy in draft Led by Ministry of ICT https://www.thecitizen.co.tz/tanzania/business/stakeholders-push-for-clearer-legal-framework-in-draft-startup-policy-5391624
+Government support programs Draft PE & VC Regulations 2024 Under Capital Markets Authority https://velmalaw.co.tz/news/draft-tanzania-private-equity-and-venture-capital-regulations-2024/
+IP protection
+National strategy
+Ministry in charge COSTECH; Ministry of Communications & ICT Coordinate STI https://en.wikipedia.org/wiki/Tanzania_Commission_for_Science_and_Technology
+Market & Industry Key industries
+Corporate innovation
+Public-private partnerships
+Industry demand for DeepTech
+Ecosystem Support DeepTech programs
+Events
+Accelerator programs
+Incubators / hubs
+Mentorship / expert networks
+Donor / development support Digital Tanzania Project ($150M, World Bank) Approved 2021 https://documents1.worldbank.org/curated/en/099052724134551535/pdf/P1607661a4757c05a1920d1f6c62d40cb0e.pdf
+(2) Country Snapshot — Tanzania @
+Actor Type Name Category Sector / Focus Area Description Website General Contact Email Notes
+Government / Policy Actor COSTECH Government/Policy Innovation Policy & Ecosystem Support Commission for science & tech; runs NFAST & Buni https://www.costech.or.tz/ Est. by Act No. 7 of 1986
+Ministry of Communications & ICT Government/Policy Software & Digital Infrastructure Developing first National Startup Policy Leads startup policy drafting
+Universities University of Dar es Salaam (UDSM) University Science-Based Innovation Oldest, largest public university 120+ professors; strong marine science
+Nelson Mandela African Institution of Science & Technology (NM-AIST) University Engineering & Applied Technology Research-intensive postgraduate SET institute https://nm-aist.ac.tz/ Pan-African SET network
+Research Institutes
+Startups Nala Startup Software & Digital Infrastructure Cross-border payments; first Tanzanian YC grad Raised US$40M (2024)
+Ramani Startup Software & Digital Infrastructure Cloud supply-chain + POS for micro-distributors Raised US$32M Series A
+Wassha Startup Climate Tech & Low-Carbon Materials Solar-powered kiosks for off-grid communities Off-grid clean energy access
+Investors Sahara Ventures Investor/ecosystem builder Innovation Policy & Ecosystem Support Ecosystem builder + accelerator https://saharaventures.com/ Runs Sahara Accelerator
+Incubator / Infrastructure/ Accelerator Buni Hub Innovation hub Innovation Policy & Ecosystem Support COSTECH-run hub; 350+ members, mini fab lab Est. 2011 via TANZICT
+Dar Teknohama Business Incubator (DTBi) Incubator Software & Digital Infrastructure Not-for-profit digital business incubator COSTECH + World Bank infoDev
+Business Support Organization Tanzania Startup Association (TSA) Business support Innovation Policy & Ecosystem Support Umbrella membership body for startups https://tsa.co.tz/ Publishes ecosystem status report
+Development Partner World Bank (Digital Tanzania Project) Development partner Innovation Policy & Ecosystem Support US$150M connectivity & digital ecosystem https://www.worldbank.org/ Approved 2021
+Development Partner / Ecosystem Mapping
+Ecosystem Data Source StartupBlink Ecosystem index Innovation Policy & Ecosystem Support Startup ecosystem ranking & data https://www.startupblink.com/startup-ecosystem/tanzania TZ ~116th global (2025)
+(3) Country Mini Analysis Following the Mapping
+Analysis Area Tanzania — Preliminary Reading
+Overall DeepTech maturity Nascent-to-emerging. Larger absolute research output and population than Mauritius but thinner per-capita capacity and weaker enabling regulation.
+Key strengths Momentum in startup funding (US$43M in Q3 2024, 3rd in Africa), breakout FinTech (Nala, Ramani), active hubs (Buni, DTBi, Sahara), and strong donor engagement (World Bank Digital Tanzania).
+Main gaps No enacted startup act (policy still in draft); R&D at 0.52% of GDP, below the 1% target; limited local capital/angel depth; deep-tech (vs digital services) still shallow.
+Most promising DeepTech opportunity areas FinTech/payments, AgriTech, CleanTech/off-grid energy, and digital SaaS.
+Ecosystem model Donor-supported, hub-and-cluster ('Silicon Dar') model with government (COSTECH) coordination.
+Preliminary classification Emerging (early-stage, funding momentum but weak institutional/regulatory scaffolding).
+What to investigate next Enactment timeline of the National Startup Policy; STEM/PhD graduate and researcher figures; how much of 2024 funding is genuine deep-tech; local vs foreign investor share.

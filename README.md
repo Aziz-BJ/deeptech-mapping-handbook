@@ -1,5 +1,9 @@
 # DeepTech Ecosystem Mapping — Contributor Handbook
 
+> **Status: all 54 African countries are mapped and every Workplan row is Done (Oct 2026).**
+> How it was done, what the audit found and how reliable it is: [`docs/09-full-run-2026-10.md`](docs/09-full-run-2026-10.md).
+> Method is now **v3**: researcher → independent verifier → synthetic-paste entry → read-back, with **every agent on the strong model (no cheaper models)**.
+
 A reproducible playbook for completing country tabs in the **DeepTech Ecosystem
 Mapping Project** Google Sheet. It exists so anyone can pick up where the last
 contributor stopped and produce country tabs of the **same quality and format**.
@@ -47,11 +51,19 @@ the single highest-value follow-up task** — see `docs/06-backfill-plan.md`.
 │   ├── 06-backfill-plan.md        How to bring old countries up to standard
 │   ├── 07-source-link-highlighting.md  Optional "jump-to-text" source links
 │   ├── 08-verification.md         What to check before calling a country done
+│   ├── 09-full-run-2026-10.md     The Oct-2026 54-country run, v3 method, reliability
 │   └── SKILL-reference.md         Deep reference (full workbook context)
 ├── moe/                           THE MULTI-AGENT UPGRADE (optional, higher accuracy)
 │   ├── 00-architecture.md         Expert roster, routing, the cross-check gate
 │   ├── agents/                    8 ready-to-paste agent role briefs
 │   └── demo/                      A real run — incl. errors the gate caught
+├── pipeline/                      v3 AGENT SPECS + SCRIPTS (what actually ran)
+│   ├── audit_spec.md / new_spec.md   Researcher briefs (audit / new country)
+│   ├── verify_spec.md                Independent verifier → paste-ready TSVs
+│   ├── entry_spec.md / entry_new_spec.md  Browser entry (synthetic paste, tab creation, tracker)
+│   ├── mkbatch.py                    TSV → browser_batch paste actions
+│   └── hashes.py, mkcheck.py, check.js  Read-back hash verification
+├── data/2026-10-full-run/         Per-country research, gaps, pre-audit snapshots (53 countries)
 ├── templates/
 │   └── research-output-template.md     Shape every research file to this
 ├── examples/
@@ -70,6 +82,10 @@ Read `docs/` in numeric order the first time. After that, `CHECKLIST.md` plus
 
 **A. Solo / manual (baseline).** One person follows `docs/` start to finish.
 Fully sufficient — this is how Morocco→Tanzania were built.
+
+**C. v3 pipeline (what built all 54 countries).** Researcher → independent
+verifier → synthetic-paste entry → read-back, all agents on the strong model.
+See `pipeline/` and `docs/09-full-run-2026-10.md`.
 
 **B. Mixture-of-Experts (higher accuracy).** Split the work across specialist
 agents — two parallel domain researchers, then a **Cross-Check / Verification

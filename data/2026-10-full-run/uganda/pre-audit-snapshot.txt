@@ -1,0 +1,50 @@
+UGANDA tab — current contents (exported 2026-10-23). Format: R<row> | D finding | E note | F source. Blank rows omitted = EMPTY.
+Stray chars: A1 contains "x"; B54 title ends with "@".
+
+TABLE 1 (filled rows only; every other row 5-52 is EMPTY)
+R5 | 0.31% of GDP (2023) | Below world avg ~0.43%  <-- SUSPECT: world avg is ~2.6% | https://statbase.org/data/uga-research-and-development-expenditure/
+R8 | 68+ centres of excellence at Makerere | Concentrated in one university | https://softpower.ug/makerere-ranked-second-in-sub-saharan-africa-for-university-industry-and-international-engagement/
+R9 | ~83 per million (2010) | Older figure; likely higher now | https://en.wikipedia.org/wiki/Uganda  <-- Wikipedia source, replace
+R10 | Makerere ~70% of national research | ~3% of all Africa research | https://allafrica.com/stories/202511130709.html  <-- also wrong indicator (should be focus areas)
+R16 | Concentrated; 80%+ PhDs at Makerere | Talent-concentration risk | softpower.ug link above
+R19 | ~1 in 4 researchers is a woman | UNESCO-cited | https://en.wikipedia.org/wiki/Uganda  <-- Wikipedia source, replace
+R22 | Ortus Africa Capital ($3M pre-seed fund) | Kampala-based; B2B tech | https://ortusafricacapital.co/entrepreneur/
+R23 | ~US$5M raised (2023) | Down 94% from $69M (2022) | https://kikubolane.com/2024/01/10/ugandan-startups-attract-5m-funding-in-2023-as-kenya-leads-in-africa/
+R27 | ~122-167 startups tracked | Mostly fintech/agritech | https://www.startupblink.com/startup-ecosystem/uganda
+R30 | Fintech, agritech, healthtech | Software/data growing | startupblink uganda
+R32 | Internet penetration 27% (Jan 2024) | 13.3M users; +10% YoY | https://datareportal.com/reports/digital-2024-uganda
+R33 | National ICT Innovation Hub, Nakawa | Fab lab, labs, co-working (NITA-U) | https://innovationhub.ug/about/
+R38 | National Startup Policy in draft | Private-member Startup Act bill | https://www.ecosystem.build/inside-the-uganda-startup-policy-journey/
+R42 | STI Secretariat, Office of the President | UNCST coordinates R&D | https://sti.go.ug/about-us/   <-- check: STI Secretariat reportedly merged back / restructured in 2024-25 rationalisation; verify current
+R52 | World Bank $200M digital transformation | GIZ Make-IT; UNCDF 10X | https://www.worldbank.org/en/news/press-release/2021/06/02/uganda-secures-200-million-to-accelerate-digital-transformation-and-inclusiveness
+
+TABLE 2 (row | name | category | sector | description | website | notes)
+R57 | STI Secretariat, Office of the President | Government/Policy | Innovation Policy & Ecosystem Support | National STI policy body | https://sti.go.ug | Under the Presidency
+R58 | UNCST | Government/Statutory | Innovation Policy & Ecosystem Support | Coordinates & regulates research/STI | https://www.uncst.go.ug | Established 1990
+R59 | NITA-U | Government/ICT authority | Software & Digital Infrastructure | Operates National ICT Innovation Hub | https://www.nita.go.ug | Runs Nakawa hub
+R60-62 EMPTY
+R63 | Makerere University | University | Science-Based Innovation | Leading national research university | https://mak.ac.ug | ~70% of national research output
+R64 | MUST | University | HealthTech & Diagnostics | Science-focused; top-3 Ugandan university | (NO WEBSITE) | Top-3 (EduRank/Webometrics)
+R65-68 EMPTY
+R69 | UIRI | Research institute | Engineering & Applied Technology | R&D, product development, SME support | https://uiri.go.ug | Established by Act 2002
+R70-74 EMPTY
+R75 | Numida | Startup | Software & Digital Infrastructure | Digital unsecured growth capital via app | (NO WEBSITE) | 1st Ugandan startup in YC (W22)
+R76 | Emata | Startup | Agriculture & Food Systems | AI credit scoring/loans for farmers | (NO WEBSITE) | Raised $2.4M (largest 2023 deal)
+R77 | Rocket Health | Startup | HealthTech & Diagnostics | Telemedicine / digital health | (NO WEBSITE) | Featured at Norrsken Africa Week
+R78 | Ensibuuko | Startup | Software & Digital Infrastructure | Cloud banking platform for SACCOs | (NO WEBSITE) | Used by 100+ SACCOs
+R79-80 EMPTY
+R81 | Ortus Africa Capital | Investor/VC | Innovation Policy & Ecosystem Support | Kampala-based; backs B2B tech | https://ortusafricacapital.co | Founded 2019; $3M pre-seed fund
+R82-86 EMPTY
+R87 | The Innovation Village | Incubator/accelerator | ... | Co-working + 12-week accelerator | (NO WEBSITE) | Aims 100 startups/year
+R88 | Hive Colab | Incubator/hub | ... | Community-owned hub | https://hivecolab.org | Founded 2010
+R89 | Outbox | Incubator/hub | ... | Incubation & collaboration space | (NO WEBSITE) | Launched 2012
+R90 | National ICT Innovation Hub (Nakawa) | Innovation hub | Software & Digital Infrastructure | Labs, fab lab, co-working (NITA-U) | https://innovationhub.ug | Government-run
+R91-92 EMPTY
+R93 | PSFU | Business support | ... | Apex private-sector body; leads Startup Policy | (NO WEBSITE) | With Mastercard Foundation
+R94 | World Bank | Development partner | ... | $200M digital transformation financing | https://www.worldbank.org/en/country/uganda | GovNet program
+R95 | GIZ (Make-IT in Africa) | Development partner | ... | Accelerator capacity-building | (NO WEBSITE) | With 500 Global
+R96 | StartupBlink | Ecosystem index | ... | ranking & data | https://www.startupblink.com/startup-ecosystem/uganda | ~#94 global; #3 E. Africa
+
+Notable deep-tech gaps to consider: Makerere AI Lab (AI & Data Science lab), Sunbird AI (NLP for Ugandan languages), Kiira Motors (EV manufacturer), Uganda Virus Research Institute, NARO, Uganda Cancer Institute, Kyambogo, Gulu, Busitema universities, Ministry of ICT & National Guidance, Ministry of Science Tech & Innovation status, Marconi Lab, ResilientAfrica Network, Startup Uganda (business support/ecosystem), Seedstars/Villgro?, Mara/Crossboundary?, Mastercard Foundation, UNCDF, Briter Bridges.
+
+TABLE 3 (rows 101-107) — filled; prose reading present. Update only if findings change (e.g., R&D benchmark wording, startup act status, 2024/2025 funding).

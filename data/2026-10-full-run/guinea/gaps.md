@@ -1,0 +1,13 @@
+# Guinea — gaps
+- R5 GERD % GDP: no data anywhere (GII 2025 n/a); cell states "no data" with GII source.
+- R9 researchers per million: not reported (GII n/a); R15 no R&D personnel count (OEACP says data absent).
+- R13 / R14: only a 23% STEM share and doctoral enrolment (9.92/mn), no graduate counts.
+- R21 angel network: blank, none found; the I&P ToR quote was weak and not checked.
+- R26 deep-tech exits, R28 survival rate, R29 founder background: no data.
+- R38 startup act: none found; absence not sourced, so left blank.
+- R46 industry demand, R47 deep-tech programmes, R51 mentorship networks: nothing Guinea-specific verified.
+- R10: "mines & geology" removed (not stated in OEACP); R12: "patents filed abroad" removed (not verified).
+- R22 Fonds Nimba dropped (sponsored article only); actor row removed.
+- Websites left blank (robots-blocked, down or empty): mesrsi.gov.gn, ismgb.edu.gn, irag-guinee.org, apip.gov.gn, kouma.academy, ODC Guinée page, tulipindustry.com (empty page); MPTEN has no verified site.
+- IRAG founding year (1989) dropped (not on source page).
+- Investors band holds only I&P; R95 uses GIZ instead of a second I&P entry.

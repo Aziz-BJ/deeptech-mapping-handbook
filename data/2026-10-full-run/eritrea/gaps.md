@@ -1,0 +1,14 @@
+# Eritrea — gaps
+- R5 R&D % GDP, R9 researchers per million, R11 resident patents: World Bank series empty (blank-keep).
+- R12 commercialization, R15 engineers & scientists, R16 deep-tech talent pool: no source.
+- R14 PhD graduates: no domestic PhD programme documented (NOKUT, updated 2017); left blank.
+- R17 brain drain: only a regional UNHCR figure extracted by chart position; not filled.
+- R21–R25 funding (angels, investors, startup funding, grants, corporate contracts): nothing found.
+- R26–R30 startups (exits, counts, survival, founders, maturity): nothing found.
+- R31, R34, R38, R41, R44–R47, R50: no sources.
+- R52: "AfDB new strategy (2025)" removed; neither cited page mentions it (AfDB page lists I-CSP 2017–2019).
+- R6 note: "University of Asmara closed 2004" not stated on cited page; reworded.
+- T2 websites blank for ministries, Mai-Nefhi colleges (eit.edu.er unverified), Hamelmalo, Orotta, NARI (nari.org.pg is Papua New Guinea), Innovation Hub; each confirmed by a fetchable page.
+- T2 Innovation Hub: NUEYS not stated as operator (only fair host); name adjusted.
+- Startups (75–80), Investors (81–86), Business Support (93): no verifiable Eritrea actors.
+- T3: "fixed internet 1.3%", "not ranked in GII" and brain-drain claims dropped as unverified.

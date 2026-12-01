@@ -5,6 +5,32 @@ cell to write into. Everything goes through the **Name box** (the cell-reference
 box at the top-left, under the toolbar) plus the keyboard. These steps are the
 same whether a person or an agent performs them.
 
+## Preferred method (v3): synthetic paste
+
+Sheets accepts a synthetic paste event on the active cell editor, so a whole block
+(e.g. all of Table 1, 48 rows × 3 columns) goes in with one call, **blank cells
+included** (so old data is cleared too).
+
+1. Jump to the tab first (`'Tab'!A1`, wait ~2 s — a first paste can be dropped
+   while a tab loads), then select the block's top-left cell via the Name box.
+2. In the page, dispatch:
+   ```js
+   (()=>{const dt=new DataTransfer();dt.setData('text/plain', TSV);
+   document.activeElement.dispatchEvent(new ClipboardEvent('paste',
+     {clipboardData:dt,bubbles:true,cancelable:true}));return 'ok'})()
+   ```
+3. Blocks: Table 1 → `D5` (48×3), Table 2 → `C57` (40×7, column H empty),
+   Table 3 → `C101` (7×1); titles are 1-cell pastes. `pipeline/mkbatch.py`
+   generates the full action list from the verifier's TSVs.
+4. Read the tab back via the gviz export and compare (`pipeline/mkcheck.py`).
+
+**New tab:** duplicate the *last* country tab (lands at the end of the country
+block), rename via right-click → Rename + select the name text with JS, then
+run the full paste. **Tracker rows:** locate by screenshot of column D, not gviz
+line numbers (off by one from row 13); Status option text is `Done ` (trailing space).
+
+The keyboard primitives below remain the fallback for small fixes.
+
 ## The primitives
 
 **Navigate to a cell/range**

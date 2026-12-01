@@ -1,0 +1,106 @@
+Source: gviz html export, sheet=Morocco, range A1:I110, read 2026-10-23 (get_page_text; empty rows collapsed).
+Row mapping inferred from template: T1 rows 5-52 (48 indicators contiguous), T2 rows 57-96, T3 rows 101-107.
+
+x Counntry Analysis: Morocco
+(1) Country Snapshot — Morocco
+Category Indicator / KPI Data / Finding Notes/ Interpretation Sources
+R5  Research & Development | R&D expenditure as % of GDP | ~0.71% of GDP (2010, dated) | Below OECD avg; limited public R&D | https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=MA
+R6  Number of STEM universities | 12 public universities; ~189 tech-focused institutes & schools | Large state engineering-school network (ENSA, EMI, INPT) | https://www.moroccodemia.com/en/higher-education-institutions-in-morocco/
+R7  Recent scientific publications | ~7,728 documents (2022); 6th in Africa | Scopus-indexed output; steady annual growth | https://www.scimagojr.com/countryrank.php?region=Africa
+R8  Number of research centers | MAScIR 11 centres; CNRST network | Applied materials, biotech, nanotech, photonics, energy | https://www.mascir.com
+R9  Researchers per million inhabitants | ~1,000-1,083 per million (UNESCO ~2016) | Below Tunisia; dated dataset | https://www.unesco.org/reports/science/2021/en/dataviz/researchers-million-habitants
+R10 University research focus areas | Renewables/solar, agritech, materials, biotech, AI, phosphate tech | Concentrated around UM6P-OCP & Green Energy Park | https://iresen.org
+R11 Number of patents | 644 patents granted 2023 (142 resident) | Growing; modest resident share | https://www.sabaip.com/morocco-innovation-growth-reflected-in-industrial-designs-and-patents/#:~:text=644
+R12 Research commercialization | MAScIR ~190 patents, 750 publications | Spin-off/tech-transfer pipeline, limited scale | https://www.mascir.com
+R13 Talent & Human Capital | Annual STEM graduates | ~11,000 engineers/yr; STEM ~29% of degrees | Figures vary by source/year | https://www.moroccoworldnews.com/2024/09/14464/morocco-trains-11-000-engineers-a-year#:~:text=engineers%20a%20year
+R14 Annual PhD graduates | (blank)
+R15 Engineers and scientists | ~8,000 IT engineers/technicians/yr | Sizeable pipeline; partial emigration | https://thearabweekly.com/morocco-tries-cope-brain-drain-skilled-expats-excel-abroad
+R16 DeepTech talent pool | 1337 & YouCode coding schools train AI/dev talent | Coding-school model at scale | https://1337.ma/en/
+R17 Brain drain | ~3,700 skilled leave/yr (~600 engineers) | Mainly to France/Europe | https://www.moroccoworldnews.com/2022/12/37907/brain-drain-3-700-doctors-engineers-leave-morocco-every-year#:~:text=leave%20Morocco%20every%20year
+R18 University clubs / student innovation groups | eSTEM Morocco (950+ girls); STEM Women Morocco | Active grassroots STEM engagement | https://leanin.org/circles/women-in-stem-morocco
+R19 Gender balance | 42% of engineering grads women; female labour participation ~20% | Strong enrollment, weak workforce translation | https://www.alestiklal.net/en
+R20 Diaspora engagement | FINCOME links diaspora professionals to national database | Results described as mixed | https://thearabweekly.com/morocco-tries-cope-brain-drain-skilled-expats-excel-abroad
+R21 Funding | Business angel networks | MoBAN (2019, GIZ); Angels4Africa | Nascent but growing | https://www.moban.ma/
+R22 DeepTech investors | UM6P Ventures (Deeptech fund); Al Mada Ventures ($110M) | Local VCs ~70% of 2024 capital | https://um6pventures.com/about
+R23 Total annual startup funding | $95M / 40 deals (2024) vs $33M (2023) | 88th global/9th Africa; small base | https://www.ainvest.com/news/morocco-startup-ecosystem-secures-94-96-million-2024-funding-2506/
+R24 Grants availability | Innov Invest Fund (TAMWILCOM, WB/EU); 2025 ~$269M initiative | Government-anchored funding pillar | https://www.innovinvest.ma/
+R25 Corporate funding / contracts | OCP/UM6P $200M Bidra agritech fund; MAD 1B OCP R&D 2025-28 | OCP dominant corporate R&D funder | https://www.foodbev.com/news/moroccan-university-and-fertiliser-giant-commit-200m-to-fund-agritech-start-ups
+R26 Startups & Innovation Output | Number of DeepTech exits | ~4-6 notable (DabaDoc, WaystoCap) | Exit market weak vs Egypt's 20+ | https://african.business/2026/03/innov-africa-deals/morocco-rising
+R27 Percentage / number of active DeepTech startups | ~20 identified; DeepTech ~10% of 2024 deals | Small but growing segment | https://tracxn.com/d/explore/deep-tech-startups-in-morocco/
+R28 Survival rate | (blank)
+R29 Founder background | (blank)
+R30 Size and maturity of DeepTech ventures | Most 2024 deals <$5M; Series A-B scarce | Concentrated in pre-seed/seed | https://african.business/2026/03/innov-africa-deals/morocco-rising
+R31 Infrastructure & Technology | Tech parks / labs | Technopark network (5 cities), 3,000+ startups; Green Energy Park | Mature MITC-managed infrastructure | https://www.technopark.ma
+R32 Technology adoption | (blank)
+R33 Hubs | UM6P Innovation Hub/Ben Guerir; Casablanca Technopark | Anchor hub is UM6P campus | https://timesofum6p.com
+R34 HPC / AI compute availability | Toubkal supercomputer (UM6P), 3.16 PFLOP/s | Africa's most powerful; A100/H100 GPUs | https://www.datacenterdynamics.com/en/news/university-morocco-africa-supercomputer-toubkal/#:~:text=Toubkal
+R35 Manufacturers / industrial base | Renault-Nissan Tangier (400k+ vehicles/yr); Safran; Tanger Med | Strong base for hardware/deeptech | https://africariskcontrol.com/analysis/moroccos-industrial-bet
+R36 DeepTech adoption / openness to innovation | (blank)
+R37 Regulation & Policy | Ease of doing business | 53rd (last Doing Business); B-READY 22nd | Framework changed; caution comparing | https://siteselection.com/new-world-bank-business-ready-rankings
+R38 Startup Act / startup regulation | No enacted Startup Act; MTNRA Startup Policy framework | Distinct from Tunisia/Senegal Acts | https://www.mmsp.gov.ma/fr/nos-metiers/startups
+R39 Government support programs | Innov Invest/TAMWILCOM; Digital Morocco 2030 (3,000 startups, 240k jobs) | Substantial, growing state commitment | https://maroc.ma/en/strategies-and-public-policies/digital-morocco-2030
+R40 IP protection | OMPIC national IP office; substantive patent exam since 2014 | Reform-oriented system | http://www.ompic.ma/en
+R41 National strategy | Digital Morocco 2030; Maroc IA 2030 AI strategy | Two complementary strategies | https://www.moroccoworldnews.com/2026/01/274765
+R42 Ministry in charge | Ministry of Digital Transition & Admin Reform (MTNRA); ADD implements | Multiple institutions share responsibility | https://www.mmsp.gov.ma/fr/nos-metiers/startups
+R43 Market & Industry | Key industries | Automotive, aerospace, phosphate/agritech (OCP), renewables, textiles, BPO | Manufacturing-led economy drives deep-tech demand | https://www.wammorocco.com/blogs/automotive-aerospace-moroccos-multi-sector-manufacturing-momentum
+R44 Corporate innovation | OCP R&D leader (AI/ML, drones, satellite imagery for agritech) | OCP dominant corporate innovator | https://industrywired.com/ocp-group-powering-innovation
+R45 Public-private partnerships | Green Energy Park (IRESEN+OCP+UM6P); MAD 1B OCP-Ministry R&D | Well-established PPP model | https://iresen.org
+R46 Industry demand for DeepTech | Automotive/aerospace + OCP agritech drive sensor/AI/robotics demand | Exists but not systematically documented | (no source)
+R47 Ecosystem Support | DeepTech programs | UM6P Ventures Deeptech fund; ALPHA10X-UM6P AI R&D | Concentrated around UM6P | https://um6pventures.com/
+R48 Events | GITEX Africa (Marrakech; 1,450+ exhibitors, 45,000+ visitors) | Continent's largest tech event | https://gitexafrica.com/
+R49 Accelerator programs | Dare Inc. (43 since 2015); Impact Lab (120+ since 2021) | Strong impact-tech accelerator segment | https://mcise.org/impact
+R50 Incubators / hubs | Technopark (5 cities); UM6P Ventures; H.SEVEN; Douar Tech | Multi-city landscape | https://www.afrilabs.com/hub_country/morocco/
+R51 Mentorship / expert networks | MoBAN & Angels4Africa; TechWomen | Combine capital and mentorship | https://www.moban.ma/
+R52 Donor / development support | World Bank ($650M digital/climate); GIZ; EU | Multiple major donors co-financing | https://www.worldbank.org/en/country/morocco
+
+(2) Country Snapshot — Morocco @
+Actor Type | Name | Category | Sector / Focus Area | Description | Website | General Contact Email | Notes
+R57 Government / Policy Actor | Ministry of Digital Transition and Administrative Reform | Ministry | Innovation Policy & Ecosystem Support | Oversees startup ecosystem & digital strategy | https://www.mmsp.gov.ma | | Implements Digital Morocco 2030
+R58 Digital Development Agency (ADD) | Public agency | Innovation Policy & Ecosystem Support | Implements the national digital strategy | https://add.gov.ma | | Co-organizes GITEX Africa
+R59 CNRST | Research council | Science-Based Innovation | Coordinates and funds scientific research | https://www.cnrst.ma | | National research network
+R60 OMPIC | IP office | Innovation Policy & Ecosystem Support | National industrial & commercial property office | http://www.ompic.ma/en | | 644 patents granted 2023
+R61 TAMWILCOM | State financing | Innovation Policy & Ecosystem Support | Manages the Innov Invest Fund | https://www.innovinvest.ma | | World Bank/EU backed
+R62 Ministry of Higher Education, Scientific Research and Innovation | Ministry | Science-Based Innovation | Steers national R&D and university-industry programs | https://www.enssup.gov.ma | | Co-funds MAD 1B OCP program
+R63 Universities | Universite Mohammed VI Polytechnique (UM6P) | Research university | Science-Based Innovation | Private research university: AI, agritech, energy, materials | https://www.um6p.ma | | Hosts Toubkal supercomputer
+R64 Universite Mohammed V de Rabat | Public university | Engineering & Applied Technology | Home to EMI engineering school; nanosatellite project | https://www.um5.ac.ma | | Launched university nanosatellites
+R65 Al Akhawayn University | University | Engineering & Applied Technology | English-language university; strong science & engineering | https://aui.ma | | AI/robotics/big data programs
+R66 ENSIAS | Engineering school | AI & Machine Learning | Public school: AI, big data, intelligent systems | https://ensias.um5.ac.ma | | Leading public AI education
+R67 INPT | Engineering school | Software & Digital Infrastructure | Telecom/ICT institute; AI and data science degrees | https://www.inpt.ac.ma | | Telecom/digital talent
+R68 Cadi Ayyad University (UCA) | Public university | Science-Based Innovation | Marrakech university; CNRST program partner | https://www.uca.ma | | Regional research hub
+R69 Research Institutes | MAScIR | Research foundation | Biotech & Biomedical Research | Applied research: nanomaterials, biotech, microelectronics | https://www.mascir.com | | 190 patents filed, 750 publications
+R70 IRESEN | Research institute | Climate Tech & Low-Carbon Materials | Solar and renewable energy innovation | https://iresen.org | | Co-operates Green Energy Park
+R71 Green Energy Park | Research platform | Climate Tech & Low-Carbon Materials | Solar/renewable energy research & testing (Benguerir) | https://iresen.org | | IRESEN-OCP-UM6P facility
+R72 Royal Centre for Space Studies & Research (CRTS) | Space research | Engineering & Applied Technology | National space research; nanosatellite program | https://www.crts.gov.ma | | Partnered on UM5 satellites
+R73-74 (blank)
+R75 Startups | Chari.ma | B2B e-commerce/fintech | Software & Digital Infrastructure | B2B e-commerce & fintech for traditional retail (YC-backed) | https://www.chari.ma | | ~$100M valuation
+R76 HexaBiogen | Biotech startup | Biotech & Biomedical Research | Biotech/deeptech startup | https://tracxn.com/d/explore/deep-tech-startups-in-morocco | | Among Morocco's ~20 deeptech startups
+R77 I-Sense | Sensor startup | IoT & Big Data | Sensor technology deeptech startup | https://tracxn.com/d/explore/deep-tech-startups-in-morocco | | Among ~20 deeptech startups
+R78 Konfigear | Hardware startup | Hardware & Industrial Technology | Deeptech hardware startup | https://tracxn.com/d/explore/deep-tech-startups-in-morocco | | Among ~20 deeptech startups
+R79 DabaDoc | HealthTech startup | HealthTech & Diagnostics | Healthtech platform; a notable exit | https://www.dabadoc.com | | Cited as notable exit
+R80 (blank)
+R81 Investors | UM6P Ventures | Corporate VC | Innovation Policy & Ecosystem Support | UM6P corporate VC; runs Deeptech Ventures fund | https://um6pventures.com | | ~70% of 2024 capital (with Al Mada)
+R82 Al Mada Ventures | VC fund | Innovation Policy & Ecosystem Support | Africa-focused $110M VC fund | https://techcrunch.com/2023/12/20/al-mada-ventures-the-110m-fund-for-africans-by-africans/ | | Leading co-investor
+R83 MoBAN | Angel network | Innovation Policy & Ecosystem Support | Business angel network (2019, GIZ) | https://www.moban.ma | | Seed capital & mentorship
+R84 Bidra Innovation Ventures | Agritech fund | Agriculture & Food Systems | $200M agritech fund (OCP + UM6P) | https://www.foodbev.com/news/moroccan-university-and-fertiliser-giant-commit-200m-to-fund-agritech-start-ups | | Expanded from $50M
+R85 Angels4Africa | Angel network | Innovation Policy & Ecosystem Support | Business angel network by La Factory | https://industries.ma/angels4africa-et-moban-deux-business-angels-voient-le-jour-au-maroc | | Early-stage support
+R86 Innov Invest Fund (TAMWILCOM) | State fund | Innovation Policy & Ecosystem Support | State-backed grants, loans and equity | https://www.innovinvest.ma | | World Bank/EU co-financed
+R87 Incubator / Infrastructure/ Accelerator | Technopark (MITC) | Incubator network | Innovation Policy & Ecosystem Support | National tech incubator network (5 cities) | https://www.technopark.ma | | 3,000+ startups since 2001
+R88 Dare Inc | Accelerator | Innovation Policy & Ecosystem Support | Impact-driven early-stage accelerator | https://vc4a.com/dare-inc | | 43 startups since 2015
+R89 Impact Lab | Incubator | Innovation Policy & Ecosystem Support | Casablanca incubator for impact startups | https://mcise.org/impact | | 120+ startups since 2021
+R90 1337 Coding School | Coding school | Software & Digital Infrastructure | Free peer-learning coding school (OCP) | https://1337.ma/en | | Feeds AI/dev talent
+R91 YouCode | Coding school | Software & Digital Infrastructure | Inclusive coding school network | https://www.ocpgroup.ma/en | | OCP-backed
+R92 UM6P Innovation Hub | Innovation hub | Science-Based Innovation | Central innovation/research hub at UM6P | https://timesofum6p.com | | Hosts Toubkal
+R93 Business Support Organization | CGEM | Employers' confederation | Innovation Policy & Ecosystem Support | Main private-sector body; startup support | (no website) | |
+R94 Development Partner | World Bank | Development partner | Innovation Policy & Ecosystem Support | $650M program incl. $250M Digital Transformation (DTAP) | https://www.worldbank.org | |
+R95 Development Partner / Ecosystem Mapping | GIZ | Development partner | Innovation Policy & Ecosystem Support | German dev agency; digital & entrepreneurship programs | https://www.giz.de | |
+R96 Ecosystem Data Source | StartupBlink | Ecosystem index | Innovation Policy & Ecosystem Support | Ranked 88th global / 9th Africa (2025) | https://www.startupblink.com | |
+
+(3) Country Mini Analysis Following the Mapping
+Analysis Area | Morocco — Preliminary Reading
+R101 Overall DeepTech maturity | Emerging/early-growth. Strong research infrastructure (Toubkal supercomputer, UM6P) and industrial demand, but a small (~20-firm) DeepTech base and thin exit history.
+R102 Key strengths | World-class HPC/AI compute (Toubkal), OCP-UM6P anchor, automotive & aerospace industrial base, active local VC (UM6P Ventures, Al Mada).
+R103 Main gaps | Low R&D spend (~0.7% of GDP), weak late-stage financing, scarce exits, brain drain, and unclear/informal startup regulation.
+R104 Most promising DeepTech opportunity areas | AgriTech, renewables & green hydrogen, and applied AI.
+R105 Ecosystem model | Hub-and-spoke around UM6P/OCP, complemented by the state Technopark network and donor co-financing (World Bank, GIZ).
+R106 Preliminary classification | Advanced-emerging DeepTech ecosystem; a regional leader in North/Francophone Africa.
+R107 What to investigate next | Verify R&D-to-GDP figure, confirm Startup Act status, PhD output counts, and startup survival/founder data.

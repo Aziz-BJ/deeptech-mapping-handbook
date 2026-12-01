@@ -1,0 +1,105 @@
+Côte d’Ivoire tab — snapshot read 2026-10-23 via gviz html (A1:I110). Row numbers inferred: gviz drops fully blank rows; layout mapped against template (blank rows: 3, 53, 55?, 62, 97/99).
+Columns: B Category/ActorType | C Indicator/Name | D Finding/Category | E Note/Sector | F Source/Description | G Website | H Contact | I Notes
+
+R1  B: Country Analysis: Côte d’Ivoire
+R3  (B3 title absent — no "(1) Country Snapshot — Côte d’Ivoire")
+R4  header: Category | Indicator / KPI | Data / Finding | Notes/ Interpretation | Sources
+R5  R&D expenditure as % of GDP | R&D exp: <0.10% GDP | Very low investment in R&D compared to peers. | https://grokipedia.com/page/science_and_technology_in_ivory_coast
+R6  Number of STEM universities | STEM uni: 10+ | Growing number of STEM universities and a planned AI university. | https://www.eclbs.eu/post/list-of-universities-in-cote-d-ivoire
+R7  Recent scientific publications | Sci pubs: ~13,500/yr | Research output is growing steadily. | https://www.researchgate.net/topic/Cote-dIvoire/publications
+R8  Number of research centers | Res centers: 15+ | Basic research infrastructure with some specialized centers. | https://www.researchgate.net/
+R9  Researchers per million inhabitants | Res/million: 64 | Very low researcher density. | https://data.worldbank.org/indicator/SP.POP.SCIE.RD.P6?locations=CI
+R10 University research focus areas | Focus: AgriTech, AI | Strong focus on agriculture and a new push for AI. | https://www.wearetech.africa/
+R11 Number of patents | Patents: ~17/yr | Very limited patent activity. | https://www.wipo.int/gii-ranking/en/cote-d-ivoire
+R12 Research commercialization | Commercialization: Early stage | Commercialization of research remains at an early stage. | https://www.foundersfactory.africa/
+R13 Annual STEM graduates | STEM grads: Growing | Increasing pipeline of STEM graduates. | https://www.unesco.org/
+R14 Annual PhD graduates | PhD grads: Limited | Limited number of advanced research graduates. | https://www.unesco.org/
+R15 Engineers and scientists | Eng & sci: Moderate density | Moderate availability of technical professionals. | https://www.unesco.org/
+R16 DeepTech talent pool | DT talent: Emerging (AI, AgriTech) | Emerging DeepTech talent pool. | https://www.wearetech.africa/
+R17 Brain drain | Brain Drain: High | Skilled professionals often seek opportunities abroad. | https://data.worldbank.org/
+R18 University clubs / student innovation groups | Clubs: Emerging | Active student participation in innovation activities is growing. | https://www.afrilabs.com/
+R19 Gender balance | Gender: ~20% Women | Gender diversity remains a challenge in STEM fields. | https://www.unesco.org/
+R20 Diaspora engagement | Diaspora: Growing | Diaspora engagement is adding momentum through capital and mentorship. | https://african.business/
+R21 Business angel networks | Angels: 5+ Networks | Growing angel investment ecosystem. | https://www.foundersfactory.africa/
+R22 DeepTech investors | Investors: Saviu Ventures, Mstudio | Presence of specialized venture builders and investors. | https://africanoperator.substack.com/
+R23 Total annual startup funding | Total fund: ~$33M (2024) | Startup funding saw a decline but remains significant in the region. | https://www.eastafricanherald.com/
+R24 Grants availability | Grants: Moderate | Government launched a $178M fund (Startup Boost Capital) to bridge the seed funding gap. | https://www.wearetech.africa/
+R25 Corporate funding / contracts | Corp funding: Moderate | Corporate partnerships are growing. | https://african.business/
+R26 Number of DeepTech exits | Exits: Few | Early signs of exits, such as Saviu Ventures exiting a logistics platform. | https://www.africaprivateequitynews.com/
+R27 Percentage / number of active DeepTech startups | % active DT: <5% | DeepTech remains a very small segment, with only a few companies operating in the space. | https://www.foundersfactory.africa/
+R28 Survival rate | Survival: Low/Moderate | Startup sustainability remains a challenge. | https://african.business/
+R29 Founder background | Founders bg: Ex-Corporate, Agri | Founders often bring corporate and agricultural sector experience. | https://african.business/
+R30 Size and maturity of DeepTech ventures | Maturity: Early stage | DeepTech ventures are still in their infancy. | https://www.foundersfactory.africa/
+R31 Tech parks / labs | Parks: VITIB | VITIB is a major technology park aiming to accelerate innovation. | https://www.wearetech.africa/
+R32 Technology adoption | Adoption: Growing (FinTech, AgriTech) | Technology adoption is increasing across key sectors. | https://african.business/
+R33 Hubs | Hubs: 30+ | Growing network of innovation hubs and startup spaces. | https://www.afrilabs.com/
+R34 HPC / AI compute availability | HPC/AI: Emerging | Computing infrastructure is improving, supported by the planned AI university. | https://www.wearetech.africa/
+R35 Manufacturers / industrial base | Manufacturers: Moderate (Agri-processing) | Industrial base is largely centered around agriculture and cocoa. | https://african.business/
+R36 DeepTech adoption / openness to innovation | Adoption: Early Adopters | Market is receptive to innovative technologies. | https://african.business/
+R37 Ease of doing business | Ease of Bus: Moderate | Business environment is improving. | https://data.worldbank.org/
+R38 Startup Act / startup regulation | Startup Act: Yes (Nov 2023) | Startup Act adopted in November 2023 to provide incentives and labeling. | https://startupgraveyard.africa/
+R39 Government support programs | Gov support: Startup Boost Capital | Government actively supports startups with new funding initiatives. | https://www.wearetech.africa/
+R40 IP protection | IP protection: Moderate | IP protection exists but could be strengthened. | https://www.wipo.int/
+R41 National strategy | Nat strategy: Côte d'Ivoire Numérique 2030 | Clear national digital strategy aiming for 10% GDP contribution by 2028. | https://www.wearetech.africa/
+R42 Ministry in charge | Ministry: Digital Economy | Government ministries play an active role in ecosystem development. | https://www.economie-ivoirienne.ci/
+R43 Key industries | Ind diversity: High (Agri, Energy) | Agriculture and energy sectors offer strong innovation opportunities. | https://african.business/
+R44 Corporate innovation | Corp innov: Moderate | Corporate innovation activity is growing. | https://african.business/
+R45 Public-private partnerships | PPP: Growing | Collaboration between government and private sector is increasing. | https://african.business/
+R46 Industry demand for DeepTech | Demand: Moderate (AgriTech, FinTech) | Demand for DeepTech solutions is rising in key industries. | https://african.business/
+R47 DeepTech programs | DT progs: Mstudio | Venture builders like Mstudio are driving the creation of tech startups. | https://africanoperator.substack.com/
+R48 Events | Events: ViVatech (Tech Ivoire) | Participation in major international events increases visibility. | https://www.youtube.com/
+R49 Accelerator programs | Partnerships: Active (Mstudio) | Accelerators and venture studios provide useful support. | https://africanoperator.substack.com/
+R50 Incubators / hubs | Incubators: Incub'Ivoir, ZEBOX | Expanding incubator network, including specialized agritech incubators. | https://www.intracen.org/
+R51 Mentorship / expert networks | Mentorship: Growing | Access to mentors is improving through hubs and incubators. | https://www.intracen.org/
+R52 Donor / development support | Donors: Active (JICA, EU) | Development partners and the EU play a significant role in ecosystem growth. | https://www.intracen.org/
+R54 B: Country Snapshot Template @
+R56 header: Actor Type | Name | Category | Sector / Focus Area | Description | Website | General Contact Email | Notes
+R57 Ministère de la Transition Numérique et de la Digitalisation | National government ministry | Digital Transformation & Digital Economy | Lead ministry for the digital transition... | https://www.telecom.gouv.ci/ | | Owns national digital strategy.
+R58 ARTCI | Telecom/ICT regulator | Software & Digital Infrastructure | National regulator for telecoms and ICT... | https://www.artci.ci/ | | Sector regulator.
+R59 ANSUT | Public digital-infrastructure agency | Software & Digital Infrastructure | State agency financing universal telecom/digital infra... | https://www.ansut.ci/ | | Builds national digital infrastructure.
+R60 Startup Act Côte d'Ivoire (2023) | National strategy / law | Innovation Policy & Ecosystem Support | National startup legislation (adopted 2023)... | https://www.telecom.gouv.ci/ | | Anchors national startup policy.
+R61 MESRS | National government ministry | Science-Based Innovation | Ministry overseeing higher education, research... | https://www.enseignement.gouv.ci/ | | National research/innovation policy.
+R62 (blank)
+R63 Université Félix Houphouët-Boigny (UFHB) | Public research university | Science-Based Innovation | flagship university (Abidjan) | https://www.univ-fhb.edu.ci/ | | Flagship national university.
+R64 INP-HB | Public polytechnic / engineering | Engineering & Applied Technology | Top engineering institute (Yamoussoukro) | https://inphb.ci/ | | Leading engineering school.
+R65 "cole Supérieure Africaine des TIC (ESATIC)" [sic, É missing] | Public ICT university | Software & Digital Infrastructure | ICT/telecom university | https://www.esatic.ci/ | | Dedicated ICT university.
+R66 Université Virtuelle de Côte d'Ivoire (UVCI) | Public digital university | Software & Digital Infrastructure | National online university | https://uvci.edu.ci/ | | Digital-skills at scale.
+R67 Université Nangui Abrogoua | Public research university | Biotech & Biomedical Research | natural sciences, biotech, environment | https://www.una.ci/ | | Science & biotech research.
+R68 Université Alassane Ouattara (Bouaké) | Public research university | Science-Based Innovation | Regional research university | https://www.uao.edu.ci/ | | Regional research university.
+R69 CNRA | National agricultural research institute | Agriculture & Food Systems | agri research (cocoa, coffee) | https://www.cnra.ci/ | | Anchors agri research.
+R70 Institut Pasteur de Côte d'Ivoire (IPCI) | Biomedical research institute | Biotech & Biomedical Research | disease research, diagnostics | https://www.pasteur.ci/ | | Biomedical research leader.
+R71 CSRS | Research institute | Science-Based Innovation | multidisciplinary research centre Abidjan | https://www.csrs.ci/ | | Multidisciplinary research base.
+R72 LANADA | National laboratory | Agriculture & Food Systems | agri & veterinary lab | https://www.lanada.ci/ | | Agri/veterinary labs.
+R73 ANADER | Public rural-development agency | Agriculture & Food Systems | agri advisory & extension | https://www.anader.ci/ | | Agri extension & tech transfer.
+R74 "Link" (stray text, only content on row)
+R75 CinetPay | Fintech (payments) startup | Software & Digital Infrastructure | Payment aggregator, founded 2016 Abidjan | https://cinetpay.com/ | | Payments infrastructure.
+R76 Julaya | Fintech (B2B payments) startup | Software & Digital Infrastructure | B2B digital accounts | https://julaya.co/ | | B2B payments platform.
+R77 Djamo | Fintech (neobank) startup | Software & Digital Infrastructure | consumer neobank app | https://www.djamo.com/ | | Leading Ivorian neobank.
+R78 WeFly Agri | Agri-drone / agritech startup | Hardware & Industrial Technology | drones for farm mapping | https://weflyagri.com/ | | Drone-based farm management.
+R79 Investiv | Agri-drone / agritech startup | Hardware & Industrial Technology | drones precision ag | https://www.investiv.ci/ | | Precision-ag drones.
+R80 ANKA (ex-Afrikrea) | E-commerce SaaS startup | Software & Digital Infrastructure | sell/pay/ship platform | https://anka.africa/ | | Cross-border commerce SaaS.
+R81 Comoé Capital | VC / SME investor | Software & Digital Infrastructure | Abidjan impact investor | https://www.comoecapital.com/ | | Local SME risk-capital.
+R82 Saviu Ventures | VC firm | Software & Digital Infrastructure | early-stage Francophone VC | https://www.saviu.vc/ | | Francophone early-stage VC.
+R83 Adiwale Partners | PE firm | Software & Digital Infrastructure | West Africa PE (Abidjan) | https://www.adiwalepartners.com/ | | Regional growth-equity.
+R84 Janngo Capital | VC firm | Software & Digital Infrastructure | gender-balanced pan-African VC | https://www.janngo.africa/ | | Inclusive-tech VC.
+R85 Partech Africa | VC firm | Software & Digital Infrastructure | Africa arm of Partech | https://partechpartners.com/ | | Largest Africa-focused VC.
+R86 Seedstars | Global VC / accelerator | Software & Digital Infrastructure | emerging-market investor/accelerator | https://www.seedstars.com/ | | Emerging-market accelerator-VC.
+R87 VITIB (Mahatma Gandhi Technology Park) | Tech park (free zone) | Software & Digital Infrastructure | Grand-Bassam ICT/biotech free zone | https://www.vitib.ci/ | | National tech-park free zone.
+R88 Orange Corners Côte d'Ivoire | Corporate incubator / accelerator | Software & Digital Infrastructure | "(Orange / Dutch government)" | https://orangecorners.com/ | | Corporate-backed incubator.
+R89 Seedstars Abidjan | Innovation hub / accelerator | Software & Digital Infrastructure | local hub | https://www.seedstars.com/ | | Acceleration & community.
+R90 Jokkolabs Abidjan | Innovation hub / accelerator | Software & Digital Infrastructure | Jokkolabs node | https://jokkolabs.net/ | | Open-innovation hub.
+R91 Fondation Jeunesse Numérique (FJN) | Digital-skills foundation / incubator | Software & Digital Infrastructure | youth digital skills | https://fjn.ci/ | | Youth digital-skills & incubation.
+R92 Impact Hub Abidjan | Innovation hub / co-working | Software & Digital Infrastructure | Impact Hub network | https://abidjan.impacthub.net/ | | Impact-focused hub.
+R93 GOTIC-CI | ICT industry association | Innovation Policy & Ecosystem Support | ICT operators grouping | https://gotic.ci/ | | National ICT industry body.
+R94 African Development Bank (AfDB) | Multilateral development bank | Innovation Policy & Ecosystem Support | HQ Abidjan | https://www.afdb.org/ | | HQ in Abidjan; funds innovation.
+R95 Digital Africa | Innovation financing initiative | Innovation Policy & Ecosystem Support | French-backed, Fuzé | https://digital-africa.co/ | | Francophone startup financier.
+R96 Briter Bridges | Market intelligence / data platform | Innovation Policy & Ecosystem Support | African startup data | https://briterbridges.com/ | | African ecosystem data provider.
+R98 (3) Country Mini Analysis Following the Mapping
+R100 Analysis Area | Preliminary Reading   (C100 does not name the country)
+R101 Overall DeepTech maturity | Nascent to early-stage DeepTech ecosystem. ... low R&D investment, few patents, limited commercialization.
+R102 Key strengths | ... Startup Act and Startup Boost Capital, expanding hubs ...
+R103 Main gaps | very low R&D spending, limited research capacity ... Brain drain ...
+R104 Most promising DeepTech opportunity areas | AgriTech, climate, energy, AI, fintech infra ...
+R105 Ecosystem model | Government- and donor-supported ecosystem with growing private-sector activity ...
+R106 Preliminary classification | Emerging/nascent DeepTech ecosystem with strong future potential ...
+R107 What to investigate next | TTOs? patents/spin-offs? truly DeepTech vs digital? effectiveness of new funds? tech parks research facilities? industries with real demand?

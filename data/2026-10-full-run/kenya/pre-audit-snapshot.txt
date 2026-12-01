@@ -1,0 +1,109 @@
+KENYA TAB — snapshot read 2026-10-23 via gviz out:html (A1:I110, headers=0)
+Row map inferred from DOM: gviz drops fully blank rows. Non-blank cells by row:
+B1 = "Country Analysis: Kenya" ; B3 = (blank) ; row 4 = header (Category / Indicator / Data / Notes / Sources)
+Table 1 rows 5-52 all have C,D,E,F filled. B54 = "Country Snapshot Template @" (I54 also non-blank) ; row 56 = T2 header.
+Table 2: 57-61 Gov (row 62 blank) ; 63-68 Universities ; 69-73 Research Institutes ; G74 = "Link" (stray) ; 75-80 Startups ; 81-86 Investors ; 87-92 Incubators ; 93-96 BSO/DevPartner/DevPartner-Eco/DataSource. Column H blank on all actor rows (H56 is header only). Column I = Notes.
+B99 = "(3) Country Mini Analysis Following the Mapping" ; C100 = "< Preliminary Reading" ; rows 101-107 B+C filled.
+
+---- RAW TEXT (get_page_text) ----
+Country Analysis: Kenya
+Category Indicator / KPI Data / Finding Notes/ Interpretation Sources
+R5  Research & Development | R&D expenditure as % of GDP | R&D exp: ~0.80% GDP | Moderate investment in research with potential for growth. | https://data.worldbank.org/
+R6  Number of STEM universities | STEM uni: 15+ | Growing STEM education ecosystem. | https://essa-africa.org/
+R7  Recent scientific publications | Sci pubs: ~5,000/yr | Research output is steadily increasing. | https://www.scimagojr.com/
+R8  Number of research centers | Res centers: 30+ | Basic but expanding research infrastructure. | https://essa-africa.org/
+R9  Researchers per million inhabitants | Res/million: 169 | Relatively small research workforce. | https://data.worldbank.org/
+R10 University research focus areas | Focus: AgriTech, Climate | Strong focus on agriculture and climate-related innovation. | https://essa-africa.org/
+R11 Number of patents | Patents: 341 (2023) | Limited patent activity compared to leading ecosystems. | https://www.wipo.int/web-publications/ip-facts-and-figures-2024/en/patents-and-utility-models.html
+R12 Research commercialization | Commercialization: Early stage | Commercialization of research remains at an early stage. | https://essa-africa.org/
+R13 Talent & Human Capital | Annual STEM graduates | STEM grads: ~25,000/yr | Growing pipeline of STEM graduates. | https://essa-africa.org/
+R14 Annual PhD graduates | PhD grads: ~400/yr | Limited number of advanced research graduates. | https://essa-africa.org/
+R15 Engineers and scientists | Eng & sci: Moderate density | Moderate availability of technical professionals. | https://essa-africa.org/
+R16 DeepTech talent pool | DT talent: Emerging (CleanTech) | Emerging DeepTech talent, particularly in CleanTech. | https://briterbridges.com/
+R17 Brain drain | Brain Drain: Moderate | Some talent leaves the country, but impact is manageable. | https://data.worldbank.org/
+R18 University clubs / student innovation groups | Clubs: Common (Robotics/AI) | Active student participation in innovation activities. | https://essa-africa.org/
+R19 Gender balance | Gender: ~30% Women | Gender diversity remains a challenge in STEM fields. | https://essa-africa.org/
+R20 Diaspora engagement | Diaspora: High (Returning capital) | Strong diaspora engagement supports investment and expertise transfer. | https://thebigdeal.substack.com/
+R21 Funding | Business angel networks | Angels: 5+ Networks | Developing angel investment ecosystem. | https://thebigdeal.substack.com/
+R22 DeepTech investors | Investors: Novastar, Factor[e] | Impact investors play an important role in DeepTech funding. | https://thebigdeal.substack.com/
+R23 Total annual startup funding | Total fund: ~$1.04B (Debt heavy) | Strong startup funding, though much comes from debt and development finance. | https://thebigdeal.substack.com/
+R24 Grants availability | Grants: Moderate (Donors) | Moderate access to grants and donor funding. | https://thebigdeal.substack.com/
+R25 Corporate funding / contracts | Corp funding: Mod (Safaricom) | Corporate partnerships can help startups access markets. | https://briterbridges.com/
+R26 Startups & Innovation Output | Number of DeepTech exits | Exits: Gro Intelligence | Successful exits demonstrate potential for DeepTech ventures. | https://startupgenome.com/
+R27 Percentage / number of active DeepTech startups | % active DT: ~8% of tech ecosystem | DeepTech remains a small but growing part of the startup ecosystem. | https://startupgenome.com/
+R28 Survival rate | Survival: Low/Moderate | Startup sustainability remains a challenge. | https://startupgenome.com/
+R29 Founder background | Founders bg: Ex-NGO, Expat | Many founders bring development-sector and international experience. | https://briterbridges.com/
+R30 Size and maturity of DeepTech ventures | Patents: ~150/yr | Limited patent activity reflects an early-stage DeepTech ecosystem. | https://startupgenome.com/
+R31 Infrastructure & Technology | Tech parks / labs | Parks: Konza Technopolis | Flagship technology parks support innovation growth. | https://konza.go.ke/
+R32 Technology adoption | Adoption: High (Mobile money, AgTech) | Technology adoption is increasing across key sectors. | https://konza.go.ke/
+R33 Hubs | Hubs: 50+ | Growing network of innovation hubs and startup spaces. | https://startupgenome.com/
+R34 HPC / AI compute availability | HPC/AI: Moderate (Cloud) | Computing infrastructure is improving through cloud access. | https://konza.go.ke/
+R35 Manufacturers / industrial base | Manufacturers: Emerging (Solar) | Manufacturing capability is emerging, especially in clean energy. | https://konza.go.ke/
+R36 DeepTech adoption / openness to innovation | Adoption: Early Adopters | Market is receptive to innovative technologies. | https://konza.go.ke/
+R37 Regulation & Policy | Ease of doing business | Ease of Bus: Mod to Easy | Relatively favorable business environment for startups. | https://data.worldbank.org/
+R38 Startup Act / startup regulation | Startup Act: In Process | Startup-focused regulations are being developed. | https://startupgraveyard.africa/blog/the-state-of-startup-acts-in-africa-2025
+R39 Government support programs | Gov support: Whitebox Kenya | Government is increasingly supporting innovation and entrepreneurship. | https://konza.go.ke/
+R40 IP protection | IP protection: Moderate | IP protection exists but could be strengthened. | https://www.wipo.int/global_innovation_index/en/
+R41 National strategy | Nat strategy: Digital Blueprint | National digital strategy provides direction for technology growth. | https://konza.go.ke/
+R42 Ministry in charge | Ministry: MoICDE | Government agencies are becoming more involved in ecosystem development. | https://www.unesco.org/en/articles/advancing-kenyas-digital-future-15-innovation-hubs-selected-through-digiken-initiative
+R43 Market & Industry | Key industries | Ind diversity: Mod (Agri, Climate) | Agriculture and climate sectors offer strong innovation opportunities. | https://briterbridges.com/
+R44 Corporate innovation | Corp innov: Mod (Safaricom) | Corporate innovation activity is growing. | https://briterbridges.com/
+R45 Public-private partnerships | PPP: Growing | Collaboration between government and private sector is increasing. | https://konza.go.ke/
+R46 Industry demand for DeepTech | Demand: High (Agri, CleanTech) | Demand for DeepTech solutions is rising in key industries. | https://briterbridges.com/
+R47 Ecosystem Support | DeepTech programs | DT progs: Villgro Africa | Specialized programs help nurture DeepTech startups. | https://startupgenome.com/
+R48 Events | Events: Africa Tech Summit | Major ecosystem events increase visibility and networking opportunities. | https://startupgenome.com/
+R49 Accelerator programs | Partnerships: Mod (Donors) | Accelerators provide useful support, often backed by donors. | https://startupgenome.com/
+R50 Incubators / hubs | Incubators: 50+ (iHub) | Expanding incubator and innovation hub network. | https://ihub.co.ke/
+R51 Mentorship / expert networks | Mentorship: Accessible | Access to mentors and expert networks is improving. | https://startupgenome.com/
+R52 Donor / development support | Donors: High (UN, USAID) | Development partners play a significant role in ecosystem growth. | https://data.worldbank.org/
+B54 Country Snapshot Template @
+R56 header: Actor Type | Name | Category | Sector / Focus Area | Description | Website | General Contact Email | Notes
+R57 Government / Policy Actor | Ministry of Information, Communications & the Digital Economy | National government ministry | Digital Transformation & Digital Economy | Lead ministry for ICT and the digital economy; drives Kenya's digital transformation, connectivity and the Digital Master Plan 2022-2032. | https://ict.go.ke/ | | Owns Kenya's Digital Economy agenda.
+R58 Kenya National Innovation Agency (KeNIA) | State innovation agency | Innovation Policy & Ecosystem Support | State corporation (STI Act 2013) that develops and manages the national innovation system, links research to enterprise and runs the national startup registry. | https://kenia.go.ke/ | | Implements the Startup Bill / national registry.
+R59 ICT Authority (ICTA) | Public ICT agency | Software & Digital Infrastructure | Government agency delivering ICT infrastructure, digital skills and e-government, and championing the local technology industry. | https://icta.go.ke/ | | Runs Ajira/Digital Talent programmes.
+R60 National Research Fund (NRF Kenya) | Public research funder | Science-Based Innovation | National fund financing scientific research, innovation grants and research infrastructure across universities and institutes. | https://researchfund.go.ke/ | | Primary national research funder.
+R61 Kenya Vision 2030 / Digital Master Plan | National strategy | Digital Transformation & Digital Economy | Long-term development blueprint (Vision 2030) plus the Digital Economy Blueprint and Digital Master Plan 2022-2032 guiding STI and digital priorities. | https://vision2030.go.ke/ | | Frames national STI/digital strategy.
+R62 (blank)
+R63 Universities | University of Nairobi | Public research university | Science-Based Innovation | Kenya's largest and oldest university with broad research strength and active innovation/incubation (C4DLab). | https://www.uonbi.ac.ke/ | | Hosts C4DLab innovation hub.
+R64 Jomo Kenyatta University of Agriculture and Technology (JKUAT) | Public research university | Engineering & Applied Technology | Technology-focused university strong in engineering, agriculture and applied sciences; runs incubation and a science/technology park. | https://www.jkuat.ac.ke/ | | Strong engineering/agritech base.
+R65 Strathmore University | Private research university | Software & Digital Infrastructure | Leading private university with strong computing; home to @iLabAfrica and @iBizAfrica research/incubation centres. | https://strathmore.edu/ | | Runs @iLabAfrica research centre.
+R66 Kenyatta University | Public research university | Science-Based Innovation | Large public university with health, science and engineering research and a Chandaria business innovation/incubation centre. | https://www.ku.ac.ke/ | | Hosts Chandaria innovation centre.
+R67 Dedan Kimathi University of Technology (DeKUT) | Public research university | Engineering & Applied Technology | Technology university (Nyeri) focused on engineering, with strengths in IoT and a technology innovation/incubation hub. | https://www.dkut.ac.ke/ | | IoT and applied-tech focus.
+R68 Moi University | Public research university | Science-Based Innovation | Research university with science, engineering and health faculties contributing to the national research base. | https://www.mu.ac.ke/ | | Broad research faculties.
+R69 Research Institutes | Kenya Medical Research Institute (KEMRI) | National research council | HealthTech & Diagnostics | State corporation (est. 1979) and regional leader in human-health research, diagnostics and vaccine/clinical research. | https://www.kemri.go.ke/ | | Leading African health-research centre.
+R70 Kenya Agricultural & Livestock Research Organization (KALRO) | National research council | Agriculture & Food Systems | National body coordinating agricultural and livestock research, crop/seed improvement and agri-innovation. | https://www.kalro.org/ | | Anchors agritech research.
+R71 International Centre of Insect Physiology and Ecology (icipe) | International research institute | Biotech & Biomedical Research | Nairobi-based research centre on insect science for health, agriculture and environment (vector control, biocontrol, insect-based products). | https://www.icipe.org/ | | World-leading insect-science institute.
+R72 International Livestock Research Institute (ILRI) | International research institute | Agriculture & Food Systems | CGIAR research institute headquartered in Nairobi focused on livestock, genomics and One Health for the developing world. | https://www.ilri.org/ | | Global livestock-research hub (Nairobi HQ).
+R73 Kenya Industrial Research and Development Institute (KIRDI) | National research institute | Hardware & Industrial Technology | National institute for industrial and engineering R&D, prototyping and technology incubation for manufacturing. | https://www.kirdi.go.ke/ | | Industrial R&D and prototyping.
+R74 G74 = "Link" (stray)
+R75 Startups | BasiGo | E-mobility startup | Hardware & Industrial Technology | Electric-bus company assembling EVs in Kenya with a Pay-As-You-Drive financing model; expanding across East Africa. | https://www.basigo.com/ | | Local high-volume e-bus assembly.
+R76 Roam | E-mobility startup | Hardware & Industrial Technology | Designs and builds electric motorcycles, buses and charging infrastructure from its Nairobi facility (formerly Opibus). | https://www.roam-electric.com/ | | EV design and manufacturing.
+R77 Apollo Agriculture | AI agritech startup | Agriculture & Food Systems | Uses machine learning, satellite data and mobile tech to provide smallholder farmers with credit, inputs and advisory; raised a $40M Series B. | https://www.apolloagriculture.com/ | | ML-driven farmer financing.
+R78 Amini | Space / AI data startup | AI & Machine Learning | Combines satellite technology and AI to close Africa's environmental-data gap; raised $4M seed (2023). | https://www.amini.ai/ | | Space + AI environmental data.
+R79 Octavia Carbon | Climate deep-tech startup | Climate Tech & Low-Carbon Materials | Direct Air Capture company (Rift Valley) removing CO2 and storing it in basalt; among the first DAC deployments outside Iceland. | https://www.octaviacarbon.com/ | | Pioneering DAC in the Global South.
+R80 Sanergy | Circular-economy / sanitation startup | Circular Economy | Converts urban organic waste into insect-based protein, organic fertiliser and biofuel through its Nairobi processing operations. | https://www.sanergy.com/ | | Waste-to-value circular model.
+R81 Investors | Novastar Ventures | Venture capital firm | Software & Digital Infrastructure | Nairobi VC (since 2014) backing early-stage East African startups in agriculture, healthcare and essential services; ~$147M latest fund. | https://www.novastarventures.com/ | | Leading East Africa VC.
+R82 TLcom Capital | Venture capital firm | Software & Digital Infrastructure | Africa-focused tech VC (Nairobi/Lagos/London) managing ~$300M across its TIDE Africa funds, backing early-stage and growth tech. | https://www.tlcomcapital.com/ | | Major pan-African tech VC.
+R83 Savannah Fund | Seed venture capital fund | Software & Digital Infrastructure | Seed fund investing $25k-$500k in early-stage high-growth sub-Saharan tech startups, with an East Africa focus. | https://savannah.vc/ | | Early seed-stage specialist.
+R84 Chandaria Capital | Venture capital firm | Software & Digital Infrastructure | Nairobi family-backed VC investing in early-stage African startups across retail tech, health and energy. | https://chandariacapital.com/ | | Family-office-backed early-stage VC.
+R85 Antler East Africa | Early-stage VC / venture builder | Software & Digital Infrastructure | Global early-stage investor and company builder with a Nairobi programme backing founders from day zero. | https://www.antler.co/ | | Day-zero company builder.
+R86 Catalyst Fund | Accelerator-VC / fund | Software & Digital Infrastructure | Pre-seed fund and accelerator (Nairobi presence) backing climate-resilience and inclusive-tech startups across Africa. | https://catalystfund.org/ | | Climate-resilience pre-seed.
+R87 Incubator / Infrastructure/ Accelerator | iHub | Innovation hub / accelerator | Software & Digital Infrastructure | Nairobi's pioneering tech hub and community space (since 2010) offering acceleration, workspace and ecosystem programmes. | https://ihub.co.ke/ | | Iconic East African tech hub.
+R88 Gearbox | Hardware makerspace / incubator | Hardware & Industrial Technology | Nairobi makerspace and hardware incubator providing prototyping, digital fabrication and rapid-manufacturing facilities for hardware startups. | https://gearbox.co.ke/ | | Hardware prototyping hub.
+R89 Konza Technopolis | Science & technology city (government) | Software & Digital Infrastructure | Government-backed smart city and science/technology park 60km from Nairobi, built to host innovation, data centres and tech industry. | https://konza.go.ke/ | | Flagship national tech-city project.
+R90 Strathmore @iLabAfrica | University research & incubation centre | Software & Digital Infrastructure | Strathmore University centre of excellence for ICT research, training and startup incubation (@iBizAfrica). | https://ilabafrica.ac.ke/ | | University ICT research + incubation.
+R91 Kenya Climate Innovation Center (KCIC) | Climate-tech incubator | Climate Tech & Low-Carbon Materials | Incubator and accelerator supporting climate and clean-tech SMEs with funding, advisory and facilities. | https://www.kenyacic.org/ | | Climate-focused incubator.
+R92 Nailab | Startup incubator / accelerator | Software & Digital Infrastructure | Nairobi incubator running acceleration programmes and entrepreneurship support, particularly in ICT. | https://nailab.co.ke/ | | Early Kenyan accelerator.
+R93 Business Support Organization | EAVCA (East Africa Venture Capital Association) | Industry association | Innovation Policy & Ecosystem Support | Industry body representing venture capital and private equity across East Africa; provides advocacy, research and ecosystem data. | https://eavca.org/ | | Regional VC/PE industry body.
+R94 Development Partner | Mastercard Foundation | Development foundation | Innovation Policy & Ecosystem Support | Major philanthropic funder supporting youth employment, entrepreneurship and startup programmes across Kenya and Africa. | https://mastercardfdn.org/ | | Large ecosystem/skills funder.
+R95 Development Partner / Ecosystem Mapping | AfriLabs | Innovation hub network | Innovation Policy & Ecosystem Support | Pan-African network connecting innovation hubs (incl. Kenyan members) to funding, capacity-building and partnerships. | https://www.afrilabs.com/ | | Continent-wide hub network.
+R96 Ecosystem Data Source | Briter Bridges | Market intelligence / data platform | Innovation Policy & Ecosystem Support | Research and data firm mapping African startups, funding and innovation, widely used for Kenya ecosystem analysis. | https://briterbridges.com/ | | African ecosystem data provider.
+B99 (3) Country Mini Analysis Following the Mapping
+C100 < Preliminary Reading
+R101 Overall DeepTech maturity | Emerging but early-stage DeepTech ecosystem. Kenya has a growing innovation ecosystem supported by strong digital adoption, a large startup community, increasing research capacity, and important sectors such as agriculture and climate. However, DeepTech activity remains limited, with challenges around research commercialization, patents, and scaling science-based ventures.
+R102 Key strengths | Strong digital ecosystem with high technology adoption, especially in mobile money and AgTech. Kenya benefits from growing STEM education, active innovation hubs, strong diaspora engagement, and a strong focus on climate, agriculture, and sustainability. Programs, investors, and organizations supporting impact-driven innovation provide a strong foundation for DeepTech growth.
+R103 Main gaps | The ecosystem still lacks strong DeepTech funding, advanced research infrastructure, and clear pathways from university research to commercial startups. Limited patent activity, few university spin-offs, a small PhD pipeline, and dependence on donor funding remain challenges for scaling DeepTech companies.
+R104 Most promising DeepTech opportunity areas | Climate tech, clean energy, agritech, food systems, AI solutions, and sustainability-focused technologies. Kenya's agriculture sector and climate challenges create strong demand for innovative solutions, while digital infrastructure provides opportunities for AI and data-driven technologies.
+R105 Ecosystem model | Mainly impact- and donor-supported with growing private-sector involvement. Government programs, international organizations, accelerators, and innovation hubs play a major role, while investors and corporates are becoming increasingly active in supporting startups.
+R106 Preliminary classification | Nascent to emerging DeepTech ecosystem with strong potential. Kenya has many ecosystem foundations, including talent, digital infrastructure, innovation hubs, and market demand, but needs stronger commercialization, research investment, and DeepTech-focused capital to develop more scalable technology ventures.
+R107 What to investigate next | Which universities have technology transfer offices? Are there successful patents or university spin-offs? Which startups are genuinely DeepTech versus digital startups? How much R&D grant funding is available? Do technology parks provide research labs or mainly office space? Which sectors have customers willing to pay for advanced technologies?

@@ -1,0 +1,91 @@
+Somalia tab — snapshot read 2026-10-23 via gviz html (A1:I110). gviz drops empty rows; row numbers below are inferred (verified: C60 = National Digital Strategy).
+
+R1  B: Counntry Analysis: Somalia
+R3  B: (1) Country Snapshot — Somalia
+R4  header: Category | Indicator / KPI | Data / Finding | Notes/ Interpretation | Sources
+R5  R&D | R&D expenditure as % of GDP | Negligible / not tracked | Almost no formal public R&D | https://www.worldbank.org/en/country/somalia
+R6  Number of STEM universities | Several private universities (SIMAD, MU, SNU) | Young higher-ed sector rebuilding post-conflict | https://www.worldbank.org/en/country/somalia
+R7  Recent scientific publications | Very low | Minimal formal research output | https://www.scimagojr.com/
+R8  Number of research centers | Very few formal centres | Research capacity nascent | https://www.worldbank.org/en/country/somalia
+R9  Researchers per million inhabitants | Very low | Limited scientific workforce | https://uis.unesco.org/
+R10 University research focus areas | ICT, business, health, education | Applied/teaching focus; little frontier research | https://simad.edu.so/
+R11 Number of patents | Negligible / not tracked | No meaningful patenting activity | https://www.wipo.int/global_innovation_index/en/
+R12 Research commercialization | Minimal | University-incubator links emerging (SIMAD iLab) | https://ilab.simad.edu.so/
+R13 Talent | Annual STEM graduates | Growing but modest | Expanding university enrolment | https://simad.edu.so/
+R14 Annual PhD graduates | Very few | Advanced research training scarce; often abroad | https://uis.unesco.org/
+R15 Engineers and scientists | Limited local pool | Skills gap; reliance on diaspora | https://www.worldbank.org/en/country/somalia
+R16 DeepTech talent pool | Nascent | Early coding/digital skills via hubs | https://www.irisehub.com/
+R17 Brain drain | High - diaspora-driven | Talent abroad; also a source of return capital and skills | https://www.worldbank.org/en/country/somalia
+R18 University clubs / student innovation groups | Emerging (SIMAD iLab, coding camps) | Growing student innovation culture | https://ilab.simad.edu.so/
+R19 Gender balance | Improving but unequal | Rising female participation from a low base | https://uis.unesco.org/
+R20 Diaspora engagement | Very high | Diaspora central to capital, remittances and skills | https://www.worldbank.org/en/country/somalia
+R21 Funding | Business angel networks | Very thin | Limited formal angel activity | https://innovate-ventures.com/
+R22 DeepTech investors | Few (Innovate Ventures; banks) | Seed capital scarce; banks/diaspora main source | https://innovate-ventures.com/
+R23 Total annual startup funding | Very small | Tiny formal VC; grants and diaspora dominate | https://lumechronos.com/somalias-startup-surge/
+R24 Grants availability | Donor grants (World Bank, UN, NGOs) | Donor funding the main early source | https://www.worldbank.org/en/country/somalia
+R25 Corporate funding / contracts | Telecoms/banks (Hormuud, Premier Bank) | Private firms back some incubation | https://ilab.simad.edu.so/
+R26 Startups | Number of DeepTech exits | None notable | Ecosystem pre-exit; very early | https://lumechronos.com/somalias-startup-surge/
+R27 Percentage / number of active DeepTech startups | Few; mostly digital not deep-tech | Fintech/e-commerce lead; deep-tech minimal | https://www.irisehub.com/
+R28 Survival rate | Fragile | Hard operating environment; thin capital | https://datarightsafrica.org/building-a-digital-ecosystem-in-start-up-somalia-tech-hub-hopes-and-hurdles/
+R29 Founder background | Young, often diaspora-linked | Energetic youth founders; limited experience | https://www.irisehub.com/
+R30 Size and maturity of DeepTech ventures | Very early-stage | Mostly idea/seed-stage micro-startups | https://lumechronos.com/somalias-startup-surge/
+R31 Infrastructure | Tech parks / labs | None formal; hub spaces (iRise, SIMAD iLab) | Hubs substitute for tech parks | https://www.irisehub.com/
+R32 Technology adoption | High mobile & mobile-money use | World-leading mobile-money adoption | https://www.worldbank.org/en/country/somalia
+R33 Hubs | iRise Hub, SIMAD iLab, Harhub | Small but active hub network | https://www.irisehub.com/
+R34 HPC / AI compute availability | Very limited | Compute and basic infrastructure gaps | https://www.worldbank.org/en/country/somalia
+R35 Manufacturers / industrial base | Limited industrial base | Small industrial base; mostly services and trade | https://www.worldbank.org/en/country/somalia
+R36 DeepTech adoption / openness to innovation | Openness high; capacity low | Eager adopters but infrastructure-limited | https://lumechronos.com/somalias-startup-surge/
+R37 Regulation | Ease of doing business | Very challenging | Insecurity and weak institutions | https://www.worldbank.org/en/country/somalia
+R38 Startup Act / startup regulation | None yet | No dedicated startup law | https://www.worldbank.org/en/country/somalia
+R39 Government support programs | Emerging (MoCT digital agenda) | Early-stage state engagement | https://www.worldbank.org/en/country/somalia
+R40 IP protection | Weak / nascent | Limited IP framework and enforcement | https://www.wipo.int/global_innovation_index/en/
+R41 National strategy | National digital/ICT strategy emerging | Digital economy agenda forming | https://www.worldbank.org/en/country/somalia
+R42 Ministry in charge | Ministry of Communications & Technology | Lead ICT ministry | https://www.worldbank.org/en/country/somalia
+R43 Market | Key industries | Telecoms, livestock, trade, remittances | Deep-tech edge mainly in fintech and mobile money | https://www.worldbank.org/en/country/somalia
+R44 Corporate innovation | Telecoms/banks lead | Hormuud and Premier Bank drive digital services | https://hormuud.com/
+R45 Public-private partnerships | Emerging via donors | Donor-PPP model in early stages | https://www.worldbank.org/en/country/somalia
+R46 Industry demand for DeepTech | Growing in fintech/telecoms | Demand led by mobile-money ecosystem | https://www.worldbank.org/en/country/somalia
+R47 Ecosystem Support | DeepTech programs | Hub accelerators (Startup Mogadishu) | Early dedicated programming | https://ilab.simad.edu.so/
+R48 Events | Active (hackathons, demo days) | Hub-driven convenings in Mogadishu/Hargeisa | https://www.irisehub.com/
+R49 Accelerator programs | Innovate Ventures, SIMAD iLab | Main accelerators and coding camps | https://innovate-ventures.com/
+R50 Incubators / hubs | iRise Hub, SIMAD iLab, Harhub | Core incubation infrastructure | https://www.irisehub.com/
+R51 Mentorship / expert networks | Via hubs and diaspora | Diaspora mentors key | https://innovate-ventures.com/
+R52 Donor / development support | World Bank, UNDP, EU, NGOs | Heavy reliance on donor backing | https://www.worldbank.org/en/country/somalia
+
+R54 B: (2) Ecosystem Actor Map — Somalia ; I54: "@"
+R56 header: Actor Type | Name | Category | Sector / Focus Area | Description | Website | General Contact Email | Notes
+R57 Gov | Ministry of Communications & Technology | Government ministry | Digital Transformation & Digital Economy | Federal ministry for ICT and the digital economy | (no site) | | National ICT policy
+R58 National Communications Authority (NCA) | Government agency | Digital Transformation & Digital Economy | Telecom and ICT regulator | (no site) | | ICT regulation
+R59 Central Bank of Somalia | Government institution | Software & Digital Infrastructure | Oversees payments and mobile-money interoperability | (no site) | | Payments oversight
+R60 National Digital Strategy | National strategy | Digital Transformation & Digital Economy | Government digital-economy agenda | (no site) | | Digital strategy
+R63 Universities | SIMAD University | University | Software & Digital Infrastructure | Leading Mogadishu university; hosts SIMAD iLab | https://simad.edu.so/ | | Innovation-linked university
+R64 Mogadishu University | University | Science-Based Innovation | Major private university in Mogadishu | (no site) | | Major university
+R65 Somali National University (SNU) | University | Science-Based Innovation | Public national university, Mogadishu | (no site) | | National university
+R66 University of Hargeisa | University | Science-Based Innovation | Main public university in Somaliland | (no site) | | Regional university
+R67 Jamhuriya University of Science & Technology | University | Engineering & Applied Technology | Science and technology university, Mogadishu | (no site) | | Science & tech university
+R68 Amoud University | University | Science-Based Innovation | University in Borama, Somaliland | (no site) | | Regional university
+R69 Research | SIMAD iLab (research unit) | University innovation lab | Software & Digital Infrastructure | Applied innovation and entrepreneurship research | https://ilab.simad.edu.so/ | | Applied innovation research
+R70 Heritage Institute for Policy Studies | Research institute | Innovation Policy & Ecosystem Support | Mogadishu policy think-tank | (no site) | | Policy research
+R75 Startups | Hormuud Telecom (EVC Plus) | Telecom/fintech | Software & Digital Infrastructure | Largest telecom; EVC Plus mobile money | https://hormuud.com/ | | Mobile-money backbone
+R76 Premier Bank | Fintech / bank | Software & Digital Infrastructure | Bank backing fintech and startup incubation | (no site) | | Fintech-active bank
+R77 Udug Flowers | Startup | Software & Digital Infrastructure | E-commerce startup incubated at SIMAD iLab | (no site) | | Incubated e-commerce startup
+R81 Investors | Innovate Ventures | Accelerator & tech fund | Innovation Policy & Ecosystem Support | Leading Somali/Somaliland startup accelerator and seed fund | https://innovate-ventures.com/ | | Main seed investor
+R82 Tarmiye Fund (Shaqodoon) | Entrepreneurship fund | Innovation Policy & Ecosystem Support | Crowdfunding/grant fund for Somali entrepreneurs | https://shaqodoon.org/ | | Entrepreneurship fund
+R83 Premier Bank (startup investment) | Bank investor | Software & Digital Infrastructure | Invests in incubated startups via SIMAD iLab | (no site) | | Bank-led investment
+R87 Incubator | iRise Hub | Innovation hub | Software & Digital Infrastructure | Somalia's first innovation hub (Mogadishu, 2017) | https://www.irisehub.com/ | | Flagship hub
+R88 SIMAD iLab | University incubator | Software & Digital Infrastructure | SIMAD University incubator (Startup Mogadishu) | https://ilab.simad.edu.so/ | | University incubator
+R89 Harhub (Hargeisa) | Innovation hub | Innovation Policy & Ecosystem Support | Hargeisa innovation hub by Shaqodoon | https://shaqodoon.org/ | | Somaliland hub
+R93 Business Support | Shaqodoon Organization | NGO / MSME support | Innovation Policy & Ecosystem Support | Youth employment and MSME development | https://shaqodoon.org/ | | MSME development
+R94 Development Partner | World Bank | Development bank | Innovation Policy & Ecosystem Support | Funds digital economy and reforms in Somalia | https://www.worldbank.org/en/country/somalia | | Key DFI
+R95 Dev Partner / Ecosystem Mapping | UNDP Somalia | Development agency | Innovation Policy & Ecosystem Support | Supports innovation, jobs and digital inclusion | https://www.undp.org/somalia | | UN partner
+R96 Ecosystem Data Source | iRise Hub / Datarights Africa | Data & research platform | Software & Digital Infrastructure | Ecosystem reports and digital-rights research | https://www.irisehub.com/ | | Ecosystem data
+Column H blank on all rows.
+
+R99 B: (3) Country Mini Analysis Following the Mapping ; R100 header: Analysis Area | Somalia — Preliminary Reading
+R101 Overall DeepTech maturity | Very early-stage and fragile, but with real momentum in mobile money and a youthful, diaspora-linked founder base. Deep-tech is minimal; the ecosystem is anchored by telecoms, a few hubs (iRise, SIMAD iLab) and donor support.
+R102 Key strengths | World-leading mobile-money adoption; strong telecoms; young population; active diaspora; pioneering hubs (iRise Hub, SIMAD iLab); growing university interest in tech.
+R103 Main gaps | Insecurity and institutional fragility; almost no formal R&D or deep-tech; scarce capital and few investors; limited infrastructure, data and electricity; thin regulatory framework.
+R104 Most promising DeepTech opportunity areas | Fintech and mobile money, e-commerce and logistics, edtech, agritech and climate-resilience tech.
+R105 Ecosystem model | Private-sector- and diaspora-driven (telecoms, banks) with hub- and donor-supported incubation; limited government role.
+R106 Preliminary classification | Nascent, fragility-constrained ecosystem with strong fintech foundations - high need, early infrastructure.
+R107 What to investigate next | Map active startups and survival; quantify mobile-money and fintech rails; assess university tech programs; identify any local angel/seed capital; gauge security and connectivity constraints.

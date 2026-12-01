@@ -1,0 +1,107 @@
+Rwanda tab, gviz html export (A1:I110), captured 2026-10-23 via get_page_text.
+NOTE: get_page_text drops empty cells/rows; row numbers below were assigned by counting
+(Table 1 = 48 filled indicators = rows 5-52 contiguous; Table 2 band sizes match 57-96 with
+blanks at R74, R85, R86). Column H (General Contact Email) showed no values anywhere.
+
+R1  (banner text rendered as: "x `")
+R3  (1) Country Snapshot — Rwanda
+R4  Category | Indicator / KPI | Data / Finding | Notes/ Interpretation | Sources
+R5  Research & Development | R&D expenditure as % of GDP | ~0.7% of GDP (rising target) | Government prioritizing R&D; below frontier but climbing | https://uis.unesco.org/
+R6  Number of STEM universities | University of Rwanda + CMU-Africa, AIMS, ALU | Small but high-quality, globally linked institutions | https://www.africa.engineering.cmu.edu/
+R7  Recent scientific publications | Growing output | Rising research, often via international partnerships | https://www.scimagojr.com/
+R8  Number of research centers | Emerging (RBC, RAB, CMU/AIMS labs) | Applied research in health, agriculture and AI | https://www.minict.gov.rw/
+R9  Researchers per million inhabitants | Low but rising | Small base; deliberate talent-building | https://uis.unesco.org/
+R10 University research focus areas | AI/data, ICT, health, agriculture, energy | Aligned with national digital and Vision 2050 goals | https://www.africa.engineering.cmu.edu/
+R11 Number of patents | Low (early-stage) | Early-stage IP output; commercialization building | https://www.wipo.int/global_innovation_index/en/
+R12 Research commercialization | Emerging via KIC and incubators | Deliberate push to link research and market | https://www.minict.gov.rw/
+R13 Talent & Human Capital | Annual STEM graduates | Growing; strong policy focus | Coding academies and STEM emphasis | https://www.minict.gov.rw/
+R14 Annual PhD graduates | Few but rising (CMU-Africa, AIMS) | Elite graduate pipeline in AI and engineering | https://aims.ac.rw/
+R15 Engineers and scientists | Growing pool; quality-focused | Small but well-trained, globally connected | https://www.africa.engineering.cmu.edu/
+R16 DeepTech talent pool | Emerging in AI, software, engineering | High-quality talent via CMU-Africa, AIMS, ALU | https://www.africa.engineering.cmu.edu/
+R17 Brain drain | Moderate; active retention efforts | Policy and hubs aim to retain and attract talent | https://furtherafrica.com/2025/08/20/rwanda-builds-its-digital-future-with-kigali-innovation-city-and-startup-support/
+R18 University clubs / student innovation groups | Active (hackathons, incubators) | Strong student innovation via KIC institutions | https://www.klab.rw/
+R19 Gender balance | Strong female participation | Among Africa's leaders on gender inclusion | https://uis.unesco.org/
+R20 Diaspora engagement | Active; government-courted | Global talent encouraged to base in Kigali | https://www.minict.gov.rw/
+R21 Funding | Business angel networks | Emerging (Norrsken, angel groups) | Growing early-stage angel activity | https://www.norrsken.org/
+R22 DeepTech investors | Rwanda Innovation Fund, Norrsken22 | Local + pan-African VC; impact investors active | https://www.angazacapital.com/
+R23 Total annual startup funding | Growing; small but rising | Rising rounds (e.g. Ampersand); funding still modest | https://www.techinafrica.com/rwandas-startup-ecosystem-a-rising-tech-hub-beyond-africas-big-four/
+R24 Grants availability | Public + DFI grants (RDB, AfDB) | Strong public and donor non-dilutive support | https://rdb.rw/
+R25 Corporate funding / contracts | Government as anchor customer (govtech) | State procurement drives e-gov and tech (Irembo) | https://irembo.com/
+R26 Startups & Innovation Output | Number of DeepTech exits | Few; high-profile operators (Zipline) | Global deep-tech operators present; exits early | https://www.flyzipline.com/
+R27 Percentage / number of active DeepTech startups | Rising in AI, e-mobility, drones, health | Genuine deep-tech share above regional peers | https://furtherafrica.com/2025/08/20/rwanda-builds-its-digital-future-with-kigali-innovation-city-and-startup-support/
+R28 Survival rate | Improving with support ecosystem | Hubs and funds aid survival; market size limits scale | https://www.techinafrica.com/rwandas-startup-ecosystem-a-rising-tech-hub-beyond-africas-big-four/
+R29 Founder background | Mix of local and international founders | Global talent drawn by ease of doing business | https://www.norrsken.org/
+R30 Size and maturity of DeepTech ventures | Early but with global-calibre anchors | Zipline, Ampersand anchor; most others seed-stage | https://furtherafrica.com/2025/08/20/rwanda-builds-its-digital-future-with-kigali-innovation-city-and-startup-support/
+R31 Infrastructure & Technology | Tech parks / labs | Kigali Innovation City; CMU/AIMS labs | $2B KIC SEZ anchors universities and R&D | https://www.africa.engineering.cmu.edu/
+R32 Technology adoption | High; cashless/paperless drive | Strong e-gov and digital-payments adoption | https://irembo.com/
+R33 Hubs | Norrsken House, kLab, Impact Hub | Dense, high-quality hub network in Kigali | https://www.norrsken.org/
+R34 HPC / AI compute availability | Emerging (CMU-Africa labs, data centres) | Growing AI and compute capacity vs peers | https://www.africa.engineering.cmu.edu/
+R35 Manufacturers / industrial base | Small; targeted (e-mobility, electronics) | Selective high-value manufacturing push | https://www.ampersand.energy/
+R36 DeepTech adoption / openness to innovation | High; government as early adopter | Pro-innovation policy and procurement | https://www.minict.gov.rw/
+R37 Regulation & Policy | Ease of doing business | Strong; among Africa's best | Fast registration, low friction, stable | https://rdb.rw/
+R38 Startup Act / startup regulation | Startup-enabling policy framework | Investor-friendly rules and incentives | https://www.minict.gov.rw/
+R39 Government support programs | MINICT, RDB, Rwanda Innovation Fund | Decisive, coordinated state support | https://rdb.rw/
+R40 IP protection | Improving framework | IP regime strengthening; enforcement maturing | https://www.wipo.int/global_innovation_index/en/
+R41 National strategy | Vision 2050 / Smart Rwanda | Clear digital-economy and innovation strategy | https://www.minict.gov.rw/
+R42 Ministry in charge | Ministry of ICT & Innovation (MINICT) | Dedicated ICT and innovation ministry | https://www.minict.gov.rw/
+R43 Market & Industry | Key industries | ICT/services, agri, tourism, finance | Deep-tech edge in drones, e-mobility, AI, govtech | https://www.minict.gov.rw/
+R44 Corporate innovation | Growing (banks, telcos, KIC tenants) | Corporates and universities partnering | https://www.africa.engineering.cmu.edu/
+R45 Public-private partnerships | Strong (KIC, Africa50, DFIs) | PPP model central to KIC and funds | https://www.minict.gov.rw/
+R46 Industry demand for DeepTech | Government-led; growing private demand | State procurement anchors demand | https://irembo.com/
+R47 Ecosystem Support | DeepTech programs | KIC, CMU-Africa Innovation Hub | Dedicated deep-tech programming and seed funding | https://www.africa.engineering.cmu.edu/
+R48 Events | Active (Norrsken, Transform Africa) | Regular high-profile convenings in Kigali | https://www.norrsken.org/
+R49 Accelerator programs | Norrsken, kLab, CMU-Africa hub | Multiple accelerators and incubators | https://www.klab.rw/
+R50 Incubators / hubs | Norrsken House, kLab, Impact Hub | Strong incubation infrastructure | https://www.norrsken.org/
+R51 Mentorship / expert networks | Via hubs, universities, diaspora | Strong mentor networks (Norrsken, CMU) | https://www.norrsken.org/
+R52 Donor / development support | AfDB, World Bank, GIZ, Africa50 | Heavy DFI backing for KIC and funds | https://www.afdb.org/
+R54 (2) Ecosystem Actor Map — Rwanda @
+R56 Actor Type | Name | Category | Sector / Focus Area | Description | Website | General Contact Email | Notes
+R57 Government / Policy Actor | MINICT (Ministry of ICT & Innovation) | Government ministry | Digital Transformation & Digital Economy | Lead ministry for ICT, innovation and the digital economy | https://www.minict.gov.rw/ | | National digital policy
+R58 Rwanda Development Board (RDB) | Government agency | Innovation Policy & Ecosystem Support | Investment promotion and business one-stop-shop | https://rdb.rw/ | | Investment promotion
+R59 RISA (Rwanda Information Society Authority) | Government agency | Digital Transformation & Digital Economy | Implements e-government and digital infrastructure | | | E-gov implementation
+R60 RURA (Utilities Regulatory Authority) | Government agency | Digital Transformation & Digital Economy | Telecom and ICT regulator | | | ICT regulation
+R61 NCST (Science & Technology Council) | Government agency | Science-Based Innovation | Coordinates science, technology and innovation policy | | | S&T coordination
+R62 Rwanda Startup Act / Innovation Policy | National policy | Innovation Policy & Ecosystem Support | Startup-enabling policy framework | https://www.minict.gov.rw/ | | Startup policy
+R63 Universities | University of Rwanda (UR) | University | Science-Based Innovation | National university; sciences and engineering | https://www.ur.ac.rw/ | | National university
+R64 Carnegie Mellon University Africa | University | AI & Machine Learning | Graduate engineering: AI, cybersecurity, ICT | https://www.africa.engineering.cmu.edu/ | | Elite tech graduate school
+R65 African Leadership University (ALU) | University | Innovation Policy & Ecosystem Support | Leadership and entrepreneurship-focused university | https://www.alueducation.com/ | | Entrepreneurship university
+R66 AIMS Rwanda | University | AI & Machine Learning | Master's in maths, data science and machine intelligence | https://aims.ac.rw/ | | Math/AI talent
+R67 Rwanda Coding Academy | Specialized school | Software & Digital Infrastructure | Elite secondary coding and software academy | | | Software talent pipeline
+R68 University of Kigali / ULK | University | Software & Digital Infrastructure | Large private universities offering ICT | | | Private ICT education
+R69 Research Institutes | Rwanda Biomedical Centre (RBC) | Research institute | Biotech & Biomedical Research | Public-health, biomedical and genomics work | | | Biomedical research
+R70 Rwanda Agriculture Board (RAB) | Research institute | Agriculture & Food Systems | Agricultural research and innovation | | | Agritech research
+R71 CMU-Africa research labs | Research lab | AI & Machine Learning | AI-health and grid-automation research labs | https://www.africa.engineering.cmu.edu/ | | Applied AI research
+R72 AIMS research | Research lab | AI & Machine Learning | Research in machine intelligence and data science | https://aims.ac.rw/ | | AI/data research
+R73 NIRDA (Industrial R&D Agency) | Research institute | Hardware & Industrial Technology | Industrial research and technology transfer | | | Industrial R&D
+R74 (blank)
+R75 Startups | Zipline | Scale-up | Robotics & Automation | Autonomous drone delivery for medical logistics | https://www.flyzipline.com/ | | Flagship deep-tech (drones)
+R76 Ampersand | Startup | Climate Tech & Low-Carbon Materials | Electric motorcycles and battery-swap energy | https://www.ampersand.energy/ | | E-mobility leader
+R77 Irembo | Startup | Software & Digital Infrastructure | GovTech platform digitizing public services | https://irembo.com/ | | Flagship govtech
+R78 AC Group (Tap&Go) | Startup | IoT & Big Data | Smart transport fare and payment systems | | | Smart-transport tech
+R79 Kasha | Startup | HealthTech & Diagnostics | E-commerce for health and self-care products | https://kasha.co/ | | Health e-commerce
+R80 Eden Care | Startup | Software & Digital Infrastructure | Digital health-insurance (insurtech) startup | | | Insurtech
+R81 Investors | Rwanda Innovation Fund (Angaza Capital) | Venture capital | Software & Digital Infrastructure | AfDB-backed VC for tech-enabled startups | https://www.angazacapital.com/ | | National VC fund
+R82 Norrsken22 | Venture capital | Software & Digital Infrastructure | Africa growth-stage venture fund (Norrsken) | https://www.norrsken22.com/ | | Growth-stage VC
+R83 Bank of Kigali / BK Group | Bank investor | Software & Digital Infrastructure | Local bank financing tech and SMEs | | | Local finance
+R84 AHL Venture Partners | Venture capital | Climate Tech & Low-Carbon Materials | Impact investor backing Rwandan startups (e.g. Ampersand) | | | Impact investor
+R85 (blank)
+R86 (blank)
+R87 Incubator / Infrastructure/ Accelerator | Norrsken House Kigali | Innovation hub | Innovation Policy & Ecosystem Support | Africa's largest entrepreneurship hub | https://www.norrsken.org/ | | Flagship hub
+R88 kLab | Innovation hub | Software & Digital Infrastructure | Open tech innovation space (since 2012) | https://www.klab.rw/ | | Tech incubator
+R89 Kigali Innovation City (KIC) | Technology park | Innovation Policy & Ecosystem Support | $2B SEZ for universities, R&D and tech firms | | | Innovation city/park
+R90 Impact Hub Kigali | Innovation hub | Innovation Policy & Ecosystem Support | Co-working and incubation community | | | Incubation community
+R91 CMU-Africa Innovation Hub | University accelerator | AI & Machine Learning | Incubation and seed funding for tech founders | https://www.africa.engineering.cmu.edu/ | | University accelerator
+R92 FabLab Rwanda / 250 Startups | Accelerator/makerspace | Hardware & Industrial Technology | Government accelerator and digital fabrication lab | | | Accelerator/makerspace
+R93 Business Support Organization | Rwanda ICT Chamber | Industry association | Software & Digital Infrastructure | Private-sector ICT body (runs 250 Startups, kLab) | | | ICT private-sector body
+R94 Development Partner | African Development Bank (AfDB) | Development bank | Innovation Policy & Ecosystem Support | Funds Rwanda Innovation Fund and KIC | https://www.afdb.org/ | | Key DFI
+R95 Development Partner / Ecosystem Mapping | World Bank / GIZ Rwanda | Development agency | Innovation Policy & Ecosystem Support | Digital-economy and skills programs | https://www.worldbank.org/en/country/rwanda | | DFI/bilateral
+R96 Ecosystem Data Source | Briter Bridges / ICT Chamber | Data & research platform | Software & Digital Infrastructure | Ecosystem data and startup mapping | https://briterbridges.com/ | | Ecosystem data
+R98 (3) Country Mini Analysis Following the Mapping
+R100 Analysis Area | Rwanda — Preliminary Reading
+R101 Overall DeepTech maturity | Among Africa's most deliberately built ecosystems. Strong government leadership, world-class institutions (CMU-Africa, AIMS, ALU), Kigali Innovation City and flagship deep-tech operators (Zipline, Ampersand), though the domestic market and local capital are still small.
+R102 Key strengths | Decisive government and ease of doing business; Kigali Innovation City and top institutions; e-government (Irembo); deep-tech anchors (Zipline drones, Ampersand e-mobility); growing hubs (Norrsken, kLab) and funds.
+R103 Main gaps | Small domestic market; still-shallow local capital and talent depth; reliance on foreign institutions and funding; limited large-scale manufacturing; early-stage research commercialization.
+R104 Most promising DeepTech opportunity areas | Drone and robotics logistics, e-mobility and climate tech, AI and data science, fintech and govtech, and healthtech.
+R105 Ecosystem model | Strongly government-orchestrated (MINICT, RDB, KIC) with DFI backing (AfDB) and a growing private hub and VC layer (Norrsken, Angaza).
+R106 Preliminary classification | Fast-rising, government-built hub with deep-tech anchors - policy- and infrastructure-strong, market- and capital-scaling.
+R107 What to investigate next | Track KIC build-out and tenant R&D; map University of Rwanda and CMU-Africa spin-offs and patents; quantify Innovation Fund deal flow; assess local vs foreign capital mix; gauge talent retention.

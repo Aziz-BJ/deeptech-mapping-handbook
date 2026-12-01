@@ -1,0 +1,100 @@
+GHANA TAB — snapshot read 2026-10-23 via gviz out:html (A1:I110, headers=0) plus narrow-range checks
+Row map inferred from template layout (gviz drops fully blank rows).
+B1 = "Country Analysis:" (no country named) ; B3 = (blank) ; row 4 = header (Category / Indicator / Data / Notes / Sources)
+B54 = "(Country Snapshot Template @" ; row 56 = T2 header
+G74 = "Link" (stray; row 74 otherwise blank) ; row 62 blank
+B99 = "(3) Country Mini Analysis Following the Mapping" ; B100/C100 = "Analysis Area" / "Preliminary Reading" (no country)
+
+TABLE 1 (C indicator | D finding | E note | F source)
+R5 R&D expenditure as % of GDP | R&D exp: ~0.38% GDP | Historically low investment in R&D. | https://www.ceicdata.com/en/ghana/technology/gh-research-and-development-expenditure--of-gdp
+R6 Number of STEM universities | STEM uni: 10+ | Growing STEM education ecosystem. | https://www.ug.edu.gh/about-ug/overview
+R7 Recent scientific publications | Sci pubs: ~1,360/yr | Growing research output. | https://medium.com/@pagbodza/mapping-ghanas-investment-in-research-and-development-from-budget-statements-and-publication-d66a2d8e8190
+R8 Number of research centers | Res centers: 20+ | Established health and agricultural research centers. | https://www.ahpsr.org/partners-hpsr-report/country-profiles/ghana/
+R9 Researchers per million inhabitants | Res/million: ~39 | Low researcher density. | https://www.ceicdata.com/en/ghana/technology/gh-researchers-in-rd-per-million-people
+R10 University research focus areas | Focus: Health, Climate, Agri | Strong focus on infectious diseases and agriculture. | https://www.ug.edu.gh/about-ug/overview
+R11 Number of patents | Patents: 12 (2020) | Very low patent activity. | https://www.theglobaleconomy.com/Ghana/Patent_applications_by_residents/
+R12 Research commercialization | Commercialization: Low but improving | Shift towards commercialization amid declining international funding. | https://www.fundsbeeline.com/news/readnews/Ghana-Shifts-Research-Focus-to-Commercialization-Amid-Declining-International-Funding
+R13 Annual STEM graduates | STEM grads: Growing | Pipeline of STEM graduates is expanding. | https://tascha.uw.edu/projects/blending-research-and-stem-education-for-gender-inclusive-technology-development-in-rural-ghana/
+R14 Annual PhD graduates | PhD grads: Limited | Limited number of advanced research graduates. | https://www.ug.edu.gh/about-ug/overview
+R15 Engineers and scientists | Eng & sci: Moderate | Growing pool of tech talent. | https://survey.codeandcocktails.live/2025
+R16 DeepTech talent pool | DT talent: Emerging (AI, Agritech) | Emerging DeepTech talent supported by new AI centers. | https://blog.google/intl/en-africa/company-news/technology/google-research-enhances-its-ai-grow/
+R17 Brain drain | Brain Drain: High | IT specialists and healthcare professionals often emigrate. | https://www.dandc.eu/en/article/ghanas-it-companies-are-competing-best-minds-both-local-and-global-labour-market
+R18 University clubs / student innovation groups | Clubs: Active | Active student innovation communities. | https://tascha.uw.edu/projects/blending-research-and-stem-education-for-gender-inclusive-technology-development-in-rural-ghana/
+R19 Gender balance | Gender: 24% Women in STEM | Women are underrepresented in STEM. | https://www.parliament.gh/floor?dis=19
+R20 Diaspora engagement | Diaspora: High | Diaspora engagement policy launched to reverse brain drain. | https://thebftonline.com/2024/11/11/the-brain-drain-gridlock-translating-it-into-brain-gain-for-economic-development/
+R21 Business angel networks | Angels: GAIN | Ghana Angel Investor Network supports early-stage financing. | https://impactinvestinggh.org/programs/ghana-angel-investors-network-gain/
+R22 DeepTech investors | Investors: Partech, MEST | Active investors in early-stage tech. | https://techlabari.com/ghanas-tech-ecosystem-raises-an-estimated-56m-in-2025/
+R23 Total annual startup funding | Total fund: $127M (2024) / $90M (2025) | Strong funding, though recalibrating with a shift to debt. | https://techlabari.com/ghanas-tech-ecosystem-raises-an-estimated-56m-in-2025/
+R24 Grants availability | Grants: Moderate (MEST, Donors) | Access to programs like MEST AI Startup Program. | https://www.techinafrica.com/5-government-grants-and-funding-programs-for-startups-in-africa/
+R25 Corporate funding / contracts | Corp funding: Growing | Banks and telcos partnering with startups. | https://dco.org/wp-content/uploads/2024/08/Ghana-Guide.pdf
+R26 Number of DeepTech exits | Exits: Few | Ecosystem is still maturing. | https://techlabari.com/ghanas-tech-ecosystem-raises-an-estimated-56m-in-2025/
+R27 % / number of active DeepTech startups | % active DT: Emerging | Agritech and Healthtech are growing. | https://www.statsandmarketinsights.com/blog/26/ghana-startup-ecosystem-in-2025-a-year-of-resilience-and-transformation
+R28 Survival rate | Survival: Low (70% fail before yr 5) | High failure rate due to lack of structure and capital discipline. | https://www.modernghana.com/news/1419331/why-ghanaian-startups-fail-before-their-5th-birthd.html
+R29 Founder background | Founders bg: Varied | Mix of technical and business backgrounds. | https://www.statsandmarketinsights.com/blog/26/ghana-startup-ecosystem-in-2025-a-year-of-resilience-and-transformation
+R30 Size and maturity of DeepTech ventures | Maturity: Early stage | Most DeepTech startups are in early or seed stages. | https://www.scribd.com/document/849352238/GIJ-Half-Year-2024-Ghana-Startup-Innovation-Ecosystem-Report
+R31 Tech parks / labs | Parks: Accra Digital Centre | Growing tech infrastructure. | https://www.trade.gov/country-commercial-guides/ghana-information-and-communications-technology-ict
+R32 Technology adoption | Adoption: High (Mobile Money) | High mobile penetration (134%) and mobile money adoption. | https://www.trade.gov/country-commercial-guides/ghana-information-and-communications-technology-ict
+R33 Hubs | Hubs: 50+ | Accra is the epicenter, with Kumasi and Tamale emerging. | https://www.statsandmarketinsights.com/blog/26/...
+R34 HPC / AI compute availability | HPC/AI: Emerging (Google AI Center) | Google launched an AI Community Center in Accra. | https://amchamghana.org/2025/07/31/google-launches-ai-community-center-in-ghana-with-37m-investment-deepening-u-s-africa-tech-collaboration/
+R35 Manufacturers / industrial base | Manufacturers: Moderate | Agriculture and mining are key sectors. | https://www.trade.gov/country-commercial-guides/ghana-digital-economy
+R36 DeepTech adoption / openness | Adoption: Early Adopters | Government digitizing services, high openness to tech. | https://www.trade.gov/country-commercial-guides/ghana-digital-economy
+R37 Ease of doing business | Ease of Bus: Moderate | Stable political environment but access to finance is a challenge. | https://www.trade.gov/country-commercial-guides/ghana-digital-economy
+R38 Startup Act | Startup Act: Yes | Government-backed initiatives to support startups. | https://www.statsandmarketinsights.com/blog/26/...
+R39 Government support programs | Gov support: NEIP, YouStart | National Entrepreneurship and Innovation Plan supports startups. | https://dco.org/wp-content/uploads/2024/08/Ghana-Guide.pdf
+R40 IP protection | IP protection: Moderate | IP framework exists but enforcement can improve. | https://www.wipo.int/edocs/statistics-country-profile/en/gh.pdf
+R41 National strategy | Nat strategy: Digital Ghana Agenda | Strategy focuses on digital transformation and broadband access. | https://www.statsandmarketinsights.com/blog/26/...
+R42 Ministry in charge | Ministry: MoCDTI | Ministry of Communication, Digital Technology and Innovations. | https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/applications-now-open-100000-google-career-certificate-scholarships-in-ghana/
+R43 Key industries | Ind diversity: High (Agri, Mining, Oil) | Diverse industries provide opportunities for tech solutions. | https://www.trade.gov/country-commercial-guides/ghana-digital-economy
+R44 Corporate innovation | Corp innov: High (Telcos/Banks) | MTN, Zeepay driving fintech innovation. | https://www.statsandmarketinsights.com/blog/26/...
+R45 PPP | PPP: Growing | Collaboration on tech hubs and infrastructure. | https://dco.org/wp-content/uploads/2024/08/Ghana-Guide.pdf
+R46 Industry demand | Demand: High (Agritech, Healthtech) | Demand for AI and tech in agriculture and health. | https://www.statsandmarketinsights.com/blog/26/...
+R47 DeepTech programs | DT progs: MEST AI Startup Program | Programs specifically targeting AI and deep tech. | https://www.techinafrica.com/5-government-grants-and-funding-programs-for-startups-in-africa/
+R48 Events | Events: Tech in Ghana | Various ecosystem events and summits. | https://techlabari.com/ghanas-tech-ecosystem-raises-an-estimated-56m-in-2025/
+R49 Accelerator programs | Partnerships: Active | Global accelerators actively support Ghanaian startups. | https://mohacafrica.org/startup-funding-opportunities-for-africans/
+R50 Incubators / hubs | Incubators: 50+ (MEST, iSpace) | Strong network of hubs, primarily in Accra. | https://dco.org/wp-content/uploads/2024/08/Ghana-Guide.pdf
+R51 Mentorship | Mentorship: Accessible | Hubs and angel networks provide mentorship. | https://impactinvestinggh.org/programs/ghana-angel-investors-network-gain/
+R52 Donor support | Donors: Active (World Bank, GIZ) | Significant support from international organizations. | https://www.statsandmarketinsights.com/blog/26/...
+
+TABLE 2 (name | category | sector | website | notes) — H blank on all rows
+R57 MoCDTI | National government ministry | Digital Transformation & Digital Economy | https://moc.gov.gh/ | Owns national digital strategy.
+R58 NITA | Public ICT agency | Software & Digital Infrastructure | https://nita.gov.gh/
+R59 NEIP | Public entrepreneurship agency | Innovation Policy & Ecosystem Support | https://neip.gov.gh/
+R60 MESTI | National government ministry | Science-Based Innovation | https://mesti.gov.gh/
+R61 Digital Ghana Agenda | National strategy | Digital Transformation & Digital Economy | https://moc.gov.gh/
+R62 (blank)
+R63 University of Ghana | Science-Based Innovation | https://www.ug.edu.gh/
+R64 KNUST | Engineering & Applied Technology | https://www.knust.edu.gh/
+R65 Ashesi University | AI & Machine Learning | https://www.ashesi.edu.gh/
+R66 GCTU | Software & Digital Infrastructure | https://gctu.edu.gh/
+R67 University of Cape Coast | Biotech & Biomedical Research | https://ucc.edu.gh/
+R68 Academic City University | Engineering & Applied Technology | https://acity.edu.gh/
+R69 CSIR Ghana | Science-Based Innovation | https://csir.org.gh/
+R70 Noguchi (NMIMR) | HealthTech & Diagnostics | https://noguchi.ug.edu.gh/
+R71 GAEC | Science-Based Innovation | https://gaecgh.org/
+R72 CRIG | Agriculture & Food Systems | https://www.crig.org.gh/
+R73 KCCR | Biotech & Biomedical Research | https://kccr.org/
+R74 G74 = "Link" only
+R75 mPharma | HealthTech & Diagnostics | https://mpharma.com/
+R76 Farmerline | AI & Machine Learning | https://farmerline.co/
+R77 Kofa | Hardware & Industrial Technology | https://kofa.energy/
+R78 Sesi Technologies | Hardware & Industrial Technology | https://sesitechnologies.com/
+R79 SolarTaxi | Climate Tech & Low-Carbon Materials | https://solartaxi.co/
+R80 AgroCenta | Agriculture & Food Systems | https://agrocenta.com/
+R81 Injaro Investments | Software & Digital Infrastructure | https://injaroinvestments.com/
+R82 Oasis Capital Ghana | Software & Digital Infrastructure | https://www.oasiscapitalgh.com/
+R83 Wangara Green Ventures | Climate Tech & Low-Carbon Materials | https://wangaracapital.com/
+R84 Mirepa Capital | Software & Digital Infrastructure | https://www.mirepainvestment.com/
+R85 Golden Palm Investments | Software & Digital Infrastructure | https://goldenpalminvestments.com/
+R86 Oui Capital | Software & Digital Infrastructure | https://ouicapital.vc/
+R87 MEST Africa | Software & Digital Infrastructure | https://meltwater.org/
+R88 Kumasi Hive | Hardware & Industrial Technology | https://kumasihive.com/
+R89 Ghana Tech Lab | Software & Digital Infrastructure | https://ghanatechlab.com/
+R90 Kosmos Innovation Center | Agriculture & Food Systems | https://kicghana.org/
+R91 iSpace Ghana | Software & Digital Infrastructure | https://ispacegh.com/
+R92 Ghana Climate Innovation Center | Climate Tech & Low-Carbon Materials | https://ghanacic.org/
+R93 Ghana Hubs Network | Innovation Policy & Ecosystem Support | https://ghanahubsnetwork.com/
+R94 Mastercard Foundation | Innovation Policy & Ecosystem Support | https://mastercardfdn.org/
+R95 AfriLabs | Innovation Policy & Ecosystem Support | https://www.afrilabs.com/
+R96 Briter Bridges | Innovation Policy & Ecosystem Support | https://briterbridges.com/
+
+TABLE 3: R101–R107 all filled with prose (see full dump; maturity: "Emerging but early-stage"; classification "Emerging/nascent DeepTech ecosystem with strong potential").

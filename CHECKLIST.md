@@ -15,13 +15,14 @@ One country, start to finish. Full detail behind each step is in `docs/`.
       against a second source
 - [ ] Each row verdicted `PASS / FLAG / FAIL / UNVERIFIABLE`
 - [ ] `FLAG` rows corrected or blanked; **no `FAIL` row enters the sheet**
-- [ ] Verdict report saved (if running the MoE pipeline)
+- [ ] Verifier is a different agent from the researcher; **all agents on the strong model (no cheaper models)**
+- [ ] Verifier output: paste-ready TSVs (48/40/7 lines) + gaps list, validated
 
 ## Create the tab (docs/04)
 - [ ] Duplicated the last country tab
 - [ ] Renamed the copy to the country (Cmd+A on the tab name, macOS)
 - [ ] Cleared `D5:F52`, `C57:I96`, `C101:E107`
-- [ ] Overwrote titles `B1`, `B3`, `B54`, `C100` with the new country name
+- [ ] Overwrote titles `B1`, `B3`, `B54`, `C100`, `B98` (standard wording in docs/SKILL-reference.md)
 
 ## Table 1 — Snapshot (docs/03 rows 5–52)
 - [ ] Filled D/E/F only where sourced; left the rest blank
@@ -41,7 +42,9 @@ One country, start to finish. Full detail behind each step is in `docs/`.
 - [ ] Screenshot-checked all three tables; sector chips confirmed
 - [ ] Blanks are intentional; no leftover source-country text
 - [ ] Status set to **Done** in the Country Workplan tab
-- [ ] Research file saved for auditability
+- [ ] Read-back check (gviz export vs TSVs) passed
+- [ ] Tracker note written (K column, "strengths. Weaknesses: …")
+- [ ] Research file + gaps saved for auditability (project + repo `data/`)
 
 ## Optional (docs/07)
 - [ ] Added jump-to-text highlights to Table 1 headline source links

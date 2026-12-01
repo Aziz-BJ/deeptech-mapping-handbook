@@ -1,0 +1,42 @@
+MAURITIUS tab — current contents (exported 2026-10-23). Format: R<row> | D finding | E note | F source. Rows not listed = EMPTY.
+Stray chars: A1 contains "x"; B54 title ends with "@".
+
+TABLE 1
+R5 | 0.23% of GDP (2023) | Low; below African peers | https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=MU  <-- verify year/value
+R7 | ~7,400 cumulative Scopus documents | H-index 160; not annual | scimago MU  <-- prefer annual
+R8 | MRIC coordinates national research | Apex funder, est. 2019 | https://www.mric.mu/
+R10 | Health, agriculture, ICT, environment, space | MRIC priority sectors | https://www.mric.mu/
+R12 | National SME Incubator Scheme (MRIC) | Grants + accredited incubators | https://www.mric.mu/national-sme-inubator-scheme  <-- typo in URL "inubator"? check resolves
+R16 | ICT: 33,000+ jobs, 975 companies | Deep ICT/BPO talent base | https://edbmauritius.org/ict
+R21 | Mo Angels (first syndicated angel group) | Invests MU + Africa | https://mo-angels.com/
+R22 | ~90 VC funds domiciled | Most invest offshore | https://tracxn.com/d/investor-lists/venture-capital-funds-in-mauritius/
+R27 | ~28-37 startups tracked | FinTech-led; small ecosystem | startupblink mauritius
+R30 | FinTech, EdTech, software/data | FinTech-led | startupblink mauritius
+R31 | Ebene Cybercity (64 ha ICT hub) | Anchors ICT/financial services | https://landscopemauritius.com/our-properties-business-parks/ebene-cybercity/
+R37 | Strong; leads Africa (GII 55th, 2024) | WIPO GII; biggest riser since 2019 | wipo gii 2024  <-- WRONG INDICATOR: GII is an innovation index, not ease of doing business. Replace with B-READY/Doing Business data or move GII elsewhere
+R38 | Regulatory Sandbox Licence since 2016 | Innovation Box 8-yr tax exemption | https://www.mondaq.com/fin-tech/996248/technology-and-innovation-guide-mauritius
+R42 | EDB; Min. of Tertiary Ed, Science & Research; MRIC | Multiple lead agencies | edbmauritius ict
+R46 | ICT/BPO = 5.6% of GDP (2024) | Export-oriented pillar sector | edbmauritius ict
+
+TABLE 2
+R57 | MRIC | Government/Policy | Innovation Policy & Ecosystem Support | National apex body funding research & innovation | https://www.mric.mu/ | Est. 2019 by MRIC Act
+R58 | EDB | Government/Policy | ... | Investment promotion; runs Regulatory Sandbox | https://edbmauritius.org/ | Issues sandbox licences
+R59 | Ministry of Tertiary Education, Science & Research | Government/Policy | Science-Based Innovation | Oversees MRIC | https://tertiaryeducation.govmu.org/ | Parent ministry of MRIC  <-- ministry names changed after Nov 2024 election; verify current name
+R60-62 EMPTY
+R63 | University of Mauritius | University | Science-Based Innovation | Largest national university | (NO WEBSITE) | Highest-ranked MU institution (SCImago)
+R64-68 EMPTY
+R69-74 EMPTY  (Research Institutes: e.g., FAREI, Mauritius Oceanography Institute, Mauritius Sugarcane Industry Research Institute (MSIRI under MCIA), Centre for Biomedical & Biomaterials Research (UoM), Mauritius Institute of Health?)
+R75-80 EMPTY  (Startups: need genuine tech/deep-tech Mauritian startups)
+R81 | Mo Angels | Investor/angel network | ... | First syndicated angel group | https://mo-angels.com/ | Hosted AESIS 2024
+R82-86 EMPTY
+R87 | Turbine | Incubator/accelerator | ... | MRIC-accredited incubator | https://turbine.mu/ | Seed up to MUR 5M
+R88 | Mauritius Africa FinTech Hub | Innovation hub | Software & Digital Infrastructure | FinTech community | https://mauritiusfintech.org/ | Pan-African FinTech focus
+R89-92 EMPTY
+R93 EMPTY (Business Support Org: e.g., Business Mauritius, SME Mauritius, MCCI)
+R94 EMPTY (Development Partner: e.g., AfDB, World Bank, EU, UNDP Mauritius, Indian/Chinese cooperation)
+R95 | WIPO Global Innovation Index | Ecosystem data source | ... | MU 55th (2024) | wipo gii 2024 | Leads Sub-Saharan Africa  <-- this is a data source, not a dev partner/ecosystem; consider replacing with a dev-partner/ecosystem builder and moving GII info elsewhere; also check GII 2025 rank
+R96 | StartupBlink | Ecosystem index | ... | ranking & data | https://www.startupblink.com/startup-ecosystem/mauritius | 59th global; 2nd Africa (2024)  <-- verify; check 2025 index
+
+Other candidates: Mauritius Space (MIR-SAT1 via MRIC), University of Technology Mauritius, Université des Mascareignes, Middlesex Mauritius, African Leadership University (Mauritius campus), Curtin Mauritius; Mauritius Investment Corporation; DBM (Development Bank of Mauritius) startup schemes; Information & Communication Technologies Authority; Ministry of ICT (Information Technology, Communication & Innovation); IPO/Industrial Property Office (Industrial Property Act 2019); La Turbine (Turbine), Bluebay/ Ebène Accelerator (Ebène Accelerator Mauritius?), Mauritius Africa Fintech Hub, African Leadership Ventures?; Events: Infotech Mauritius, AfricArena?
+
+TABLE 3 (rows 101-107) — filled prose; update if findings change.
