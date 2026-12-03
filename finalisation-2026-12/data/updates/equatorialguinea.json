@@ -280,14 +280,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "1 tracked startup (StartupList Africa, 2026)",
-   "note": "Eyooly (classifieds), no rounds; WB 2023: 3 digital businesses in funding databases",
-   "source": "https://www.startuplist.africa/countries/equatorial-guinea",
+   "finding": "1 tracked startup (StartupList Africa, Dec 2026)",
+   "note": "Eyooly (classifieds), no rounds; WB 2023: 3 digital businesses in international databases",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 1,
-   "unit": "startups tracked (all sectors)",
-   "basis": "phase2",
-   "quote": "StartupList (updated 3 Dec 2026): \"StartupList Africa tracks 1 Equatorial Guinea startup.\" Eyooly, Malabo, online classifieds marketplace; no rounds; no investors listed. StartupBlink GNQ page: client_error. Note fact: WB Equatorial Guinea Digital Economy Diagnostic (2023) p.116 \"only three digital businesses have been mapped in international databases\"; Table 15 EQG number of digital businesses 3 (https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/P1793391f4a4c800219f0014c68aefed3c8.pdf)."
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"GQ Equatorial Guinea | Central Africa | 1 | 0.0% | Not disclosed | E-Commerce\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used). Note: Phase 2 (country page, updated 3 Dec 2026): Eyooly, Malabo, online classifieds marketplace; no rounds. WB Equatorial Guinea Digital Economy Diagnostic (2023) p.116: \"only three digital businesses have been mapped in international databases\".",
+   "basis": "refresh"
   }
  },
  "t3": {

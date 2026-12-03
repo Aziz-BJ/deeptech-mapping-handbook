@@ -180,6 +180,42 @@
    "unit": "mentors trained (19 from Rwanda), RISE Program",
    "basis": "phase2",
    "quote": "RISE Playbook (2025), re-fetched 2 Dec 2026: \"The RISE Program—which stands for Readiness, Innovation, Sustainability, and Evaluation—is an initiative by the Westerwelle Startup Haus Kigali (WSHK), supported by the Rwanda Information Society Authority (RISA).\"; \"In the scope of RISE, we launched an open call for mentors in Rwanda and across East Africa.\"; \"All selected mentors joined a six-week online course by The Human Edge on mentoring mindset, active listening, feedback, and relationship-building.\"; \"In total, 48 mentors were trained, including 19 from Rwanda.\"; \"we now collaborate with 10 of them in the EP Catalyst Cohort\" (WSHK's new accelerator for founders). Note: Startup Grind Kigali (https://www.startupgrind.com/kigali/): \"688 members\", no mentor programme named; Endeavor local offices: Africa \"Kenya, Morocco, Nigeria, South Africa, and Tunisia\" (no Rwanda)."
+  },
+  "30": {
+   "row": 30,
+   "status": "VERIFIED",
+   "finding": "StartupBlink 2026: #100 globally, #4 in Eastern Africa",
+   "note": "Anchors Zipline (since 2016), Ampersand; most early-stage",
+   "source": "https://www.startupblink.com/top-startups/rwanda",
+   "year": 2026,
+   "value": 100,
+   "unit": "StartupBlink global rank",
+   "quote": "StartupBlink, \"75 Top startups in Rwanda for November 2026\" (re-fetched by cross-checker 3 Dec 2026; table header \"2026 National Rank\"; no \"95th\" anywhere; no spam): \"Rwanda startup ecosystem ranks #100 globally and #4 in Eastern Africa.\"; \"We rank Ampersand, SmartAfrica and Africa Improved Foods in Rwanda along with 72 other startups\". Source swapped from /startup-ecosystem/rwanda (undated \"95th worldwide\" line); dated 2026 page preferred (rule 8). Note facts carried over from the current cell.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "236 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $209.2M across 124 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/rwanda",
+   "year": 2026,
+   "value": 236,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 236 Rwandan startups, which have raised $209.2M across 124 rounds.\" (StartupList Africa, “Startups in Rwanda”, updated 3 Dec 2026; matches index row \"RW Rwanda | East Africa | 236 | 1.8% | $209.3M | SaaS\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
+  },
+  "6": {
+   "row": 6,
+   "status": "VERIFIED",
+   "finding": "39 higher-education institutions: 4 public, 35 private (HEC, 2025)",
+   "note": "All HEIs, not STEM-only; incl. UR, RP, CMU-Africa, AIMS, ALU",
+   "source": "https://africa2025.csefrs.ma/wp-content/uploads/2025/12/0-kadozi-African-Conference-HEC-Rwanda-PPT.pdf",
+   "year": 2025,
+   "value": 39,
+   "unit": "higher-education institutions (HEC)",
+   "quote": "HEC Rwanda presentation, \"African Conference Education Systems: Transformation Dynamics\", \"Morocco, Rabat – 12th November 2025\", slide 11 \"Landscape of Higher Education Institutions in Rwanda\": \"39 Higher Education Institutions\"; \"4 Public\"; \"35 Private\"; \"34 General Education\"; \"5 Polytechnic\". Cross-check: HEC accredited-institutions page ((c) 2026, https://www.hec.gov.rw/accredited-institutions) lists 4 public (University of Rwanda; Institute of Legal Practice And Development; Rwanda Polytechnic; African Biomanufacturing Institute). HEC \"Heads of Higher Learning Institutions Operating in Rwanda\" (2025 file) lists Carnegie Mellon University Africa, African Institute of Mathematical Sciences - AIMS - Rwanda, African Leadership University.",
+   "basis": "refresh"
   }
  },
  "t3": {

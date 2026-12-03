@@ -168,6 +168,18 @@
    "unit": "qualitative (programme mentoring)",
    "basis": "phase2",
    "quote": "allAfrica 202511110216 (Nov 2025): 'Encadrées par des mentors et des formateurs d'Orange Digital Center et de partenaires techniques'; 'ont transformé des concepts en prototypes fonctionnels'; 'au terme de trois mois d'innovation'; mentors not named or counted. allAfrica 202508130218 (Aug 2025): Incubateur d'Énergie Durable 'mis en oeuvre par le PNUD, l'UNCDF et l'ONUDI, avec l'appui du Joint SDG Fund'; 'Cela comprend des formations, un mentorat stratégique, un coaching personnalisé et des opportunités de réseautage.' Endeavor local offices: 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "24 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $638K funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 24,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"MG Madagascar | Southern Africa | 24 | 0.2% | $638K | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026.",
+   "basis": "refresh"
   }
  },
  "t3": {

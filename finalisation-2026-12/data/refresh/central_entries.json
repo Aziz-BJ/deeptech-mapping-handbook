@@ -1,0 +1,93 @@
+[
+ {
+  "slug": "cameroon",
+  "row": 12,
+  "status": "VERIFIED",
+  "finding": "University–industry R&D collaboration score 36.3, rank 63 (GII 2025)",
+  "note": "Survey indicator; research–industry co-publications 0.7%, rank 111",
+  "source": "https://www.wipo.int/edocs/gii-ranking/2025/cm.pdf",
+  "year": 2025,
+  "value": 36.3,
+  "unit": "GII 2025 indicator 5.2.2 score (0–100)",
+  "quote": "WIPO GII 2025 Cameroon profile (re-fetched by cross-checker 3 Dec 2026): 'Cameroon ranks 116th among the 139 economies featured in the GII 2025.'; '5.2.1 Public research–industry co-publications, % 0.7 111'; '5.2.2 University–industry R&D collaboration† 36.3 63'; '5.2 Innovation linkages 21 87'. The dagger marks a survey indicator. The word 'Moderate' is not printed on the page, so the old label is removed. 'of 139' is not used: the page prints the indicator rank only, not the number of economies with data for it.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "cameroon",
+  "row": 47,
+  "status": "VERIFIED",
+  "finding": "Pan-African UNDP timbuktoo ManuTech Hub (Addis) selected 3 Cameroonian startups (2025)",
+  "note": "Cohort One, May 2025; EquipSense, Yama; in Mar 2026 acceleration cohort",
+  "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-05/undp_timbuktoo_cohort_1_booklet_version_2_004.pdf",
+  "year": 2025,
+  "value": null,
+  "unit": "deep-tech programme (qualitative; pan-African, hosted in Ethiopia)",
+  "quote": "timbuktoo ManuTech Hub Cohort One booklet (linked from UNDP Ethiopia 'timbuktoo ManuTech Hub - Meet the first cohort', 'May 27, 2025'; fetched 3 Dec 2026): 'engine for advanced manufacturing and industrial technology'; 'Addis Ababa Ethiopia'; country 'Cameroon': EquipSense ('2023') 'offer plug-and-play IoT sensors with machine-learning analytics', 'At the current growth stage'; Yama Sustainable Agriculture ('2019') 'automating organic-fertiliser production with solar energy and AI-driven nutrient mixing', 'commercial deployments under way'; ETS EAZYTECH AFRICA ('2021') 'fight energy poverty with modular, battery-free solar-and-briquette', 'The firm's MVP is already in the market.' First-cohort page: 'The inaugural timbuktoo ManuTech call drew 639 applications from across Africa'; 'the final 40 standout startups that make up the ManuTech Hub's first cohort'. UNDP Ethiopia 'Moving on to the Acceleration Cohort' ('March 5, 2026', https://www.undp.org/ethiopia/blog/moving-acceleration-cohort): 'startups from 7 countries (Cameroon, DR Congo, Ethiopia, Kenya, Nigeria, Tanzania and Uganda)' (Cameroonian names not given). Ruling 19 (Burundi precedent, same booklet). Phase 2 found no in-country deep-tech programme (no Cameroon UniPod; general programmes only).",
+  "basis": "refresh"
+ },
+ {
+  "slug": "congo",
+  "row": 47,
+  "status": "VERIFIED",
+  "finding": "Pan-African Qualcomm Make in Africa selected Congolese solar-IoT startup Mvutu (2026)",
+  "note": "Apr–Nov 2026 cohort, 10 of 1,200+; ARCAI AI research centre (2022)",
+  "source": "https://businessday.ng/technology/article/qualcomm-taps-nigerian-startups-others-for-elite-africa-deep-tech-cohort-as-ip-race-intensifies/",
+  "year": 2026,
+  "value": null,
+  "unit": "deep-tech programme (qualitative; pan-African, no base stated)",
+  "quote": "BusinessDay, Royal Ibeh, 13 Apr 2026 (fetched by cross-checker 3 Dec 2026): Qualcomm's 2026 Make in Africa cohort, 'underscoring a growing race to build Intellectual Property (IP) and scale deep-technology innovation on the continent'; Qualcomm 'picked 10 early-stage companies from more than 1,200 applications'; 'now in its fourth year'; 'MVUTU (Republic of the Congo): Solar‑powered IoT cold storage solution.' No base city or office named. Qualcomm programme page (https://www.qualcomm.com/company/locations/africa/qualcomm-make-in-africa.md): 'equity-free mentorship program'; areas 'Internet of Things (IoT), Extended Reality (XR), Compute (AI-PC), 5G'; mentorship April 2026 to November 2026; 'virtual finale event in December 2026'; no base or eligible-country list. Note: UNECA 'AI Research Center, Congo Brazaville' (https://www.uneca.org/node/7975): 'On 24 February 2022, ECA and the Government of the Republic of Congo inaugurated the African Research Center'; 'Located within the Denis Sassou-Nguesso University in Kintélé.'; objective 'Incentivize entrepreneurship and facilitate collaboration between AI researchers and experts in different sectors.'; the page describes no programme that selects, funds, incubates or accelerates startups. Cross-checker ruling: ARCAI is a research centre, not a programme supporting deep-tech startups or science-based ventures, so it moves to the note (it stays in R34 and Table 3 rows 102 and 104). Ruling 19 (pan-African programme, national venture selected); no page states a base. Same programme in R25 (grant), allowed under ruling 9. Replaces the note 'Only explicit deep-tech programme found'.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "drc",
+  "row": 30,
+  "status": "VERIFIED",
+  "finding": "Unranked for insufficient national activity; Kinshasa 817th city (StartupBlink 2025)",
+  "note": "GSEI 2025 (mirror copy); Kinshasa up 61 from 2024 (878th)",
+  "source": "https://www.startupsg.gov.sg/public/inline-images/Startup_Blink_Global_Startup_Ecosystem_Index_2025_web.pdf",
+  "year": 2025,
+  "value": null,
+  "unit": "qualitative (StartupBlink rank)",
+  "quote": "StartupBlink 'Global Startup Ecosystem Index 2025' (mirror copy on Startup SG, Singapore government portal; fetched by cross-checker 3 Dec 2026; the startupblink.com copy returned client_error), section 'Contender Ecosystems': 'This section highlights countries with emerging startup scenes that have not yet reached the global top 100'; 'It also features cities ranked by StartupBlink (1,473 cities globally),' 'located in countries not yet ranked due to insufficient national activity.'; table 'Country City Global Rank Annual Growth Total Score': 'Democratic Republic of the Congo Kinshasa 817 +34.6% 0.208'. 'APPENDIX: TOP 1,000 CITIES 2025', 'Rank City Rank Change (from 2024) Total Score': '817 Kinshasa +61 0.208'. No other DRC city. StartupBlink DRC page (live, fetched 3 Dec 2026): 'Democratic Republic of the Congo's startup scene is still young and is not ranked in the GSEI 2024'; city row '1st new 878th new 0.154' under '2024 National Rank CityGlobal Rank'; no 2026 label. Osiris (11 Jul 2024, citing Agence Ecofin, https://www.osiris.sn/rdc-kinshasa-entre-dans-le-classement-mondial-des-meilleurs-ecosystemes-start.html): Kinshasa 'a fait son entrée dans le classement' of the GSEI 2024, '878e place', 'n'était pas présente dans le classement en 2023'. Replaces 'Nascent; unranked globally (StartupBlink 2026)': no 2026 edition is readable on an open page; the 2025 report is the newest accessible edition (rule 8, newer year). 'Nascent' had no source.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "drc",
+  "row": 20,
+  "status": "VERIFIED",
+  "finding": "Directorate of Congolese Abroad (2006); no comprehensive diaspora policy (2025)",
+  "note": "Remittances 2.82% of GDP (WB 2024); UK-funded diaspora BRIDGE programme (2026)",
+  "source": "https://diasporafordevelopment.eu/wp-content/uploads/2020/07/CF_DRC-v.1.pdf",
+  "year": 2026,
+  "value": null,
+  "unit": "qualitative",
+  "quote": "EUDiF DRC factsheet v.1 ('Original research:' AFFORD (2020); 'Editing & update:' EUDiF (2026); fetched 3 Dec 2026): 'through the Inter-ministerial Order n° 130/CAB/MINAFFECI/014 of 13 July 2006,' ... 'the creation, organisation and functioning of the Directorate of Congolese Abroad (DCE).'; lead ministry 'Ministry of Foreign Affairs and International Cooperation'; 'As of 2025, the Democratic Republic of the Congo still does not have a comprehensive national diaspora engagement policy,'; 'Remittances inflow (USD million): 2,001'; 'Remittances as a share of GDP: 2.82%' (World Bank 2024). Note: AFFORD 'ABC-DRC: Building Resilient Investment and Diaspora Growth Ecosystems (BRIDGE)' (https://afford-uk.org/?p=18291, © 2026): 'was an incubator and accelerator programme running between January and March 2026.'; 'Funded by the UK Foreign, Commonwealth and Development Office (FCDO)'; 'delivered by AFFORD UK and MDF'; aims to 'position the diaspora as a catalyst for wider UK investor participation.'; 'A Demo and Policy Day held in Kinshasa in late March 2026'. The ToR's '20+ mentors' is a target, not a count, and is not used. Replaces the 2023 TechCabal op-ed finding with protocol check (1). Cross-checker (3 Dec 2026) re-fetched both pages: EUDiF credits 'AFFORD (2020)' / 'EUDiF (2026)', 'As of 2025, the Democratic Republic of the Congo still does not have a comprehensive national diaspora engagement policy', remittances 2.82% with source 'World Bank (2024)'; AFFORD BRIDGE page gives no SME, mentor or award count.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "angola",
+  "row": 30,
+  "status": "VERIFIED",
+  "finding": "Luanda 558th city; Angola not ranked nationally (StartupBlink 2025)",
+  "note": "GSEI 2025 (mirror copy); down 73 from 2024; Africa's fastest-growing, 2026 (Expansão)",
+  "source": "https://www.startupsg.gov.sg/public/inline-images/Startup_Blink_Global_Startup_Ecosystem_Index_2025_web.pdf",
+  "year": 2025,
+  "value": null,
+  "unit": "qualitative (StartupBlink rank)",
+  "quote": "StartupBlink 'Global Startup Ecosystem Index 2025' (mirror copy on Startup SG; fetched by cross-checker 3 Dec 2026), section 'Contender Ecosystems' ('cities ranked by StartupBlink (1,473 cities globally),' 'located in countries not yet ranked due to insufficient national activity.'): 'Angola Luanda 558 –11.4% 0.459'; 'APPENDIX: TOP 1,000 CITIES 2025' ('Rank City Rank Change (from 2024) Total Score'): '558 Luanda -73 0.459'. No other Angolan city. StartupBlink Luanda page (live, https://startupblink.com/startup-ecosystem/luanda-ao): 'ranked 485 in the world'; 'In 2024, the startup scene of Luanda developed considerably and increased in the Global Ecosystem Index by 90 spots.'; no 2026 label; '473' not on the page. StartupBlink '37 Top startups in Luanda for January 2025': 'Luanda ranks #485 globally and #1 in Angola.' Expansão, José Gonga, 2 Jun 2026 ('Luanda sobe no ranking de startups, mas continua na cauda no ambiente para inovadores', https://expansao.co.ao/angola/detalhe/luanda-sobe-no-ranking-de-startups-mas-continua-na-cauda-no-ambiente-para-inovadores-72142.html; paywalled): 'O ecossistema de startups de Luanda é o que mais cresce em África', growth of 76,9% 'este ano'; no rank printed. Replaces 'Nascent; Luanda #473 globally, 37 startups (StartupBlink 2026)': '#473' and '2026' are on no page reached (the 2026 report is gated); the 2025 report is the newest accessible edition (rule 8). 'Nascent' and 'Deep tech near-absent' had no source and are dropped.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "drc",
+  "row": 47,
+  "status": "VERIFIED",
+  "finding": "Pan-African UNDP timbuktoo ManuTech Hub (Addis) selected 4 DRC startups (2025)",
+  "note": "Cohort One, May 2025; SmartAgro Tech, Likita; in Mar 2026 acceleration cohort",
+  "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-05/undp_timbuktoo_cohort_1_booklet_version_2_004.pdf",
+  "year": 2025,
+  "value": null,
+  "unit": "deep-tech programme (qualitative; pan-African, hosted in Ethiopia)",
+  "quote": "timbuktoo ManuTech Hub Cohort One booklet (linked from UNDP Ethiopia 'timbuktoo ManuTech Hub - Meet the first cohort', https://www.undp.org/ethiopia/publications/timbuktoo-manutech-hub-meet-first-cohort, 'May 27, 2025'; fetched by cross-checker 3 Dec 2026): 'The manutech hub is timbuktoo's engine for advanced manufacturing and industrial technology.'; 'Addis Ababa Ethiopia'. Four entries with country 'DRC': SmartAgro Tech (founded 2019, 11 employees) 'precision agriculture services using advanced drone technology equipped with multispectral sensors', 'On its growth track'; GreenTek Solar RDC (2019, 11) 'integrates solar power, real-time soil moisture monitoring, and predictive maintenance', 'firm in growth stage'; Likita Systems (2019, 9) AI platform combining IoT vibration, temperature and energy data to forecast machine failures (stage not stated); UFUNDILAB (2022, 6) solar pumps, drip kits and mills for agricultural mechanisation. First-cohort page: 'The inaugural timbuktoo ManuTech call drew 639 applications from across Africa'; 40 startups in the cohort. UNDP Ethiopia 'Moving on to the Acceleration Cohort' ('March 5, 2026', https://www.undp.org/ethiopia/blog/moving-acceleration-cohort): 'startups from 7 countries (Cameroon, DR Congo, Ethiopia, Kenya, Nigeria, Tanzania and Uganda)'; top 20 of 67 that pitched; no startup named. Ruling 19 (Burundi and Cameroon precedent, same booklet). Replaces 'No dedicated DeepTech program; AI academy announced Oct 2025': the national AI academy announcement (Oct 2025) stays in R42.",
+  "basis": "refresh"
+ }
+]

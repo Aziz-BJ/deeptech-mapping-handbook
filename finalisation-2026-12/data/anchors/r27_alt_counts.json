@@ -1,0 +1,82 @@
+{
+ "algeria": {
+  "alt": 2300,
+  "what": "2,300 labelled startups of 7,800+ registered on Startup.dz (2025)",
+  "source_row_text": "2,300 labelled startups of 7,800+ registered on Startup.dz (2025) / All sectors; same 2,300 reported Jul 2024; StartupList tracks 58 (2026) / https://www.tsa-algerie.com/du-nouveau-pour-les-startups-en-algerie-ce-qui-change/"
+ },
+ "angola": {
+  "alt": 200,
+  "what": "200+ startups identified; 125 mapped by Startup Genome",
+  "source_row_text": "200+ startups identified; 125 mapped by Startup Genome / 60% in EdTech, FinTech, E-commerce / https://startupgenome.com/projects/formalizing-entrepreneurial-potential-angola-and-rsquo-s-path-to-implementing-a-2026-nationwide-startup-act"
+ },
+ "burundi": {
+  "alt": 68,
+  "what": "VC4A lists 68 ventures (all sectors)",
+  "source_row_text": "8 tracked startups (StartupList Africa, 2026) / Payments, marketplace, delivery, mobility firms; VC4A lists 68 ventures (all sectors) / https://www.startuplist.africa/countries/burundi"
+ },
+ "caboverde": {
+  "alt": 300,
+  "what": "300+ active tech-based startups (gov't claim, 2026)",
+  "source_row_text": "300+ active tech-based startups (gov't claim, 2026) / StartupBlink lists 65 (2026) / https://www.governo.cv/wp-content/uploads/2026/04/economiadigital.pdf"
+ },
+ "cotedivoire": {
+  "alt": 300,
+  "what": "minister cited ~300 active digital startups (2025)",
+  "source_row_text": "~237 tracked startups (StartupList Africa, 2026) / All tech sectors; minister cited ~300 active digital startups (2025) / https://www.startuplist.africa/countries/cote-divoire"
+ },
+ "djibouti": {
+  "alt": 20,
+  "what": "20+ CLE-seeded",
+  "source_row_text": "Tens of early-stage startups; 20+ CLE-seeded / World Bank, Dec 2023 / https://www.worldbank.org/en/news/feature/2023/12/20/how-young-entrepreneurs-are-shaping-a-new-business-landscape-in-djibouti"
+ },
+ "egypt": {
+  "alt": 1500,
+  "what": "1,500+ active tech startups",
+  "source_row_text": "1,500+ active tech startups; ~40 semiconductor/deep-tech companies (2026) / ITIDA/Startup Genome; StartupList tracks 1,125; 127 new AI ventures 2020–25 / https://itida.gov.eg/English/MediaCenter/Announcements/Documents/egypt-startup-ecosystem-report-2026.pdf"
+ },
+ "gabon": {
+  "alt": 150,
+  "what": "Kimba Connect coordinator cites 150–200 Gabonese startups (2026)",
+  "source_row_text": "11 tracked startups (StartupList Africa, 2026) / All sectors; Kimba Connect coordinator cites 150–200 Gabonese startups (2026) / https://www.startuplist.africa/countries/gabon"
+ },
+ "madagascar": {
+  "alt": 135,
+  "what": "c. 135 startups supported by public programmes",
+  "source_row_text": "c. 135 startups supported by public programmes; c. 900 digital firms / Dec 2025 press estimate / https://www.lexpress.mg/2025/12/entrepreneuriat-digital-madagascar.html"
+ },
+ "mauritius": {
+  "alt": 100,
+  "what": "EDB cites 100+ tech start-ups",
+  "source_row_text": "28 startups tracked; #85 globally (2026) / EDB cites 100+ tech start-ups / https://www.startupblink.com/startup-ecosystem/mauritius"
+ },
+ "namibia": {
+  "alt": 52,
+  "what": "52 startups tracked (StartupBlink 2026)",
+  "source_row_text": "52 startups tracked (StartupBlink 2026) / Whole ecosystem, not deep-tech only / https://www.startupblink.com/startup-ecosystem/namibia"
+ },
+ "seychelles": {
+  "alt": 32,
+  "what": "32 startups (StartupBlink, 2026)",
+  "source_row_text": "32 startups (StartupBlink, 2026) / Largely offshore crypto and fintech operators / https://launchbaseafrica.com/2026/06/17/victorias-surprise-rise-into-africas-startup-top-five-raises-awkward-questions-about-ecosystem-rankings/"
+ },
+ "somalia": {
+  "alt": 40,
+  "what": "40 startups tracked (StartupBlink 2026)",
+  "source_row_text": "40 startups tracked (StartupBlink 2026) / Ranked #108 globally; mostly digital / https://www.startupblink.com/startup-ecosystem/somalia"
+ },
+ "southsudan": {
+  "alt": 58,
+  "what": "VC4A lists 58 ventures, all sectors",
+  "source_row_text": "~5 tracked startups (StartupList, 2026) / No disclosed rounds; VC4A lists 58 ventures, all sectors / https://www.startuplist.africa/countries/south-sudan"
+ },
+ "sudan": {
+  "alt": 21,
+  "what": "VC4A: 21 ventures incl. AI",
+  "source_row_text": "10 tracked startups (StartupList Africa, 2026) / Payments, e-commerce, software; none deep-tech. VC4A: 21 ventures incl. AI / https://www.startuplist.africa/countries/sudan"
+ },
+ "tanzania": {
+  "alt": 1041,
+  "what": "1,041 mapped startups (2024)",
+  "source_row_text": "1,041 mapped startups (2024) / Up 24% YoY; all sectors, not deep-tech / https://tsa.co.tz/storage/documents/w9Fsk1RQDCUKtfNiUXxOGijbCajKBHeuB8SNKwxx.pdf"
+ }
+}

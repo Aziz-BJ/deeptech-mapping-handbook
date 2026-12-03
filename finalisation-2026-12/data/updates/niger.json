@@ -125,25 +125,25 @@
    "row": 31,
    "status": "VERIFIED",
    "finding": "170 teaching laboratories in higher-education institutions; 63 in public universities (2023/24)",
-   "note": "Computed from MESRI Tableau 7.1; Diffa UniPod, Sadoré fablab planned",
+   "note": "Computed from Tableau 7.1; Dosso UniPod being equipped (2026); Sadoré fablab planned",
    "source": "https://www.stat-niger.org/wp-content/uploads/publication_sectorielle/annuaire/MESRI/Annuaire_2023_2024.pdf",
    "year": 2024,
    "value": 170,
    "unit": "laboratory rooms (salles de formation) in public/private universities and grandes écoles, 2023-24; computed 63+15+65+27",
-   "basis": "phase2",
-   "quote": "MESRI Annuaire 2023-2024, Tableau 7.1 \"Nombre et capacité d'accueil des salles de formation des établissements publics et privés selon leur nature en 2023-2024\" (cols TYPE LOCAL, NOMBRE LOCAL, ...): \"Laboratoire\" universités publiques 63; universités privées 15; grandes écoles publiques 65; grandes écoles privées 27; no total row (sum 170 computed). 2022-23 Tableau 7.2: \"TOTAL GENERAL\" 150 laboratoires (UAM 33). Note facts: ANSI \"UNIPOD POUR Diffa\" (2026): \"la construction et à l'opérationnalisation de l'UNIPOD de Diffa\", workshop \"d'analyse diagnostique et de validation du document de projet\"; fablabs.io Fablab Codeloccol, \"Cité de l'innovation Sadoré\", status \"PLANNED\"."
+   "quote": "Finding unchanged (Phase 2 record, not re-fetched): MESRI Annuaire 2023-2024, Tableau 7.1: \"Laboratoire\" universités publiques 63; universités privées 15; grandes écoles publiques 65; grandes écoles privées 27; no total row (sum 170 computed). Note facts: UNGM contract award 155622 (https://www.ungm.org/Public/ContractAward/155622; UNDP, Niger, 13-Apr-2026), fetched 3 Dec 2026: \"l'acquisition et l'installation des équipements de prototyping dans le cadre de la mise en place de l'UNIPOD\" \"à l'Université de Dosso\"; fablabs.io Fablab Codeloccol, 'Cité de l'innovation Sadoré', status \"PLANNED\" (Phase 2 record). Replaces the 'Diffa UniPod ...",
+   "basis": "refresh"
   },
   "34": {
    "row": 34,
    "status": "VERIFIED",
    "finding": "GAIRI AI Infrastructure pillar 18.43/100 (2025); no HPC found",
-   "note": "Mirror copy; Tier 3 national data centre under construction (Oct 2026)",
+   "note": "Mirror copy; Tier 3 national data centre 13% built (Mar 2025)",
    "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
    "year": 2025,
    "value": 18.43,
    "unit": "GAIRI 2025 AI Infrastructure pillar score (0-100)",
-   "basis": "phase2",
-   "quote": "Oxford Insights GAIRI 2025 (mirror copy): \"Niger 184 0.00 18.43 38.92 16.35 9.19 22.46\" under \"Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience\"; pillar: \"there is adequate compute capacity and enabling technical infrastructure\"; 195 countries. Note facts: We Are Tech Africa (2 Mar 2025) \"9 milliards FCFA (environ 14,3 millions USD)\", \"13% de réalisation\", \"de niveau Tier 3\"; ANSI https://ansi.ne/?p=1698 \"VISITE TECHNIQUE DU CHANTIER DU DATACENTER NATIONAL\", \"le jeudi 29 octobre 2026\"."
+   "quote": "Finding unchanged (Phase 2 record, not re-fetched): Oxford Insights GAIRI 2025 (mirror copy): \"Niger 184 0.00 18.43 38.92 16.35 9.19 22.46\" under \"Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience\". Note fact: We Are Tech Africa, 'Niger : le datacenter national à environ 14,3 millions $ est réalisé à 13%', 'Date de création : dimanche, 02 mars 2025' (https://www.wearetech.africa/fr/fils/actualites/gestion-publique/niger-le-datacenter-national-a-environ-14-3-millions-est-realise-a-13), re-fetched 3 Dec 2026: \"9 milliards FCFA (environ 14,3 millions USD)\", \"13% de réalisation\", \"de niveau Tier 3 selon les standards d'Uptime Institute\".",
+   "basis": "refresh"
   },
   "25": {
    "row": 25,
@@ -172,14 +172,14 @@
   "39": {
    "row": 39,
    "status": "VERIFIED",
-   "finding": "ANSI's e-Takara: annual national digital competition; winners get training (2026)",
-   "note": "With CIPMEN; page undated; Smart Villages: 113 digital centres (Feb 2025)",
-   "source": "https://ansi.ne/?page_id=1628",
-   "year": 2026,
+   "finding": "Smart Villages (World Bank, ANSI): 670 villages connected, 113 digital centres (2025)",
+   "note": "WB ISR Feb 2025; e-Takara digital contest yearly since 2017 (CIPMEN, 2021)",
+   "source": "https://documents1.worldbank.org/curated/en/099021125121016145/pdf/P1675431c1889606e1a7de1b02c2405aef0.pdf",
+   "year": 2025,
    "value": null,
-   "unit": "programme (qualitative)",
-   "basis": "phase2",
-   "quote": "ANSI (Niamey; page undated, © 2026): \"l'ANSI a initié le projet ambitieux\"; \"une compétition numérique annuelle destinée à mobiliser la jeunesse nigérienne\"; \"dans les huit (8) régions du Niger élargie à la diaspora nigérienne et africaine\"; \"Soutenir les start-ups et créer des emplois pour les jeunes\"; \"le programme d'accompagnement du projet est spécifiquement destiné aux lauréats, bénéficiant de séances de formation\"; \"Organisé en partenariat avec le CIPMEN, la Maison de l'Entreprise\". CIPMEN (24 Jun 2021): \"9 projets lauréats sont incubés\". Note fact: WB ISR Seq. 9 (11 Feb 2025, P167543): \"There are currently 113 digital centers\" (target 150, Dec 2025)."
+   "unit": "government programme (qualitative)",
+   "quote": "World Bank ISR Seq. No. 9 (ISR03159), Feb 11, 2025, 'Niger: Smart Villages for rural growth and digital inclusion (P167543)', fetched 3 Dec 2026: implementing agency \"ANSI -- Agence Nationale pour la Société de l'Information / National Information Society Agency\"; PDO \"The project aims to increase access to cellphone and broadband services in rural areas.\"; \"Number of villages, previously with no mobile broadband coverage, served with mobile broadband under the project\": 0 (Dec/2019), 364 (30-Jun-2024), 670 (20-Jan-2025), target 2,000 (Dec/2025); \"There are currently 113 digital centers.\" (indicator value 113 as of 30-Jun-2024, target 150). Note fact: CIPMEN 'e-Takara' page (https://www.cipmen.org/projet/e-takara/, published 2021-06-24), fetched 3 Dec 2026: \"La première édition a eu lieu en 2017\"; \"nous renouvelons le projet chaque année.\"; \"9 projets lauréats sont incubés sur la phase post compétition.\" (page does not name ANSI).",
+   "basis": "refresh"
   },
   "44": {
    "row": 44,
@@ -216,10 +216,46 @@
    "unit": "qualitative (sector adoption)",
    "basis": "phase2",
    "quote": "Digital Earth Africa, 10 Sep 2025: HYGEO is \"a Niger-based company specializing in geospatial technologies and climate services\"; it \"will adopt DE Africa platforms to support critical areas such as:\" \"Monitoring ecosystems and water resources.\"; \"Strengthening flood risk management and resilience strategies.\"; \"Enhancing agricultural monitoring to safeguard food security.\" Note facts: le360 16 Sep 2026: \"taux de mécanisation totale des opérations culturales reste faible (15%)\" (2025 study on legume cultivation mechanisation); BAGRI–SOWIT: ecoactu 2 Mar 2022 (R25)."
+  },
+  "33": {
+   "row": 33,
+   "status": "VERIFIED",
+   "finding": "CIPMEN main hub; UNDP UniPods for Dosso and Diffa (2025 report)",
+   "note": "Dosso UniPod equipment contract (Apr 2026); few other hubs verified",
+   "source": "https://www.undp.org/fr/niger/publications/rapport-annuel-pnud-niger-2025",
+   "year": 2025,
+   "value": null,
+   "unit": "hubs (qualitative)",
+   "quote": "UNDP Niger annual report 2025 (landing https://www.undp.org/fr/node/576941, 31 mars 2026: \"la création d'un Unipod stimulant l'innovation\"; PDF https://www.undp.org/sites/g/files/zskgke326/files/2026-03/rapport_annuel_pnud_niger_2025_1.pdf), re-fetched 3 Dec 2026: p.3 \"UNIPODS DE DOSSO ET DIFFA\"; p.7 \"l'innovation stratégique (Unipods à Dosso et Diffa via Timbuktoo)\"; p.17 \"Création d'un UNIPOD à Dosso\"; p.41 \"la création des Unipods de Dosso et Diffa (initiative Timbuktoo)\". Note fact: UNGM contract award 155622 (https://www.ungm.org/Public/ContractAward/155622), UNDP, Niger, award date 13-Apr-2026, 'FOURNITURE ET INSTALLATION DES EQUIPEMENTS DE PROTOTYPING - UNIPODD': \"Il s'agit de l'acquisition et l'installation des équipements de prototyping dans le cadre de la mise en place de l'UNIPOD\" \"à l'Université de Dosso\". CIPMEN main hub kept from current cell (CIPMEN presentation, R50 source). ANSI (banned) not used.",
+   "basis": "refresh"
+  },
+  "52": {
+   "row": 52,
+   "status": "VERIFIED",
+   "finding": "UNDP Accelerator Lab; UniPod projects in Dosso, Diffa (2025 report)",
+   "note": "EU funds I&P Accélération au Sahel; Dosso UniPod equipment contract (Apr 2026)",
+   "source": "https://www.undp.org/fr/niger/publications/rapport-annuel-pnud-niger-2025",
+   "year": 2025,
+   "value": null,
+   "unit": "donor support (qualitative)",
+   "quote": "UNDP Niger annual report 2025 PDF, re-fetched 3 Dec 2026: p.41 \"la création des Unipods de Dosso et Diffa (initiative Timbuktoo)\"; p.7 \"Unipods à Dosso et Diffa via Timbuktoo\". The report does not mention the Accelerator Lab; that element rests on UNDP 'UNDP Niger Accelerator Lab' (https://undp.org/node/320956, undated, fetched 3 Dec 2026): \"Since its installation and the launch of its activities in January 2020\". Note fact: UNGM contract award 155622 (UNDP, Niger, 13-Apr-2026): prototyping equipment \"dans le cadre de la mise en place de l'UNIPOD\" \"à l'Université de Dosso\". EU/I&P note fact kept from current cell (R49 source). ANSI (banned) not used.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "6 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $67K funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 6,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"NE Niger | West Africa | 6 | 0.0% | $67K | HealthTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {
-  "105": "Donor- and incubator-led: CIPMEN is the main incubator, UNDP (Accelerator Lab) and the EU-funded I&P Accélération au Sahel (via Sinergi Niger) supply most early-stage support, with a UNDP UniPod in Diffa still planned (2026) and a new state popular-shareholding agency (Apapec, 2026).",
-  "107": "Check PNDN adoption and Apapec operations, a national PhD count (only UAM's 51 defences in 2022/23 found), any TTO, spin-offs or startup exits, completion of the national data centre (under construction, Oct 2026) and the planned Diffa UniPod, and connectivity (internet use 15.6% in 2024)."
+  "105": "Donor- and incubator-led: CIPMEN is the main incubator, UNDP (Accelerator Lab) and the EU-funded I&P Accélération au Sahel (via Sinergi Niger) supply most early-stage support, with UNDP UniPods for Dosso and Diffa (2025 report; Dosso's prototyping equipment contracted in April 2026) and a new state popular-shareholding agency (Apapec, 2026).",
+  "107": "Check PNDN adoption and Apapec operations, a national PhD count (only UAM's 51 defences in 2022/23 found), any TTO, spin-offs or startup exits, completion of the national data centre (13% built in March 2025) and the Dosso and Diffa UniPods, and connectivity (internet use 15.6% in 2024)."
  }
 }

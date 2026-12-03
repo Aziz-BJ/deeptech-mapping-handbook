@@ -132,6 +132,18 @@
    "unit": "startups supported by KIC Mauritania since 2018 (cumulative)",
    "basis": "phase2",
    "quote": "Kosmos Energy, 'Seeding Visionary Startups in Mauritania' (12 Jul 2024): \"At the Kosmos Innovation Center (KIC) Mauritania, our signature program is the annual KIC Mauritania Innovation Challenge.\"; for \"entrepreneurs under 40 and operating early-stage startups\"; \"a jury of experts choose a select group of companies to receive seed funding\"; since 2018 KIC Mauritania \"has trained over 400 young entrepreneurs\", \"supported 96 startups\". Note: DAI, 'Ra'idat 2025 Showcases Mauritania's Top Women Entrepreneurs' (11 Aug 2025) https://www.dai.com/news/raidat-2025-showcases-mauritanias-top-women-entrepreneurs: \"DAI-implemented Kosmos Innovation Center (KIC) Mauritania\"; Ra'idat 2025: 300+ applications, 10 finalists, four businesses seed-funded."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "3 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $8M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 3,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"MR Mauritania | West Africa | 3 | 0.0% | $8M | Precious Metals\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

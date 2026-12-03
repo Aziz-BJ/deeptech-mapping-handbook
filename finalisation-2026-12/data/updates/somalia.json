@@ -216,6 +216,42 @@
    "unit": "programme mentoring (qualitative)",
    "basis": "phase2",
    "quote": "VC4A, \"Innovate Accelerator Program - 2022\" (overview date May 31, 2022): \"training, mentorship by domain experts, access to an extensive business network\"; \"Based in Somaliland or Somalia.\"; \"The program will take place in Hargeisa.\"; \"Equity funding for 3 startups of up to USD 20,000\"; 1-week bootcamp then 12-week intensive programme. No federal-Somalia programme meets ruling 17: SIMAD iLab \"Mentorship\" = \"regular workshops on business idea ideation & teamwork\" (no mentors named or counted); IFAD challenge \"coaching, mentorship\" (no mentors named or counted)."
+  },
+  "49": {
+   "row": 49,
+   "status": "VERIFIED",
+   "finding": "SIMAD iLab; Innovate Ventures (Hargeisa)",
+   "note": "Innovate 2022: equity up to US$20,000 for 3 startups",
+   "source": "https://vc4a.com/innovate-ventures/2022-innovate-accelerator-program/",
+   "year": 2022,
+   "value": null,
+   "unit": "accelerator programmes (qualitative)",
+   "quote": "VC4A, Innovate Ventures \"Innovate Accelerator Program – 2022\" (re-fetched by cross-checker 3 Dec 2026 via the ?lang=fr URL, English text; overview date \"May 31, 2022\", body deadline \"before 25th May\"): \"Equity funding for 3 startups of up to USD 20,000\"; \"Based in Somaliland or Somalia.\"; \"The program will take place in Hargeisa.\"; \"After the bootcamp, 12 startups will advance to the main program.\"; Innovate has invested \"almost $200,000 in its graduates\". No spam links. Replaces the 2018 call (up to $30k per team). SIMAD iLab carried over from the current cell.",
+   "basis": "refresh"
+  },
+  "6": {
+   "row": 6,
+   "status": "VERIFIED",
+   "finding": "About 130 universities operating; many not registered or accredited (NCHE, 2026)",
+   "note": "Somalia NCHE figure; all universities, not STEM-checked; c. 50 HEIs (2013)",
+   "source": "https://www.newvision.co.ug/category/education/somalia-benchmarks-ugandas-higher-education-s-NV_233716_052026",
+   "year": 2026,
+   "value": 130,
+   "unit": "universities operating (Somalia NCHE estimate)",
+   "quote": "New Vision, \"Somalia benchmarks Uganda's higher education system amid university reforms\" (John Masaba; page metadata 2026-05-16 10:36; fetched by cross-checker 3 Dec 2026; no spam): Dr Abdinur Sheikh Mohamed, chairperson of Somalia's National Commission for Higher Education, said \"one of their most urgent priorities is to bring all universities in Somalia under a formal regulatory framework\"; the commission said Somalia \"currently has about 130 universities operating across the country\" [many not yet formally registered or accredited]; \"One of our most urgent and immediate priorities is to register all operating universities and grant them temporary accreditation.\" Note fact: HIPS 2013 count c. 50 HEIs (current cell). Consistent with ESSP 2022-26 p.30 (118 institutions, 41 NCHE-recognised in 2021; Phase 2 checker quote, not re-fetched by me, so not entered).",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "12 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $961.6M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 12,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"SO Somalia | East Africa | 12 | 0.1% | $961.6M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

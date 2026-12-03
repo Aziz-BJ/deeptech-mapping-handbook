@@ -144,6 +144,18 @@
    "unit": "qualitative",
    "basis": "phase2",
    "quote": "World Bank, 'Sierra Leone Digital Economy Assessment' ('© 2020 The World Bank Group'), Ch.5 Digital Entrepreneurship: 'Sierra Leone's digital economy remains nascent with limited adoption of digital technologies by citizens, the government, and companies, and few digital enterprises that are successful at scaling up their businesses.'; 'The market for digital software solutions has been largely driven by donor project demands.'; 'with only 7 percent of firms having their own website compared to sub-Saharan Africa average of 29.3 percent' (WBES 2017; WB API IC.FRM.INNOV.T5 SLE 2017 = 7)."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "12 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $73.6M across 13 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/sierra-leone",
+   "year": 2026,
+   "value": 12,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 12 Sierra Leone startups, which have raised $73.6M across 13 rounds.\" (StartupList Africa, “Startups in Sierra Leone”, updated 3 Dec 2026; matches index row \"SL Sierra Leone | West Africa | 12 | 0.1% | $73.7M | EdTech\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
   }
  },
  "t3": {

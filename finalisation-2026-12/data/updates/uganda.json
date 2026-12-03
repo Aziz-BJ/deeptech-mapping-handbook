@@ -120,6 +120,42 @@
    "unit": "programme mentoring (qualitative)",
    "basis": "phase2",
    "quote": "New Vision, John Masaba ('Journalists @New Vision'; article id NV_216606, served on Vision Group's Luganda site bukedde.co.ug), 'Mentorship drive aims to turn Ugandan startups into global players', launch \"Friday, August 15, 2025\": \"The Japan International Cooperation Agency (JICA), in partnership with Uganda's Ministry of ICT and National Guidance\"; \"output four is mentorship for Ugandan ICT-enabled startups\"; \"Batch three will bring in experienced Ugandan and international mentors\". Delivery: New Vision 3 Mar 2026 (newvision.co.ug, NV_229083) Batch 3 Demo Day \"capped four months of rigorous mentorship under the UJ-Connect partnership\" (15 joined, 11 completed). MoICT 22 Jul 2026 https://ict.go.ug/media/news/83-young-innovators-begin-their-entrepreneurship-journey: ETM Programme \"Batch Four\", 83 participants, \"The programme is implemented under UJ-Connect\", \"learn from experienced mentors\"."
+  },
+  "6": {
+   "row": 6,
+   "status": "VERIFIED",
+   "finding": "60 NCHE-accredited universities: public, private, provisionally licensed (2026)",
+   "note": "Not STEM-only; no split given; page undated, 2026 inferred",
+   "source": "https://www.monitor.co.ug/uganda/news/education/nche-reviewing-700-university-programmes-5562924",
+   "year": 2026,
+   "value": 60,
+   "unit": "NCHE-accredited universities",
+   "quote": "Daily Monitor, \"NCHE reviewing 700 university programmes\" (re-fetched by cross-checker 3 Dec 2026; no date, byline or timestamp anywhere on the page): \"Currently, NCHE has accredited 60 universities, some of which are public, private and those holding provisional licences\" (sentence continues). Date context on the page: \"ahead of approval for implementation in the 2027/2028 academic year\"; \"before the 2027/2028 intake\"; guidelines \"approved earlier this year\"; workshop \"yesterday\". Year 2026 is inferred, not printed: the Nation Media article id 5562924 sits between Citizen id 5389626 (pitch night 11 Mar 2026) and Monitor id 5653172 (caption 30 Oct 2026) recorded in this project. Replaces \"~60 universities (12 public, 40 private)\", whose parts sum to 52.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "290 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $184.1M across 155 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/uganda",
+   "year": 2026,
+   "value": 290,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 290 Ugandan startups, which have raised $184.1M across 155 rounds.\" (StartupList Africa, “Startups in Uganda”, updated 3 Dec 2026; matches index row \"UG Uganda | East Africa | 290 | 2.2% | $184.2M | FinTech\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "ITU: insufficient AI hardware; private sector acquiring GPUs and HPC (2025)",
+   "note": "Makerere ACE HPC cluster (2019); NITA-U centre may be insufficient for AI",
+   "source": "https://www.itu.int/dms_pub/itu-d/opb/uga/D-UGA-NAAILA-2025-PDF-E.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "AI compute (qualitative)",
+   "quote": "ITU, \"Uganda national AI landscape assessment\" (c) ITU 2025, \"Project research, 2024\": p.17 \"19 per cent using high performance computing clusters, 14 per cent graphics processing units\"; p.18 \"There is noticeable acquisition of GPUs and high performance computing (HPC) in the private sector\" \"which are specialized for parallel computing and can support AI development.\"; \"This finding reveals that there is insufficient hardware to support the development\"; p.20 \"While the National Data Centre at NITA U may serve general IT needs, its infrastructure and resources\" \"might be insufficient for AI development and deployment\"; p.21 \"the government would need to make\" \"targeted investments in high performance computing (HPC) infrastructure.\" Note fact: Makerere ACE bioinformatics HPC cluster (2019, https://news.mak.ac.ug/2019/03/mak-launches-ace-bioinformatics-and-data-intensive-sciences).",
+   "basis": "refresh"
   }
  },
  "t3": {}

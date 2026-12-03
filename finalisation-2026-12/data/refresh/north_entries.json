@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "algeria",
+  "row": 50,
+  "status": "VERIFIED",
+  "finding": "Over 100 university incubators nationwide (minister, Jan 2026)",
+  "note": "124-incubator national network activated by Feb 2026; economist Lamiri: 'only 15' (2025)",
+  "source": "https://algerie-eco.com/?p=234807",
+  "year": 2026,
+  "value": 100,
+  "unit": "university incubators (lower bound, 'plus de 100')",
+  "quote": "algerie-eco, 'Start-up : Remise de prix aux cinq meilleurs incubateurs à l'échelle nationale', Rédaction AE, credit APS, 26 janvier 2026, re-fetched by checker 3 Dec 2026: Minister of the Knowledge Economy, Start-ups and Micro-enterprises Noureddine Ouadah announced 'le lancement prochain d'un réseau national d'incubateurs universitaires', 'rappelant que le pays compte plus de 100 incubateurs universitaires'. Note sources: (1) MENA Startup Digest, 25 Feb 2026, 'Algeria Launches National Network of 124 University Incubators to Boost Startup Ecosystem' (https://menastartupdigest.com/?p=31574), checker fetch 3 Dec 2026: 'The network already comprises 124 university business incubators and 117 entrepreneurship development centers'; the network was 'officially activated' (cites mesrs.dz and Echorouk). Corroborating count: We Are Tech Africa, Samira Njoya, 26 Jun 2025 (https://www.wearetech.africa/en/fils-uk/news/tech/algeria-targets-20-000-startups-by-2029-through-university-incubators): '124 incubators are currently active within Algeria's higher education and research institutions.' (2) GTAI, Verena Matschoß, 03.06.2025 (https://www.gtai.de/de/trade/algerien/specials/start-up-oekosystem-in-algerien-waechst-1898912), checker fetch 3 Dec 2026: Abdelhak Lamiri, KAS study April 2025: 'Heute haben wir nur 15 Inkubatoren im Land, es bräuchte mindestens 1.000, um die Entwicklung des Landes sicherzustellen.' Old cell basis (launchbaseafrica, Jul 2024, researcher fetch): 'the creation of 104 entrepreneurial support centers designed to nurture small businesses' (auto-entrepreneur drive; never called incubators).",
+  "basis": "refresh"
+ },
+ {
+  "slug": "algeria",
+  "row": 20,
+  "status": "VERIFIED",
+  "finding": "Over 15% of Algerian startups founded by diaspora (Dec 2025 statement)",
+  "note": "Stated by state secretary for the national community abroad",
+  "source": "https://algerie-eco.com/?p=232020",
+  "year": 2025,
+  "value": 15,
+  "unit": "% of startups founded by diaspora (lower bound, 'plus de 15 %')",
+  "quote": "algerie-eco, 'Algérie : plus de 15 % des start-up fondées par la diaspora', Rédaction AE, 8 décembre 2025, re-fetched by checker 3 Dec 2026: Sofiane Chaib, Secretary of State in charge of the National Community Abroad, closing the 'Journée de la communauté' of the 4th African Startup Conference (Algiers, 6–8 Dec 2025): 'plus de « 15 % des start-up algériennes ont été fondées par des Algériens de la diaspora »'. Same official, GTAI 03.06.2025: 'entfallen rund 15 Prozent der Start-ups auf Algerierinnen und Algerier, die im Ausland leben.' Conflicting press report (synthesis only): TSA 14 Dec 2025, 20%.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "algeria",
+  "row": 47,
+  "status": "VERIFIED",
+  "finding": "ENSIA incubator supports applied AI projects, especially smart agriculture",
+  "note": "ASF–CERIST–Deep Minds national deep-tech incubation programme agreed Jun 2025, to be launched",
+  "source": "https://unctad.org/system/files/non-official-document/cstd2025-26_ai_c01_algeria_en.pdf",
+  "year": 2025,
+  "value": null,
+  "unit": "programme (qualitative)",
+  "quote": "UNCTAD CSTD 2025-26, 'Contribution by Algeria to the CSTD 2025-2026 priority theme on Science, Technology and Innovation in the age of AI', 17 Nov 2025, re-fetched by checker 3 Dec 2026: 'The second mechanism focuses on university incubators, which support the development of AI and data-focused startups'; 'A notable example is the incubator at the National School of Artificial Intelligence, which supports applied projects,' 'especially in smart agriculture and other priority sectors.' Note source: algerie-eco, Rédaction AE, 2 juin 2025 (https://algerie-eco.com/2025/06/02/partenariat-asf-cerist-deep-minds-mobiliser-600-millions-pour-accelerer-1-000-projets-technologiques-dici-2029/), re-fetched by checker: 'Une convention de partenariat tripartite a été signée, dimanche à Alger, entre le Fonds algérien des start-up (Algerian Startup Fund -ASF), le Centre de recherche sur l'information scientifique et technique (CERIST) et l'entreprise Deep Minds en vue de lancer un programme national d'incubation et d'accélération des projets technologiques émergents'; 'notamment en matière de deep tech et d'innovations futurs'. No launch reported. CERIST/DeepMinds press release 28 May 2025 (researcher fetch): 'will co-develop and scale transformative deep tech programs'.",
+  "basis": "refresh"
+ },
+ {
+  "slug": "morocco",
+  "row": 50,
+  "status": "VERIFIED",
+  "finding": "12 support structures (ideation, incubation, pre-acceleration) selected for Innov Invest (2024)",
+  "note": "Independent commission; incl. Startup Maroc, Impact Lab; plus Technopark's 5 sites",
+  "source": "https://fr.le360.ma/economie/financement-des-startups-innovantes-tamwilcom-devoile-la-liste-des-structures-daccompagnement_YRW5EH374RBLRMAGLI72UPJDFA/",
+  "year": 2024,
+  "value": 12,
+  "unit": "Innov Invest partner support structures, 3rd edition (4 ideation, 6 incubation, 2 pre-acceleration)",
+  "quote": "le360, Lahcen Oudoud, 'Financement des startups innovantes: Tamwilcom dévoile la liste des structures d'accompagnement partenaires', 08/01/2024, re-fetched by checker 3 Dec 2026: 'Au nombre de douze, ces structures sélectionnées par une commission indépendante, composée d'experts nationaux et internationaux, assureront le déploiement de la nouvelle génération de l'offre de financement en faveur des startups innovantes.' Idéation: Enactus, Incubooster, Univers Startup & Entrepreneur, Euromed Innovation Center (EIC); Incubation: Cluster CE3M, Cluster EnR, Emerging Business Factory (EBF), R&D Maroc, Réseau Entreprendre Maroc (REM), Startup Maroc; Pré-accélération: Impact Lab, SB3S (3rd edition, Fonds Innov Invest). EcoActu 8 Jan 2024 (https://ecoactu.ma/fonds-innov-invest-tamwilcom/, researcher fetch): 'douze SAP ont été sélectionnées par une commission indépendante'. Technopark 5 sites: carried from the verified R31 cell (https://www.technopark.ma).",
+  "basis": "refresh"
+ },
+ {
+  "slug": "libya",
+  "row": 22,
+  "status": "VERIFIED",
+  "finding": "No institutional VC as of 2023; Tadawul VC fund planned",
+  "note": "Tadawul launch unconfirmed (Dec 2026); Bidaya Libyan–Tunisian fund domiciled in Tunisia (2023)",
+  "source": "https://techcabal.com/2023/03/02/finding-a-clear-exit-path-as-an-investor-in-libya/",
+  "year": 2023,
+  "value": null,
+  "unit": "investors (qualitative)",
+  "quote": "TechCabal, URL dated 2 Mar 2023, re-fetched by checker 3 Dec 2026: 'Libya is virgin land, with zero institutional venture funding activities.'; Najla Almissalati, Managing Director at Tadawul Financial Group, 'one of Libya's top financial firms that is launching Libya's first local accelerator and VC fund.' Bidaya (note): managers.tn (https://managers.tn/?p=47176; same article surfaced as managers.tn/2023/02/15/en-partenariat-avec-ugfs-na-lancement-prochain-de-bidaya-un-fonds-dinvestissement-tuniso-libyen-pour-financer-les-startups), checker fetch 3 Dec 2026: 'le lancement d'un fonds tuniso-libyen pour le financement des startups libyennes et tunisiennes'; UGFS North Africa: 'nous leur avons proposé de créer ce fonds en Tunisie' because 'la Libye ne dispose pas encore d'un cadre réglementaire qui régit les fonds d'investissement'. Launch status of Tadawul fund: none found after 2023 (Phase 2 checker C6/C7; refresh researcher).",
+  "basis": "refresh"
+ }
+]

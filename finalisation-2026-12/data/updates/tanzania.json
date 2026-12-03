@@ -276,6 +276,18 @@
    "unit": "qualitative",
    "basis": "phase2",
    "quote": "Daily News 21 May 2026: \"Yas Tanzania in partnership with the French Tanzania Chamber of Commerce has launched the 'Startups za Viwango programme\"; \"access to training sessions, mentorship programs, investor engagement opportunities\"; \"experienced professionals from Yas Business will work directly with startup founders\"; \"Yas employees who volunteered to contribute their expertise to mentor and guide entrepreneurs\". Startup Grind Dar es Salaam chapter page: \"1837 members\""
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "267 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $252M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 267,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"TZ Tanzania | East Africa | 267 | 2.1% | $252M | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026.",
+   "basis": "refresh"
   }
  },
  "t3": {

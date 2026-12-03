@@ -1,0 +1,347 @@
+{
+ "west": [
+  [
+   "togo",
+   "21",
+   "Cell says TOGOBAN launched 2024; Disrupt Africa headline dates Togo Business Angels Network launch to Oct 2018 \u2014 check which is right"
+  ],
+  [
+   "niger",
+   "33",
+   "Cell says 'UniPod created (2025)'; ANSI 2026 says Diffa UniPod still at project stage"
+  ],
+  [
+   "niger",
+   "52",
+   "Same UniPod claim as R33 \u2014 align"
+  ],
+  [
+   "liberia",
+   "24",
+   "Cell 'c. 132 firms'; UNDP 29 Aug 2025: same US$2.3m, 'over 104 MSMEs and cooperatives'"
+  ],
+  [
+   "mali",
+   "47",
+   "Lead: UNDP UniPod at Ecole Nationale d'Ingenieurs (adjacent) \u2014 check whether it improves the cell under ruling 19"
+  ],
+  [
+   "guinea",
+   "T3 106",
+   "T3 says 'AI strategy in preparation'; WeAreTech Apr 2026: national AI roadmap 2026\u20132035 \u2014 verify and propose T3 text (also check R41)"
+  ],
+  [
+   "guineabissau",
+   "21",
+   "Currently NOT-FOUND. ABAN directory id 559 'Guinea Bissau Business Angel Association' (country miscoded Ghana, city Bissau) \u2014 verify and propose entry"
+  ],
+  [
+   "benin",
+   "12",
+   "Cell/note cites ABeVRIT, dissolved (decree 31 Jul 2024), replaced by ABRI \u2014 update"
+  ],
+  [
+   "benin",
+   "24",
+   "Cell names FNRSIT, dissolved 2024 (replaced by ABRI) \u2014 update"
+  ],
+  [
+   "benin",
+   "47",
+   "NEXT IMPACT (ADSC/World Bank FP2E, launched 16 May 2025): 'deeptech' eligible sector, up to US$50,000 \u2014 contradicts current note 'Only AI/robotics-specific programme found'"
+  ],
+  [
+   "benin",
+   "16",
+   "Note candidate: IMSP data-science master's since 2020 (~20 graduates), ~10 AI theses (ISC/MDEC paper) \u2014 only if it improves the cell"
+  ],
+  [
+   "benin",
+   "45",
+   "Lead: CIO Mag (14 Apr 2026) PPP talks on data hosting \u2014 only if it improves the cell"
+  ],
+  [
+   "nigeria",
+   "6",
+   "Sheet 289 (Mar 2025); NUC home page: 77 federal + 69 state + 209 private = 355 (2026), all universities, not STEM-checked"
+  ]
+ ],
+ "central": [
+  [
+   "cameroon",
+   "12",
+   "Cell opens with the label 'Moderate', which the GII page does not print \u2014 strip the label, keep the sourced content"
+  ],
+  [
+   "cameroon",
+   "47",
+   "Currently NOT-FOUND, closed before ruling 19. Reopen: UNDP timbuktoo ManuTech booklet lists 3 Cameroonian startups (Cohort One, May 2025); Cameroon named in Mar 2026 acceleration cohort"
+  ],
+  [
+   "gabon",
+   "33",
+   "Cells cite SING SA; Gabonreview 24 Aug 2026 says SING reportedly closing/merging (unconfirmed) \u2014 check current status"
+  ],
+  [
+   "gabon",
+   "50",
+   "Same SING issue"
+  ],
+  [
+   "gabon",
+   "25",
+   "Same SING issue"
+  ],
+  [
+   "gabon",
+   "48",
+   "Same SING issue"
+  ],
+  [
+   "gabon",
+   "T3 106",
+   "Same SING issue \u2014 propose T3 text if SING status changes"
+  ],
+  [
+   "congo",
+   "47",
+   "Cell says 'Only explicit deep-tech programme found'; Qualcomm Make in Africa (Mvutu, 2026) counts under ruling 19"
+  ],
+  [
+   "drc",
+   "30",
+   "Cell cites StartupBlink 2026; page says 'not ranked in GSEI 2024' \u2014 check edition/year and fix wording"
+  ],
+  [
+   "drc",
+   "20",
+   "Note candidate: AFFORD BRIDGE diaspora programme (FCDO, Jan\u2013Mar 2026); '>=20 mentors' is a ToR target, not a count"
+  ],
+  [
+   "angola",
+   "30",
+   "Cell 'Luanda #473, 37 startups (StartupBlink 2026)'; page served shows rank 485 (2024 edition) \u2014 check edition"
+  ],
+  [
+   "angola",
+   "34",
+   "Lead: Sonangol corporate data centre (early 2026), Expansao 11 Aug 2026 \u2014 only if it improves the cell"
+  ],
+  [
+   "angola",
+   "8",
+   "Note candidate: UAN 'employs only 47 researchers' (ANGOP via allAfrica, 28 Jan 2026) \u2014 belongs in R8 or R16 note only if relevant"
+  ]
+ ],
+ "east": [
+  [
+   "kenya",
+   "31",
+   "Source is konza.go.ke, which carries betting-spam links (compromised, 1 Dec 2026) \u2014 needs a new non-compromised source for the same fact, or a different verified fact; KSA EO Innovation Lab (Nov 2026) is an adjacent lead"
+  ],
+  [
+   "sudan",
+   "48",
+   "Cell GEW 2022 (pre-war); GEW Sudan launched in Port Sudan (GEN, 19 Nov 2025)"
+  ],
+  [
+   "sudan",
+   "25",
+   "Partner names rest on page logos only; a 2019 article is the only body-text partner list \u2014 reword or date"
+  ],
+  [
+   "sudan",
+   "45",
+   "Same as R25"
+  ],
+  [
+   "sudan",
+   "30",
+   "Cell 'no identifiable deeptech startups'; VC4A lists AI firm Deep Solve, energy firm Quhafa (undated profiles) \u2014 mild conflict"
+  ],
+  [
+   "sudan",
+   "38",
+   "Currently NOT-FOUND. Consistency: Guinea, Guinea-Bissau, Lesotho R38 are VERIFIED on quality statements about their frameworks; Sudan DE4A p.78 says 'gaps in the regulatory framework'. Read those three countries' R38 cells in work/current_values_post.json and propose a consistent entry under ruling 18"
+  ],
+  [
+   "somalia",
+   "6",
+   "Cell c. 50 HEIs (2013); ESSP 2022-26 p.30: 118 institutions offer university education, 41 NCHE-recognised (2021)"
+  ],
+  [
+   "somalia",
+   "49",
+   "Note '$30k per team, 2018'; Innovate 2022 page: equity up to US$20,000"
+  ],
+  [
+   "ethiopia",
+   "44",
+   "Lead: Ethiotel Innovation Program (launched Feb 2023) \u2014 corporate innovation; only if it improves the cell"
+  ],
+  [
+   "ethiopia",
+   "6",
+   "Cell 47 (2024); researcher found 46 public universities (2022/23) \u2014 different years; confirm the 2024 figure stands"
+  ],
+  [
+   "djibouti",
+   "46",
+   "Finding opens with invented label 'Low' \u2014 strip; DPCR road-AI and DPFZA AI tools (Sep 2026) as evidence"
+  ],
+  [
+   "uganda",
+   "6",
+   "Cell '~60 universities (12 public, 40 private)' sums to 52; DFID 2019: 52 universities, 9 public \u2014 find the current NCHE count"
+  ],
+  [
+   "uganda",
+   "34",
+   "Note 'no national AI compute found'; ITU report mentions private-sector GPU/HPC buying \u2014 check"
+  ],
+  [
+   "rwanda",
+   "30",
+   "Cell #100; StartupBlink page '95th worldwide' \u2014 check edition"
+  ],
+  [
+   "rwanda",
+   "6",
+   "Cell '40+ institutions'; HEC Nov 2025: 39 HEIs (4 public, 35 private)"
+  ],
+  [
+   "burundi",
+   "52",
+   "Cell US$50M (2022); digitalbusiness.africa May 2026: project at US$92M, 61% committed"
+  ]
+ ],
+ "south": [
+  [
+   "seychelles",
+   "33",
+   "Cell lists BTI Incubator (2022), COMFWB hub due 2027; World Bank PID P519389 (Oct 2026): 'there are no tech hubs or incubators' \u2014 conflict; apply ruling 20"
+  ],
+  [
+   "seychelles",
+   "50",
+   "Same conflict as R33"
+  ],
+  [
+   "zimbabwe",
+   "30",
+   "Cell #118 (2026), #4 Southern Africa; StartupBlink page shows #109, #3 (Jan 2025 list?) \u2014 check edition"
+  ],
+  [
+   "zimbabwe",
+   "34",
+   "Note '300 TF upgrade planned 2018'; AI strategy 2026: business case for National HPC Centre proposed \u2014 currency check"
+  ],
+  [
+   "zambia",
+   "38",
+   "Source is zambiamonitor.com; a checker saw sidebar promotions \u2014 confirm the page carries no third-party spam links; if it does, find a new source"
+  ],
+  [
+   "zambia",
+   "39",
+   "Same zambiamonitor.com check"
+  ],
+  [
+   "zambia",
+   "45",
+   "Same zambiamonitor.com check"
+  ],
+  [
+   "zambia",
+   "48",
+   "Same zambiamonitor.com check"
+  ],
+  [
+   "zambia",
+   "52",
+   "Same zambiamonitor.com check"
+  ],
+  [
+   "zambia",
+   "24",
+   "Leads: Women in Tech equity-free grant; MTN Pachipanda 2025 \u2014 only if it improves the cell"
+  ],
+  [
+   "zambia",
+   "49",
+   "Lead: AUG10FORD/BongoHive programme (May 2026) \u2014 only if it improves the cell"
+  ],
+  [
+   "botswana",
+   "12",
+   "Lead: National Research and Innovation Council Bill 2026 (Cabinet 8 Jun 2026); UB UniPod 6 ventures \u2014 only if it improves the cell"
+  ],
+  [
+   "botswana",
+   "41",
+   "Lead: same Bill \u2014 only if it improves the cell"
+  ],
+  [
+   "botswana",
+   "T3 105",
+   "T3 says 'Ministry of Communications and Innovation steers BITRI, BDIH'; BITRI/BIH may now sit under the Ministry of Tertiary Education, Research, Science and Technology \u2014 verify; propose T3 text"
+  ],
+  [
+   "mauritius",
+   "6",
+   "Lead: Statistics Mauritius 43 tertiary institutions \u2014 verify; only if it improves the cell"
+  ]
+ ],
+ "north": [
+  [
+   "algeria",
+   "50",
+   "Cell 104 support centres (2024); GTAI Jun 2025 quotes 'only 15 incubators' \u2014 conflict, check basis of each"
+  ],
+  [
+   "algeria",
+   "20",
+   "Cell 15% diaspora-founded startups; TSA Dec 2025 quotes the same official at 20% (15% = Jun 2025, GTAI)"
+  ],
+  [
+   "algeria",
+   "47",
+   "Cell 'No dedicated national deeptech programme found'; ASF\u2013CERIST\u2013Deep Minds deep-tech pact (Jun 2025) \u2014 check what it does"
+  ],
+  [
+   "algeria",
+   "30",
+   "Cell 109th; StartupBlink page text shows 117th \u2014 check edition"
+  ],
+  [
+   "morocco",
+   "50",
+   "Cell duplicates R33 (AfriLabs 8); suggested: 12 support structures selected for Innov Invest (le360, 8 Jan 2024)"
+  ],
+  [
+   "morocco",
+   "T3 101",
+   "T3 says StartupBlink 90th; page now 93rd (no year beside rank) \u2014 check and propose T3 text"
+  ],
+  [
+   "libya",
+   "39",
+   "PM Decree 23/2025 startup financing and guarantee fund; Decree 81/2025 regulation \u2014 lawsociety.ly unreadable; find a readable copy (official gazette, government or press) and propose entry only if verified"
+  ],
+  [
+   "libya",
+   "24",
+   "Same decrees \u2014 only if verified"
+  ],
+  [
+   "libya",
+   "22",
+   "Cell 'Tadawul setting up \u2026 VC fund' \u2014 still accurate only as a dated plan; reword if the cell implies an operating fund"
+  ],
+  [
+   "libya",
+   "T3 107",
+   "Propose T3 text if the decrees are verified"
+  ]
+ ]
+}

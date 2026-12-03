@@ -120,6 +120,30 @@
    "unit": "DeepTech exits (acquisitions) found, lower bound",
    "basis": "phase2",
    "quote": "menastartupdigest, July 19, 2026 (credits MEA TechWatch, 14 Jul 2026), re-fetched 3 Dec 2026: 'UAE-based AI company 9Yards X has acquired Libyan artificial intelligence startup Labeb AI'; 'Labeb AI’s specialized expertise in Arabic natural language processing (NLP) and generative AI'; 'Labeb AI’s team, intellectual property, and technologies will be integrated into 9Yards X'; no terms. Second outlet: GDN Online, Mon, 13 Jul 2026 (https://www.gdnonline.com/Details/1400540/9Yards-X-announces-acquisition-of-Libyan-tech-firm-Labeb-AI/): '9Yards X announces acquisition of Libyan tech firm Labeb AI'; 'A Libyan tech startup founded in 2022'."
+  },
+  "22": {
+   "row": 22,
+   "status": "VERIFIED",
+   "finding": "No institutional VC as of 2023; Tadawul VC fund planned",
+   "note": "Tadawul launch unconfirmed (Dec 2026); Bidaya Libyan–Tunisian fund domiciled in Tunisia (2023)",
+   "source": "https://techcabal.com/2023/03/02/finding-a-clear-exit-path-as-an-investor-in-libya/",
+   "year": 2023,
+   "value": null,
+   "unit": "investors (qualitative)",
+   "quote": "TechCabal, URL dated 2 Mar 2023, re-fetched by checker 3 Dec 2026: 'Libya is virgin land, with zero institutional venture funding activities.'; Najla Almissalati, Managing Director at Tadawul Financial Group, 'one of Libya's top financial firms that is launching Libya's first local accelerator and VC fund.' Bidaya (note): managers.tn (https://managers.tn/?p=47176; same article surfaced as managers.tn/2023/02/15/en-partenariat-avec-ugfs-na-lancement-prochain-de-bidaya-un-fonds-dinvestissement-tuniso-libyen-pour-financer-les-startups), checker fetch 3 Dec 2026: 'le lancement d'un fonds tuniso-libyen pour le financement des startups libyennes et tunisiennes'; UGFS North Africa: 'nous leur avons proposé de créer ce fonds en Tunisie' because 'la Libye ne dispose pas encore d'un cadre réglementaire qui régit les fonds d'investissement'. Launch status of Tadawul fund: none found after 2023 (Phase 2 checker C6/C7; refresh researcher).",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "31 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $850K funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 31,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"LY Libya | North Africa | 31 | 0.2% | $850K | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

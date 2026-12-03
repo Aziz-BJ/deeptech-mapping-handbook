@@ -31,6 +31,10 @@ def _value(row, finding, status, entry):
     return None, None, None, entry.get("unit"), ""
 
 
+# xlsx exports cut sheet names at 31 characters; report the country's full name.
+DISPLAY = {"Democratic Republic of the Cong": "Democratic Republic of the Congo"}
+
+
 def build(wb, updates_dir, context, countries=COUNTRIES):
     first = wb[countries[0][0]]
     names = {r: str(first.cell(r, 3).value or "").strip() for r in IN_SCOPE}
@@ -50,7 +54,7 @@ def build(wb, updates_dir, context, countries=COUNTRIES):
             status = classify(f, n, s)
             val, low, high, unit, vsrc = _value(r, f, status, e)
             out.append({
-                "country": tab, "slug": slug, "iso3": iso3, "row": r,
+                "country": DISPLAY.get(tab, tab), "slug": slug, "iso3": iso3, "row": r,
                 "indicator": names[r], "status": status,
                 "finding": f, "note": n, "source": s,
                 "year": _blank(e.get("year")) or (max(yrs) if yrs else ""),

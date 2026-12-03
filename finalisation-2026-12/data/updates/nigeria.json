@@ -124,14 +124,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "3,458 tracked startups (StartupList Africa, 2026)",
+   "finding": "3,465 tracked startups (StartupList Africa, Dec 2026)",
    "note": "All sectors; 50 AI startups in TechCabal tracker (2025)",
-   "source": "https://www.startuplist.africa/countries/nigeria",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
-   "value": 3458,
-   "unit": "tracked startups (StartupList Africa, all tech sectors)",
-   "basis": "phase2",
-   "quote": "\"StartupList Africa tracks 3,458 Nigerian startups, which have raised $9.1B across 1,759 rounds.\" \"1,585 investors have backed them.\" (\"updated 1 Dec 2026\"; sectors FinTech, E-Commerce, AgriTech shown without counts). Note: TechCabal Insights (published 1 Apr 2026) https://insights.techcabal.com/?p=1329 : \"Nigeria (50), South Africa (49), and Kenya (31) remain Africa's dominant AI hubs\"; \"we have reviewed 207 AI startups across Africa in 2025, benchmarked against 104 companies tracked in 2022\"; chart source Okolo (2022) dataset."
+   "value": 3465,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"NG Nigeria | West Africa | 3,465 | 26.8% | $9.2B | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026. Note: TechCabal Insights (1 Apr 2026, https://insights.techcabal.com/?p=1329): \"Nigeria (50), South Africa (49), and Kenya (31) remain Africa's dominant AI hubs\".",
+   "basis": "refresh"
   },
   "31": {
    "row": 31,
@@ -192,6 +192,18 @@
    "unit": "mentor profiles listed (Endeavor Nigeria mentors page; no total stated)",
    "basis": "phase2",
    "quote": "Endeavor Nigeria mentors page (undated; no pagination): 40 profiles; \"Our mentors are world-class CEOs, business leaders, investors, academics, and entrepreneurs\"; list runs alphabetically (34 names, Abubakar Suleiman to Yinka Sanni), then six appended incl. Tunde Fafunwa, Yewande Sadiku, Oscar N. Onyema, Tomi Otudeko, Folabi Esan. News https://nigeria.endeavor.org/endeavor-nigeria-welcomes-new-mentors-to-its-network-to-support-high-growth-entrepreneurs/ (\"Lagos, Nigeria — 27 August 2026\"): five new mentors; \"Endeavor mentors volunteer their time, expertise and networks to support entrepreneurs\". Note: https://www.startupgrind.com/lagos/ \"9789 members\"; \"Meet and learn from awesome entrepreneurs, coaches and mentors at our monthly meetups here in Lagos, Nigeria.\"; no Lagos event dates shown."
+  },
+  "6": {
+   "row": 6,
+   "status": "VERIFIED",
+   "finding": "355 universities (NUC, 2026): 77 federal, 69 state, 209 private",
+   "note": "Computed from NUC counts; page undated; not STEM-only; 289 (Mar 2025)",
+   "source": "https://nuc.edu.ng",
+   "year": 2026,
+   "value": 355,
+   "unit": "universities (NUC federal + state + private; computed sum)",
+   "quote": "NUC home page, re-fetched 3 Dec 2026, block 'Total Number of Universities': \"Federal Universities (77) 21.7%\", \"State Universities (69) 19.4%\", \"Private Universities (209) 58.9%\"; no printed total, no 'as at' date; latest news items dated Nov 24 and Nov 18, 2026, so year 2026 with 'page undated'. Sum 355 computed (ruling 3).",
+   "basis": "refresh"
   }
  },
  "t3": {

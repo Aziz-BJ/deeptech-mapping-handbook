@@ -96,6 +96,30 @@
    "unit": "qualitative (sector adoption, press)",
    "basis": "phase2",
    "quote": "Expansão, 'IA sai do laboratório chega à banca, aos petróleos, à saúde e a outros sectores' (José Gonga, 11 Aug 2026): 'Sectores como banca, petróleos e saúde são aqueles que já estão a tirar proveito desta tecnologia'; 'Apesar das barreiras estruturais, a IA já integra o dia-a-dia de muitas empresas no País.'; 'Enquanto a ExxonMobil, no Bloco 15, reduziu em 60% o tempo das inspecções ao usar drones autónomos com visão computacional'; 'chatbots como o \"Luena\", assistente virtual do BAI, há mais de cinco anos'; 'o Standard Bank Angola já explora agentes digitais que funcionam como consultores financeiros pessoais'."
+  },
+  "30": {
+   "row": 30,
+   "status": "VERIFIED",
+   "finding": "Luanda 558th city; Angola not ranked nationally (StartupBlink 2025)",
+   "note": "GSEI 2025 (mirror copy); down 73 from 2024; Africa's fastest-growing, 2026 (Expansão)",
+   "source": "https://www.startupsg.gov.sg/public/inline-images/Startup_Blink_Global_Startup_Ecosystem_Index_2025_web.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (StartupBlink rank)",
+   "quote": "StartupBlink 'Global Startup Ecosystem Index 2025' (mirror copy on Startup SG; fetched by cross-checker 3 Dec 2026), section 'Contender Ecosystems' ('cities ranked by StartupBlink (1,473 cities globally),' 'located in countries not yet ranked due to insufficient national activity.'): 'Angola Luanda 558 –11.4% 0.459'; 'APPENDIX: TOP 1,000 CITIES 2025' ('Rank City Rank Change (from 2024) Total Score'): '558 Luanda -73 0.459'. No other Angolan city. StartupBlink Luanda page (live, https://startupblink.com/startup-ecosystem/luanda-ao): 'ranked 485 in the world'; 'In 2024, the startup scene of Luanda developed considerably and increased in the Global Ecosystem Index by 90 spots.'; no 2026 label; '473' not on the page. StartupBlink '37 Top startups in Luanda for January 2025': 'Luanda ranks #485 globally and #1 in Angola.' Expansão, José Gonga, 2 Jun 2026 ('Luanda sobe no ranking de startups, mas continua na cauda no ambiente para inovadores', https://expansao.co.ao/angola/detalhe/luanda-sobe-no-ranking-de-startups-mas-continua-na-cauda-no-ambiente-para-inovadores-72142.html; paywalled): 'O ecossistema de startups de Luanda é o que mais cresce em África', growth of 76,9% 'este ano'; no rank printed. Replaces 'Nascent; Luanda #473 globally, 37 startups (StartupBlink 2026)': '#473' and '2026' are on no page reached (the 2026 report is gated); the 2025 report is the newest accessible edition (rule 8). 'Nascent' and 'Deep tech near-absent' had no source and are dropped.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "67 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $5.4M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 67,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"AO Angola | Southern Africa | 67 | 0.5% | $5.4M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026.",
+   "basis": "refresh"
   }
  },
  "t3": {

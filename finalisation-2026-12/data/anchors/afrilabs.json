@@ -1,0 +1,280 @@
+{
+ "source": {
+  "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+  "read": "2026-12-03",
+  "how": "WordPress REST API term counts (hub_country taxonomy), read in the user's Chrome; duplicate country tags merged by hub ID",
+  "note": "Counts AfriLabs member hubs only (membership network), not all hubs; members page says 500+ members"
+ },
+ "countries": {
+  "AGO": {
+   "n": 2,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "BDI": {
+   "n": 4,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "BEN": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "BFA": {
+   "n": 6,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "BWA": {
+   "n": 2,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "CAF": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "\"Central African Republic\" tag (1: Centrafrique Tech) + \"(CAR)\" tag (0)"
+  },
+  "CIV": {
+   "n": 7,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "\"Côte d'Ivoire\" tag (4) + \"Ivory Coast (Côte d'Ivoire)\" tag (3), distinct hub IDs"
+  },
+  "CMR": {
+   "n": 27,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "COD": {
+   "n": 17,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "\"Congo\" tag (13: Kinshasa Digital, Lumumba Labs, KivuHub, Centre d'innovation de Lubumbashi, ...) holds DRC hubs; plus \"Congo, Democratic Republic of the\" tag (4)"
+  },
+  "COG": {
+   "n": 0,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "\"Congo, Republic of the\" tag has 0 hubs; the plain \"Congo\" tag lists DRC hubs"
+  },
+  "COM": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "CPV": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "DJI": {
+   "n": 2,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "DZA": {
+   "n": 5,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "EGY": {
+   "n": 20,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "ERI": {
+   "n": 0,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "ETH": {
+   "n": 6,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "GAB": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "GHA": {
+   "n": 46,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "GIN": {
+   "n": 5,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "GMB": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "GNB": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "GNQ": {
+   "n": 5,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "KEN": {
+   "n": 45,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "LBR": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "LBY": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "LSO": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MAR": {
+   "n": 8,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MDG": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MLI": {
+   "n": 8,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MOZ": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MRT": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MUS": {
+   "n": 4,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "MWI": {
+   "n": 9,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "NAM": {
+   "n": 4,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "NER": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "NGA": {
+   "n": 127,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "RWA": {
+   "n": 7,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SDN": {
+   "n": 4,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SEN": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SLE": {
+   "n": 2,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SOM": {
+   "n": 9,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SSD": {
+   "n": 3,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "STP": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SWZ": {
+   "n": 1,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "SYC": {
+   "n": 0,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "TCD": {
+   "n": 4,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "TGO": {
+   "n": 2,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "TUN": {
+   "n": 16,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "TZA": {
+   "n": 16,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "UGA": {
+   "n": 17,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "ZAF": {
+   "n": 28,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "ZMB": {
+   "n": 4,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  },
+  "ZWE": {
+   "n": 12,
+   "url": "https://www.afrilabs.com/wp-json/wp/v2/hub_country?per_page=100",
+   "excerpt": "term count"
+  }
+ }
+}

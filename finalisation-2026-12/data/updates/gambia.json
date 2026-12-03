@@ -136,14 +136,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "10 tracked startups (StartupList Africa, 2026)",
+   "finding": "10 tracked startups (StartupList Africa, Dec 2026)",
    "note": "No rounds disclosed; ~25 founders, mostly AI-driven, got Google AI credits (2026)",
-   "source": "https://www.startuplist.africa/countries/gambia",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 10,
-   "unit": "startups tracked (StartupList Africa)",
-   "basis": "phase2",
-   "quote": "\"StartupList Africa tracks 10 Gambia startups.\" (updated 1 Dec 2026): InnovaRx Global Health, Deka, Tenders.GM, Norex Africa, Indil, HEREIQ, Farm Fresh, CONNEKT, Limitlast, Nextus; all \"No rounds\"; none AI, biotech, hardware or climate. Standard, 6 May 2026: \"About 25 Gambian startup founders gained access to $350,000 in Google AI credits\"; \"most of them are AI-driven\""
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"GM Gambia | West Africa | 10 | 0.1% | Not disclosed | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used). Note: Standard, 6 May 2026: \"About 25 Gambian startup founders gained access to $350,000 in Google AI credits\"; \"most of them are AI-driven\". Phase 2 (country page, updated 1 Dec 2026): all 10 \"No rounds\".",
+   "basis": "refresh"
   },
   "34": {
    "row": 34,

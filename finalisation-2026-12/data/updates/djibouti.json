@@ -120,6 +120,30 @@
    "unit": "qualitative",
    "basis": "phase2",
    "quote": "DG Trésor note on AI in Djibouti (pp.16-17; no title or date on the page), re-fetched: \"A ce jour, c'est le gouvernement qui porte la majorité des projets innovants, avec un certain soutien des bailleurs mais peu d'engagement du secteur privé.\"; \"Le secteur privé contribue timidement au développement de l'IA à Djibouti\"; \"Une seule entreprise propose aujourd'hui l'intégration de solution d'IA à Djibouti, 4C Solutions.\" Dating: latest dated event \"en novembre 2024\"; cites GAIRI 2024 rank; cables \"devraient être ajoutés en 2025\" (future), so written c. late 2024-2025. Note: Dawan Africa, 25 Aug 2026 https://www.dawan.africa/news/djibouti-hosts-4th-edition-of-china-backed-youth-entrepreneurship-program: \"Launched in 2022, C STAR is a pan-African program\" \"run with the China Merchants Charity Foundation, UNDP and the Centre for Leadership and Entrepreneurship\"; launch \"at the Djibouti International Exhibition Centre\"; participants \"including Djibouti\". DPCR CorridorVision AI (RapidCanvas release, 13 Jan 2025) ruled technology adoption (R46), not R44."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Ports authority DPFZA showcased AI tools at first national AI forum (2026)",
+   "note": "DPCR Vision AI road imaging since 2024; DG Trésor: little private engagement",
+   "source": "https://www.dawan.africa/news/djibouti-unveils-ai-tools-to-modernize-ports-and-logistics",
+   "year": 2026,
+   "value": null,
+   "unit": "industry demand (qualitative; ports/logistics AI)",
+   "quote": "Dawan Africa (re-fetched by cross-checker 3 Dec 2026; dateline \"DJIBOUTI, Sept. 2, 2026\"; two \"Ad\" links keymessage.so and e-sarif.com are adverts, no betting/casino spam), \"Djibouti Unveils AI Tools to Modernize Ports and Logistics\", DJIBOUTI, Sept. 2, 2026: DPFZA said \"it presented several AI applications at Djibouti's first national forum on artificial intelligence\"; \"DPCS Foresight, a predictive business intelligence platform that uses supply-chain data\"; \"the system was designed to reduce container re-handling and dwell times\"; \"Another application showcased was DPCR Vision AI, developed by Djibouti Ports Corridor Road\"; \"The system, launched in 2024, uses cameras to capture road images\". Note fact (current cell, DG Trésor note, c. 2025): \"peu d'engagement du secteur privé\". Invented label \"Low\" removed.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "11 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $30M across 1 round (cumulative)",
+   "source": "https://www.startuplist.africa/countries/djibouti",
+   "year": 2026,
+   "value": 11,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 11 Djibouti startups, which have raised $30M across 1 round. 1 investor has backed them.\" (StartupList Africa, “Startups in Djibouti”, updated 3 Dec 2026; matches index row \"DJ Djibouti | East Africa | 11 | 0.1% | $30M | Marketplace\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
   }
  },
  "t3": {

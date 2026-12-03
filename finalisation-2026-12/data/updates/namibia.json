@@ -180,6 +180,18 @@
    "unit": "mentoring service providers (DBN NMCP, first phase)",
    "basis": "phase2",
    "quote": "New Era, 'DBN empowers SMEs through mentorship', Staff Reporter, 27 Sep 2023: \"Launched in July of this year, the NMCP is meticulously crafted to equip SMEs with crucial entrepreneurial skills\"; \"The maiden phase of the NMCP boasts participation from 130 SMEs\"; \"Each of these SMEs benefits from the mentorship and guidance provided by 13 seasoned service providers.\"; \"Prof. Dr R. Trede from Development Consultancy for Southern Africa (DECOSA), who assumes the role of head mentor\"; \"delivered over six months\". Note: The Brief, 18 Mar 2026, Hasekiel Johannes (NIPDB consultant): \"To change that, we propose the formation of a Namibian Mentors Network, backed by both public and private sector partners.\"; \"national database of accredited mentors\"."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "30 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $49.2M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 30,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"NA Namibia | Southern Africa | 30 | 0.2% | $49.2M | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

@@ -1,0 +1,874 @@
+{
+ "sources": {
+  "wipo_convention": {
+   "url": "https://www.wipo.int/export/sites/www/treaties/en/docs/pdf/wipo_convention.pdf",
+   "title": "Convention Establishing the World Intellectual Property Organization (status document)",
+   "as_of": "Status on August 4, 2026 (Total: 194 States)",
+   "fetched": "2026-12-03",
+   "cross_check": "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_423.pdf (status April 15, 2019): same 53 African states, same dates; South Sudan absent in both"
+  },
+  "paris": {
+   "url": "https://www.wipo.int/en/web/pct-system/paris_wto_pct",
+   "title": "States Party to the PCT and the Paris Convention and Members of the World Trade Organization",
+   "as_of": "status on 19 August 2026 (PCT 159, Paris 181, WTO 166)",
+   "fetched": "2026-12-03",
+   "dates_from": "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_423.pdf section 2 (status April 15, 2019); no dates for Cabo Verde and Ethiopia, which are not in the 2019 list"
+  },
+  "pct": {
+   "url": "https://www.wipo.int/en/web/pct-system/pct-contracting-states",
+   "title": "The PCT now has 159 Contracting States",
+   "as_of": "no as-of date printed; latest entry Bahamas bound 19 August 2026",
+   "fetched": "2026-12-03",
+   "date_meaning": "Date on Which State Became Bound by the PCT",
+   "cross_check": "paris_wto_pct table (19 August 2026) gives the same PCT yes/no for all 54"
+  },
+  "madrid": {
+   "url": "https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=C&treaty_id=8",
+   "title": "WIPO Lex - Madrid Protocol contracting parties",
+   "as_of": "no date printed; 'Total Contracting Parties: 117'; latest entry Saudi Arabia in force October 8, 2026",
+   "fetched": "2026-12-03",
+   "date_meaning": "In Force column"
+  },
+  "oapi": {
+   "url": "https://oapi.int/en/presentation/member-states/",
+   "title": "Member States - OAPI",
+   "as_of": "page modified 2025-02-04; 17 states listed",
+   "fetched": "2026-12-03",
+   "cross_check": "https://www.oapi.int/wp-content/uploads/2023/11/anglais.pdf (Bangui Agreement, Act of December 14, 2015): preamble names the same 17 states"
+  },
+  "aripo": {
+   "url": "https://www.aripo.org/browse/about-us/member-state-ip-offices-heads",
+   "title": "Member States IP Offices Heads (ARIPO)",
+   "as_of": "undated; footer (c) 2026; 22 states",
+   "fetched": "2026-12-03",
+   "cross_check": "https://www.aripo.org/member-states: 'As of 14 July 2022, ARIPO was comprised of 22 Member States' (names not printed, flags only)"
+  },
+  "harare": {
+   "url": "https://www.aripo.org/ip-services/patents",
+   "title": "Patents - ARIPO",
+   "as_of": "undated; footer (c) 2026; 'There are 21 Contracting States'",
+   "fetched": "2026-12-03",
+   "cross_check": "https://www.aripo.org/news/The+Harare+Protocol+Enters+into+Force+for+the+Republic+of+Mauritius-1756309395 (27 August 2025): Mauritius '21st Contracting State'; 'all ARIPO Member States, except Somalia, are now parties to the Harare Protocol'"
+  }
+ },
+ "countries": {
+  "MAR": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1999-10-08",
+   "madrid": true,
+   "madrid_date": "1999-10-08",
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "ZAF": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1999-03-16",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "EGY": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2003-09-06",
+   "madrid": true,
+   "madrid_date": "2009-09-03",
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "KEN": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1994-06-08",
+   "madrid": true,
+   "madrid_date": "1998-06-26",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "NGA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2005-05-08",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "SEN": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "CIV": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1991-04-30",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "GHA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1997-02-26",
+   "madrid": true,
+   "madrid_date": "2008-09-16",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "TUN": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2001-12-10",
+   "madrid": true,
+   "madrid_date": "2013-10-16",
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "DZA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2000-03-08",
+   "madrid": true,
+   "madrid_date": "2015-10-31",
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "SOM": {
+   "wipo": true,
+   "paris": false,
+   "pct": false,
+   "pct_date": null,
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": true,
+   "harare": false
+  },
+  "RWA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2011-08-31",
+   "madrid": true,
+   "madrid_date": "2013-08-17",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "ETH": {
+   "wipo": true,
+   "paris": true,
+   "pct": false,
+   "pct_date": null,
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "UGA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1995-02-09",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "MUS": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2023-03-15",
+   "madrid": true,
+   "madrid_date": "2023-05-06",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "TZA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1999-09-14",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "NAM": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2004-01-01",
+   "madrid": true,
+   "madrid_date": "2004-06-30",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "ZMB": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2001-11-15",
+   "madrid": true,
+   "madrid_date": "2001-11-15",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "ZWE": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1997-06-11",
+   "madrid": true,
+   "madrid_date": "2015-03-11",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "BWA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2003-10-30",
+   "madrid": true,
+   "madrid_date": "2006-12-05",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "CMR": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "MWI": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": true,
+   "madrid_date": "2018-12-25",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "COD": {
+   "wipo": true,
+   "paris": true,
+   "pct": false,
+   "pct_date": null,
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "MOZ": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2000-05-18",
+   "madrid": true,
+   "madrid_date": "1998-10-07",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "MDG": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": true,
+   "madrid_date": "2008-04-28",
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "BEN": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1987-02-26",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "TGO": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "BFA": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1989-03-21",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "MLI": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1984-10-19",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "NER": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1993-03-21",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "CPV": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2022-07-06",
+   "madrid": true,
+   "madrid_date": "2022-07-06",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "SYC": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2002-11-07",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "LBY": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2005-09-15",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "SDN": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1984-04-16",
+   "madrid": true,
+   "madrid_date": "2010-02-16",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "AGO": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2007-12-27",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "GAB": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "COG": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "SLE": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1997-06-17",
+   "madrid": true,
+   "madrid_date": "1999-12-28",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "LBR": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1994-08-27",
+   "madrid": true,
+   "madrid_date": "2009-12-11",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "GMB": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1997-12-09",
+   "madrid": true,
+   "madrid_date": "2015-12-18",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "GIN": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1991-05-27",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "MRT": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1983-04-13",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "BDI": {
+   "wipo": true,
+   "paris": true,
+   "pct": false,
+   "pct_date": null,
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "DJI": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2016-09-23",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "COM": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2005-04-03",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "ERI": {
+   "wipo": true,
+   "paris": false,
+   "pct": false,
+   "pct_date": null,
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "SSD": {
+   "wipo": false,
+   "paris": false,
+   "pct": false,
+   "pct_date": null,
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": false,
+   "aripo": false,
+   "harare": false
+  },
+  "TCD": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "CAF": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1978-01-24",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "GNQ": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2001-07-17",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "STP": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "2008-07-03",
+   "madrid": true,
+   "madrid_date": "2008-12-08",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "GNB": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1997-12-12",
+   "madrid": false,
+   "madrid_date": null,
+   "oapi": true,
+   "aripo": false,
+   "harare": false
+  },
+  "SWZ": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1994-09-20",
+   "madrid": true,
+   "madrid_date": "1998-12-14",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  },
+  "LSO": {
+   "wipo": true,
+   "paris": true,
+   "pct": true,
+   "pct_date": "1995-10-21",
+   "madrid": true,
+   "madrid_date": "1999-02-12",
+   "oapi": false,
+   "aripo": true,
+   "harare": true
+  }
+ },
+ "dates_other": {
+  "MAR": {
+   "wipo_date": "1971-07-27",
+   "paris_date": "1917-07-30"
+  },
+  "ZAF": {
+   "wipo_date": "1975-03-23",
+   "paris_date": "1947-12-01"
+  },
+  "EGY": {
+   "wipo_date": "1975-04-21",
+   "paris_date": "1951-07-01"
+  },
+  "KEN": {
+   "wipo_date": "1971-10-05",
+   "paris_date": "1965-06-14"
+  },
+  "NGA": {
+   "wipo_date": "1995-04-09",
+   "paris_date": "1963-09-02"
+  },
+  "SEN": {
+   "wipo_date": "1970-04-26",
+   "paris_date": "1963-12-21"
+  },
+  "CIV": {
+   "wipo_date": "1974-05-01",
+   "paris_date": "1963-10-23"
+  },
+  "GHA": {
+   "wipo_date": "1976-06-12",
+   "paris_date": "1976-09-28"
+  },
+  "TUN": {
+   "wipo_date": "1975-11-28",
+   "paris_date": "1884-07-07"
+  },
+  "DZA": {
+   "wipo_date": "1975-04-16",
+   "paris_date": "1966-03-01"
+  },
+  "SOM": {
+   "wipo_date": "1982-11-18",
+   "paris_date": null
+  },
+  "RWA": {
+   "wipo_date": "1984-02-03",
+   "paris_date": "1984-03-01"
+  },
+  "ETH": {
+   "wipo_date": "1998-02-19",
+   "paris_date": null
+  },
+  "UGA": {
+   "wipo_date": "1973-10-18",
+   "paris_date": "1965-06-14"
+  },
+  "MUS": {
+   "wipo_date": "1976-09-21",
+   "paris_date": "1976-09-24"
+  },
+  "TZA": {
+   "wipo_date": "1983-12-30",
+   "paris_date": "1963-06-16"
+  },
+  "NAM": {
+   "wipo_date": "1991-12-23",
+   "paris_date": "2004-01-01"
+  },
+  "ZMB": {
+   "wipo_date": "1977-05-14",
+   "paris_date": "1965-04-06"
+  },
+  "ZWE": {
+   "wipo_date": "1981-12-29",
+   "paris_date": "1980-04-18"
+  },
+  "BWA": {
+   "wipo_date": "1998-04-15",
+   "paris_date": "1998-04-15"
+  },
+  "CMR": {
+   "wipo_date": "1973-11-03",
+   "paris_date": "1964-05-10"
+  },
+  "MWI": {
+   "wipo_date": "1970-06-11",
+   "paris_date": "1964-07-06"
+  },
+  "COD": {
+   "wipo_date": "1975-01-28",
+   "paris_date": "1975-01-31"
+  },
+  "MOZ": {
+   "wipo_date": "1996-12-23",
+   "paris_date": "1998-07-09"
+  },
+  "MDG": {
+   "wipo_date": "1989-12-22",
+   "paris_date": "1963-12-21"
+  },
+  "BEN": {
+   "wipo_date": "1975-03-09",
+   "paris_date": "1967-01-10"
+  },
+  "TGO": {
+   "wipo_date": "1975-04-28",
+   "paris_date": "1967-09-10"
+  },
+  "BFA": {
+   "wipo_date": "1975-08-23",
+   "paris_date": "1963-11-19"
+  },
+  "MLI": {
+   "wipo_date": "1982-08-14",
+   "paris_date": "1983-03-01"
+  },
+  "NER": {
+   "wipo_date": "1975-05-18",
+   "paris_date": "1964-07-05"
+  },
+  "CPV": {
+   "wipo_date": "1997-07-07",
+   "paris_date": null
+  },
+  "SYC": {
+   "wipo_date": "2000-03-16",
+   "paris_date": "2002-11-07"
+  },
+  "LBY": {
+   "wipo_date": "1976-09-28",
+   "paris_date": "1976-09-28"
+  },
+  "SDN": {
+   "wipo_date": "1974-02-15",
+   "paris_date": "1984-04-16"
+  },
+  "AGO": {
+   "wipo_date": "1985-04-15",
+   "paris_date": "2007-12-27"
+  },
+  "GAB": {
+   "wipo_date": "1975-06-06",
+   "paris_date": "1964-02-29"
+  },
+  "COG": {
+   "wipo_date": "1975-12-02",
+   "paris_date": "1963-09-02"
+  },
+  "SLE": {
+   "wipo_date": "1986-05-18",
+   "paris_date": "1997-06-17"
+  },
+  "LBR": {
+   "wipo_date": "1989-03-08",
+   "paris_date": "1994-08-27"
+  },
+  "GMB": {
+   "wipo_date": "1980-12-10",
+   "paris_date": "1992-01-21"
+  },
+  "GIN": {
+   "wipo_date": "1980-11-13",
+   "paris_date": "1982-02-05"
+  },
+  "MRT": {
+   "wipo_date": "1976-09-17",
+   "paris_date": "1965-04-11"
+  },
+  "BDI": {
+   "wipo_date": "1977-03-30",
+   "paris_date": "1977-09-03"
+  },
+  "DJI": {
+   "wipo_date": "2002-05-13",
+   "paris_date": "2002-05-13"
+  },
+  "COM": {
+   "wipo_date": "2005-04-03",
+   "paris_date": "2005-04-03"
+  },
+  "ERI": {
+   "wipo_date": "1997-02-20",
+   "paris_date": null
+  },
+  "SSD": {
+   "wipo_date": null,
+   "paris_date": null
+  },
+  "TCD": {
+   "wipo_date": "1970-09-26",
+   "paris_date": "1963-11-19"
+  },
+  "CAF": {
+   "wipo_date": "1978-08-23",
+   "paris_date": "1963-11-19"
+  },
+  "GNQ": {
+   "wipo_date": "1997-06-26",
+   "paris_date": "1997-06-26"
+  },
+  "STP": {
+   "wipo_date": "1998-05-12",
+   "paris_date": "1998-05-12"
+  },
+  "GNB": {
+   "wipo_date": "1988-06-28",
+   "paris_date": "1988-06-28"
+  },
+  "SWZ": {
+   "wipo_date": "1988-08-18",
+   "paris_date": "1991-05-12"
+  },
+  "LSO": {
+   "wipo_date": "1986-11-18",
+   "paris_date": "1989-09-28"
+  }
+ },
+ "notes": {
+  "harare_false_meaning": "harare=false for non-ARIPO states means not in ARIPO's list of 21 Harare Protocol Contracting States (the Protocol is open to ARIPO members); Somalia is the only ARIPO member that is not a party.",
+  "madrid_meaning": "madrid=true only where the state itself is a Madrid Protocol Contracting Party. OAPI as an organization is a Contracting Party (accession December 5, 2014; in force March 5, 2015), so marks can reach the 17 OAPI states through the OAPI designation; their madrid field is still false. Senegal is a signatory only (December 27, 1989), with no instrument and no in-force date.",
+  "paris_date_null": "dates_other.paris_date is null for CPV and ETH because they joined after the April 2019 status list and no current dated Paris list was read; null for ERI, SOM, SSD because they are not parties.",
+  "wipo_date_null": "SSD is not in the WIPO Convention status list (August 4, 2026)."
+ }
+}

@@ -108,6 +108,30 @@
    "unit": "corporate partnership / commercial contract (qualitative)",
    "basis": "phase2",
    "quote": "AllAfrica (Daba Finance, Abidjan), 5 Mar 2026, \"Ethiopie: Gebeya s'associe à M-Pesa Ethiopia pour lancer l'abonnement aux outils d'IA\" (re-fetched 3 Dec 2026): \"La plateforme éthiopienne d'intelligence artificielle Gebeya s'est associée à M-Pesa Ethiopia\"; \"Le produit, appelé Dala AI Bundle, permet aux Éthiopiens de s'abonner à des outils d'intelligence artificielle\"; \"Les paiements sont effectués par l'intermédiaire de la plateforme M-Pesa.\"; \"M-Pesa Ethiopia a déclaré que le partenariat reflète sa stratégie d'expansion au-delà des paiements\". No amount or terms. Second outlet: ITWeb Africa, 25 Feb 2026 https://itweb.africa/article/m-pesa-gebeya-launch-dala-ai-bundle/Olx4zMkajenv56km : M-PESA Ethiopia and Gebeya launched the Dala AI Bundle, \"a new subscription product\"; Gebeya Inc. \"an artificial intelligence (AI)-powered creator platform\". Note facts: Shega, 7 Feb 2023: Ethio Telecom \"officially launched its Ethiotel Innovation Program\" for tech startups (no terms stated); GII 2025 https://www.wipo.int/edocs/gii-ranking/2025/et.pdf : \"5.2.2 University–industry R&D collaboration† 24.4 100\" (139 economies)."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Ethiotel Innovation Program: 439 applicants, 44 selected, 5.6M birr prizes (2024)",
+   "note": "Launched Feb 2023; Ethio Telecom 90.1M customers, telebirr 60.6M (FY2025/26)",
+   "source": "https://www.ethiotelecom.et/ethio-telecom-honors-ethiotel-innovation-program-contest-winners-with-over-5-6-million-birr-in-cash-and-in-kind-prizes/",
+   "year": 2024,
+   "value": null,
+   "unit": "corporate innovation (qualitative)",
+   "quote": "Ethio Telecom (re-fetched by cross-checker 3 Dec 2026 via the same post's /2/ URL; no spam), \"Ethio telecom Honors Ethiotel Innovation Program Contest Winners with Over 5.6 Million Birr in Cash and In-Kind Prizes\", September 9, 2024: \"organized four phases of innovation contests for innovators in cloud-based digital solutions and mobile finance sectors\"; \"allocated over 5.6 million birr in cash and in-kind prizes for the winners of the Ethiotel Innovation Program Contest\"; \"Out of 439 applicants for this creative competition, 44 qualified contestants were selected\"; \"Beyond the awards, Ethio telecom will partner with the winner, investing in their business to help them scale up\"; \"will provide facilities to incubate, train, and empower startups and tech entrepreneurs\". Launch: Shega 7 Feb 2023 \"officially launched its Ethiotel Innovation Program\" (https://shega.co/news/ethio-telecom-launches-ethiotel-innovation-program-to-support-tech-startups). Subscriber facts from current cell (techafricanews 23 Jul 2026). Launch date rests on the Phase 2 checker's re-fetch of Shega.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "160 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $67.3M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 160,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"ET Ethiopia | East Africa | 160 | 1.2% | $67.3M | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: fetched 3 Dec 2026 it served an older snapshot, \"StartupList Africa tracks 32 Ethiopian startups, which have raised $63.1M across 44 disclosed rounds.\" (no updated date).",
+   "basis": "refresh"
   }
  },
  "t3": {

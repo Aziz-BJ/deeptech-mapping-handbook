@@ -172,14 +172,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "~237 tracked startups (StartupList Africa, 2026)",
+   "finding": "237 tracked startups (StartupList Africa, Dec 2026)",
    "note": "All tech sectors; minister cited ~300 active digital startups (2025)",
-   "source": "https://www.startuplist.africa/countries/cote-divoire",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 237,
-   "unit": "tracked startups (StartupList Africa; all tech sectors)",
-   "quote": "\"StartupList Africa tracks 237 Côte d'Ivoire startups, which have raised $191.8M across 113 rounds.\" (citation line \"updated 1 Dec 2026\"). koaci 12 Jun 2025 (Minister I. K. Konaté at VivaTech): \"la Côte d'Ivoire compte désormais près de 300 startups numériques actives\"; \"Depuis 2025, un Comité de labellisation certifie les startups éligibles\".",
-   "basis": "phase2"
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"CI Côte d'Ivoire | West Africa | 237 | 1.8% | $191.9M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: fetched 3 Dec 2026 it served an older snapshot, \"StartupList Africa tracks 117 Côte d'Ivoire startups, which have raised $191.6M across 112 disclosed rounds.\" (updated 21 Oct 2026). Note: koaci 12 Jun 2025 (Minister I. K. Konaté at VivaTech): \"la Côte d'Ivoire compte désormais près de 300 startups numériques actives\".",
+   "basis": "refresh"
   },
   "33": {
    "row": 33,

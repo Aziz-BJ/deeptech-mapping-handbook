@@ -156,10 +156,23 @@
    "unit": "mentoring programme (qualitative)",
    "basis": "phase2",
    "quote": "UNDP Liberia, 23 Jul 2025: \"Partnering with respected Business Development Service Providers including AgroTech Liberia,\" \"Business Startup Center Monrovia, GrowthAfrica, and the East Africa Market Development Associates\" \"the initiative offers mentorship, training, and financial support to Liberian entrepreneurs.\" UNDP 29 Aug 2025: \"These ventures underwent mentorship, due diligence, and business planning before presenting their growth strategies.\" Startup Grind Monrovia: \"1022 members\"; past events undated."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "11 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $11K funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 11,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"LR Liberia | West Africa | 11 | 0.1% | $11K | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {
   "103": "Talent is the binding constraint: only 2 of 80 tertiary institutions offer doctorates (none did in 2022, and Cuttington's first doctoral class is due in 2027), physician density was 0.014 per 1,000 (2013) and war-era brain drain was severe. Funding is almost entirely donor- and government-led (UNDP grants over US$2.3m since 2021, the AfDB-financed YEIB, the LIFE fund), with no VC funds on record, one ABAN-listed angel network (activity undocumented) and one exit, the restructuring sale of PAYG-solar firm LIB Solar (2026).",
-  "104": "Most plausible near-term deeptech niches are agritech and agro-processing (CARI, J-Palm), health and biomedical research (NPHIL, PREVAIL, Palava), sovereign AI/cloud and fintech infrastructure (Surna, Kollekt), and govtech. Demand is shaped by an extractives-led economy (mining growth 17% in 2025) and a small manufacturing base (about 5.3% of GDP, 2024)."
+  "104": "Most plausible near-term deeptech niches are agritech and agro-processing (CARI, J-Palm), health and biomedical research (NPHIL, PREVAIL, Palava), sovereign AI/cloud and fintech infrastructure (Surna, Kollekt), and govtech. Demand is shaped by an extractives-led economy (mining growth 17% in 2025) and a small manufacturing base (about 5.3% of GDP, 2024).",
+  "101": "Liberia's deeptech ecosystem is pre-emergent: no reported GERD or researcher data, about 32 S&T articles (2023) and 2 resident patent applications (2024). StartupBlink leaves it unranked globally with about 6 tracked startups (StartupList Africa 11, Dec 2026), and tracked venture funding is negligible (about US$11k)."
  }
 }
