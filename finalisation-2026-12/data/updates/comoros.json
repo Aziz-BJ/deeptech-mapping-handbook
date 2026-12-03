@@ -1,0 +1,201 @@
+{
+ "slug": "comoros",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/COM/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no COM record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/COM/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no COM record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "0 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/km.pdf",
+   "year": 2025,
+   "value": 0,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 0' (no change %); OAPI resident 0"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.14 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/COM/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.1442017,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "COM|2025|-1.1442017; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "13": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "No data: latest UIS STEM share value 1999; none since",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=COM&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "quote": "UIS API (re-fetched 1 Dec 2026, with and without version): only 2 records, 'COM 1999 10.1626' and 'COM 2000 0, magnitude NA' (not applicable). 1999 is the last measured value; pre-2006, unusable (protocol rule 5). No GII 2025 profile; no national count found.",
+   "row": 13,
+   "status": "NO-SERIES"
+  },
+  "14": {
+   "basis": "phase2",
+   "finding": "None (2025)",
+   "note": "First doctoral school (UDC ED-SVSTE) opened Feb 2026; doctoral students went abroad",
+   "source": "https://www.lagazettedescomores.com/assets/images2026/PDF/lagazette-5059.pdf",
+   "year": 2025,
+   "value": 0,
+   "unit": "domestic PhD graduates per year",
+   "quote": "La Gazette des Comores, '26ème année - N°5059 - Mardi 10 Février 2026', 'Ouverture d'une école doctorale à l'UDC': 'l'absence de formations doctorales poussait jusque-là de nombreux étudiants à s'expatrier'; applications opened 'le samedi 7 février dernier' for 'la première promotion de doctorants de l'école doctorale sciences de la vie, de la santé, de la terre et de l'environnement (ED-SVSTE)'. Supporting: SCAC/CIRAD evaluation (état des lieux Oct 2023): 'l'UDC ne dispose pas encore d'école doctorale'; 'l'absence d'école doctorale dans le pays'.",
+   "row": 14,
+   "status": "ABSENT"
+  },
+  "16": {
+   "basis": "phase2",
+   "finding": "GAIRI 2025 rank 171/195; Development & Diffusion pillar 10.01/100",
+   "note": "GAIRI 2025 (mirror copy); pillar includes human capital; IndabaX listing only",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 10.01,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "quote": "Full Rankings (cols Rank, Policy Capacity, AI Infrastructure, Governance, Public Sector Adoption, Development & Diffusion, Resilience): 'Comoros 171 7.50 31.82 10.24 34.47 10.01 27.53'; D&D = 'the Index pillar measuring human capital, sector maturity and technology diffusion'; 'we assess the AI readiness of 195 countries'; 'This version was published in January 2026.' IndabaX 2026 page: 'Comoros' under 'IndabaX Participating Countries', bare name, no link/dates/host.",
+   "row": 16,
+   "status": "VERIFIED"
+  },
+  "21": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: ABAN directory re-fetched ('75 member networks spanning 37 African countries'; 38-entry country filter, no Comoros); tech-press domain search (techcabal, disruptafrica, wearetech, weetracker) for Comoros startup investors: none; StartupBlink and Al-Watwan unreachable. No page states absence.",
+   "row": 21,
+   "status": "NOT-FOUND"
+  },
+  "22": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: Big Deal 2025ir2 re-fetched (13 Jan 2026): Comoros not named, no investors named for the 26 no-deal countries; DFI domain search (proparco.fr, bii.co.uk, norfund.no) 'Comores/Comoros': no Comoros tech investment; BII, Proparco, Norfund portfolio pages client_error; StartupBlink client_error.",
+   "row": 22,
+   "status": "NOT-FOUND"
+  },
+  "25": {
+   "basis": "phase2",
+   "finding": "UDC marine-science lab receives private PharmaMar funds (2023)",
+   "note": "French Embassy lab evaluation, Oct 2023 (latest available); no amount stated",
+   "source": "https://agritrop.cirad.fr/610249/2/2024.Rapport_UdesComores.pdf",
+   "year": 2023,
+   "value": null,
+   "unit": "",
+   "quote": "LSML (Laboratoire des Sciences Marines et Littorales) fiche: 'Le LSML bénéficie de ressources internationales dans le cadre du programme Océans 5 (convention de Nairobi pour l'Océan Indien) ainsi que de fonds privés de la société Pharmamar.' 'L'état des lieux du dispositif de recherche comorienne présenté dans ce rapport est celui d'octobre 2023.' Also: 'Difficultés pour collaborer effectivement avec le secteur privé comorien' (LMSIA).",
+   "row": 25,
+   "status": "VERIFIED"
+  },
+  "26": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: Big Deal 2025ir2: no exits/M&A, Comoros not named; TechCabal 'Every major African tech M&A deal in 2025' (6 Jan 2026, 60 deals): no Comoros; tech-press domain search: none; StartupBlink client_error. No page states zero exits.",
+   "row": 26,
+   "status": "NOT-FOUND"
+  },
+  "30": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: Big Deal fact (no deal above US$100k, 2025) answers R23 funding, not venture stage (ruling 9); 'Early stage' not on any page. StartupBlink client_error; no 2024-25 rounds; TechCabal M&A 2025 and domain search: none; FR stage search: no landscape statement.",
+   "row": 30,
+   "status": "NOT-FOUND"
+  },
+  "38": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: i4Policy Startup Acts library (14 Nov 2025): Comoros not named; HSE e-gov profile and ANADEN site: no startup law (omission, not a statement of absence); FR search on startup legal framework: no act or bill. Ruling 18 not met.",
+   "row": 38,
+   "status": "NOT-FOUND"
+  },
+  "44": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: only fact is PharmaMar private funds to UDC LSML (CIRAD 2023), which shows funding (R25) but no programme, pilot or stated R&D partnership; researcher ran all 4 checks (Yas, Comores Telecom, CVC, GII, press). Off-target for R44 (ruling 1).",
+   "row": 44,
+   "status": "NOT-FOUND"
+  },
+  "47": {
+   "basis": "phase2",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "Checker: FR search PNUD Comores timbuktoo/UniPod/IA: no Comoros programme (Dec 2025 Guinea AI bootcamp page does not name Comoros); ANADEN site: only attendance at an AI governance assembly, no programme.",
+   "row": 47,
+   "status": "NOT-FOUND"
+  }
+ },
+ "t3": {
+  "101": "Comoros is a micro-ecosystem at the earliest stage: one public university (c. 13,500 students; its first doctoral school opened in February 2026), three public research bodies (UDC, INRAPE, CNDRS) and about 8 indexed S&T articles in 2023. No R&D-spending or researcher-density data exist in World Bank series, and WIPO records 0 resident patent applications via OAPI (2025).",
+  "107": "Confirm any active startups and investors, STEM graduate and gender data, ANPI and ANADEN programme details, whether the announced research fund materialises, and how the first doctoral school (ED-SVSTE, opened February 2026) develops; check diaspora (remittances c. 21% of GDP) as a potential investor channel."
+ }
+}

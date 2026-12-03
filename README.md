@@ -58,11 +58,24 @@ the single highest-value follow-up task** — see `docs/06-backfill-plan.md`.
 │   ├── research_ethiopia_uganda.md     Real research outputs — copy the bar
 │   ├── research_mauritius_tanzania.md
 │   └── research_namibia.md             (cross-check audited; corrections applied)
+├── finalisation-2026-12/          The Dec 2026 research-finalisation pass:
+│                                  tools, prompts, rulings, all 783 verified
+│                                  changes, per-country write-ups, and the
+│                                  clustering dataset (see its README)
 └── CHECKLIST.md                   Per-country tick-list (print this)
 ```
 
 Read `docs/` in numeric order the first time. After that, `CHECKLIST.md` plus
 `docs/03-sheet-reference.md` are all you need per country.
+
+---
+
+## Status (3 Dec 2026)
+
+All 54 country tabs exist. The December finalisation pass closed every
+in-scope Table 1 cell: 0 open, 783 verified changes entered and read back. It
+also built `finalisation-2026-12/data/clustering-input.csv` for Deliverable 3
+(country clusters). See [`finalisation-2026-12/`](finalisation-2026-12/).
 
 ---
 

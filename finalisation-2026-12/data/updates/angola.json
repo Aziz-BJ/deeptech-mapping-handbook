@@ -1,0 +1,105 @@
+{
+ "slug": "angola",
+ "rows": {
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "2 resident patent applications (2019)",
+   "note": "6 in 2018; WIPO: 0 in 2024, 7 in 2025",
+   "source": "https://api.worldbank.org/v2/country/AGO/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": 2019,
+   "value": 2,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "AGO|2019|2; AGO|2018|6; WIPO 2024 ao.pdf 'Resident applications 0'; WIPO 2025 fr/ao.pdf 'Demandes émanant de résidents 7'"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 10.5% of tertiary graduates (2022)",
+   "note": "Share, not headcount; GII 2025: 11.2% (2018)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=AGO&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2022,
+   "value": 10.54032079,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "AGO|2022|10.54032079"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.74 (2025)",
+   "note": "B-READY 2025: regulatory framework 63.9, public services 37.5, operational efficiency 45.9",
+   "source": "https://api.worldbank.org/v2/country/AGO/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.7438836,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "AGO|2025|-0.7438836; IC.BRE.P1.RF 2025|63.8786939838318; IC.BRE.P2.PS 2025|37.4803054353054; IC.BRE.P3.OE 2025|45.851326532361"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$1M–10M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; amount not itemised",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 1M–10M",
+   "basis": "phase2",
+   "quote": "Map legend '$1m to $10m'; text: 'An additional 8 markets attracted between $1m and $10m in funding'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "~4 PhDs awarded per year by Agostinho Neto University (2021–2025 average)",
+   "note": "Flagship only; 19 diplomas in 2022, 2023, 2025; lower bound",
+   "source": "https://expansao.co.ao/universidade/detalhe/uan-admitiu-23-mil-estudantes-em-cinco-anos-mas-so-lancou-11-mil-para-o-mercado-67075.html",
+   "year": 2025,
+   "value": 4,
+   "unit": "PhD (doutor) diplomas awarded per year, Universidade Agostinho Neto; Expansão's own five-year average, 2021–2025 (19 in total)",
+   "basis": "phase2",
+   "quote": "Expansão (Adriano Kayunduma, 30 Aug 2025): 'registou um total de 19 doutores (P.hD) outorgados entre os anos de 2022, 2023 e 2025' … 'o que perfaz uma média de 4 doutores por ano'. Period: 'desde 2021 até ao presente ano'; same five-year divisor for every degree: 'foram graduados 914 estudantes com uma média de 182 por ano'; 'um total de 9.582 formados e uma média de 1.916 … desde 2021'. Figures 'com base nos documentos oficiais da universidade e de anuários estatísticos'. Expansão 10 Aug 2024 (vice-rector, 2023/24 ceremony): 'não outorgamos nenhum diploma a doutores, mas tivemos doutores formados' (lower bound)."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "MIREX and IAECAE lead diaspora engagement; no official diaspora policy (2026)",
+   "note": "97 diaspora delegates selected, 2025 Human Capital Conference; remittances 0.04% GDP (2025)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2020/11/CF_Angola-v.2-1.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative (agency + policy status)",
+   "basis": "phase2",
+   "quote": "EUDiF Angola factsheet ('Original research: AFFORD (2020)'; 'Editing & update: EUDiF (2026)'): MIREX 'It is Angola's lead ministry for diaspora engagement.'; IAECAE (1992) 'responsible for diaspora engagement policies and programmes in Angola'; 'As Angola lacks official government policies targeting the diaspora'. Lusa/VerAngola 18 Nov 2025: 'continua sem uma política oficial de comprometimento com as comunidades angolanas no exterior'. VerAngola 29 Aug 2025: 'foram seleccionados 97 representantes da diáspora'; 'o Estado assegurou viagens e alojamento para os participantes do exterior'. WB BX.TRF.PWKR.DT.GD.ZS: 'AGO 2025 0.0423340594644701' (lastupdated 2026-11-11)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Banking, oil and health already benefit from AI; ExxonMobil inspection drones (2026)",
+   "note": "Drones cut Block 15 inspections 60%; BAI chatbot, Standard Bank digital agents",
+   "source": "https://expansao.co.ao/empresas/detalhe/ia-sai-do-laboratorio-chega-a-banca-aos-petroleos-a-saude-e-a-outros-sectores-73863.html",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative (sector adoption, press)",
+   "basis": "phase2",
+   "quote": "Expansão, 'IA sai do laboratório chega à banca, aos petróleos, à saúde e a outros sectores' (José Gonga, 11 Aug 2026): 'Sectores como banca, petróleos e saúde são aqueles que já estão a tirar proveito desta tecnologia'; 'Apesar das barreiras estruturais, a IA já integra o dia-a-dia de muitas empresas no País.'; 'Enquanto a ExxonMobil, no Bloco 15, reduziu em 60% o tempo das inspecções ao usar drones autónomos com visão computacional'; 'chatbots como o \"Luena\", assistente virtual do BAI, há mais de cinco anos'; 'o Standard Bank Angola já explora agentes digitais que funcionam como consultores financeiros pessoais'."
+  }
+ },
+ "t3": {
+  "103": "Talent and capital are the binding gaps: STEM is only 10.5% of tertiary graduates (2022), 169 doctoral enrolments (2019) and very few AI professionals; only 2% of 200+ startups have raised VC and FUNDECIT research calls are small and irregular (none in 2023-24).",
+  "107": "Track Startup Law implementing rules, LuandaTec park tenants and ANGEO-1 data access for agritech, climate and mining uses; obtain current researcher and brain-drain data and a national PhD-graduate count (Agostinho Neto University awards about 4 PhDs a year, 2021–2025), and confirm FACRA's status and website."
+ }
+}

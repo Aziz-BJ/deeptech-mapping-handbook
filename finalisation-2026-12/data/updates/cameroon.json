@@ -1,0 +1,190 @@
+{
+ "slug": "cameroon",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/CMR/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no CMR record (control returned data); GII 2025: 2.3.2 n/a"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/CMR/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no CMR record (control returned data); GII 2025: 2.3.1 n/a"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "56 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/cm.pdf",
+   "year": 2025,
+   "value": 56,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 56 ↓29.1%'; OAPI resident 56"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 31.0% of tertiary graduates (2023)",
+   "note": "Share, not headcount; matches GII 2025 (31.0%, 2023)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=CMR&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2023,
+   "value": 31.03282,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "CMR|2023|31.03282"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.79 (2025)",
+   "note": "B-READY 2025: regulatory framework 58.8, public services 36.3, operational efficiency 56.6",
+   "source": "https://api.worldbank.org/v2/country/CMR/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.7869179,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "CMR|2025|-0.7869179; IC.BRE.P1.RF 2025|58.7503217915636; IC.BRE.P2.PS 2025|36.3017205788039; IC.BRE.P3.OE 2025|56.6334343598785"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$1M–10M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; amount not itemised",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 1M–10M",
+   "basis": "phase2",
+   "quote": "Map legend '$1m to $10m'; text: 'An additional 8 markets attracted between $1m and $10m in funding'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "18 public research, control and S&T monitoring bodies (2023)",
+   "note": "Year is report date; also 235+ university labs, 10 regional centres",
+   "source": "https://oacps-ri.eu/wp-content/uploads/Cameroun_REP_OEACP.pdf",
+   "year": 2023,
+   "value": 18,
+   "unit": "public research, control and S&T monitoring bodies (organismes publics institutionnels)",
+   "basis": "phase2",
+   "quote": "OACPS R&I Programme, 'Rapport d'état des lieux de la recherche et de l'innovation du pays - Cameroun' (colophon \"Publié en septembre 2023\"; title page \"Octobre 2023\"), Résumé exécutif p.2: \"Le pays compte 11 universités publiques, 74 établissements universitaires publics, 18 organismes publics institutionnels de recherche, de contrôle et de veille scientifique et technologique, 245 institutions d'enseignement supérieur (IPES), et 15 institutions universitaires privées de recherche.\"; \"plus de 235 laboratoires des universités publiques\"; \"les 10 centres régionaux de la recherche scientifique et de l'innovation\"; \"les laboratoires et centres de recherche de l'IRAD, de l'IMPM, de l'IRGM, de la MINPROMALO et l'ANRP.\" No reference year and no list of the 18 is printed; the count includes control and monitoring bodies, not research institutes only."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "395 PhD graduates from state universities (2019)",
+   "note": "Latest available; MINESUP via OACPS report; gender table gives 321",
+   "source": "https://oacps-ri.eu/wp-content/uploads/Cameroun_REP_OEACP.pdf",
+   "year": 2019,
+   "value": 395,
+   "unit": "PhD graduates (state universities; medical, pharmacy and veterinary doctorates excluded)",
+   "basis": "phase2",
+   "quote": "OACPS report (Sept/Oct 2023), source MINESUP: \"En 2019, les universités d'État ont produit 48 539 diplômés contre 42 232 en 2018.\" Tableau 9 'Distribution des effectifs des diplômés par type de diplôme en 2019': \"Doctorat PhD 395 0,81\"; TOTAL 48 539; Doctorat de médecine 361, de pharmacie 100, de médecine vétérinaire 94 listed separately (excluded). Tableau 11 'Poids des femmes parmi les diplômé-e-s de l'enseignement supérieur' (no year in title, no total row): public \"Doctorat PhD\" 178 H / 143 F / 321; text: \"143 femmes contre 178 hommes ont obtenu un doctorat PhD (Tableau 11).\" Tableau 11 matches Tableau 9 on the three medical doctorates but is lower on Licence (22 557 vs 27 509), Master (5 067 vs 7 172) and Ingénieur (840 vs 865), so it covers a narrower set. Private (IPES) PhD figures conflict (Tableau 10: 178; Tableau 11: 155; text: 22) and are not added."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 rank 116/195; Development & Diffusion pillar 29.23/100",
+   "note": "GAIRI 2025 (mirror copy); SNIA targets 60,000 AI specialists by 2040",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 29.23,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100); overall rank 116 of 195",
+   "basis": "phase2",
+   "quote": "Oxford Insights Government AI Readiness Index 2025 (mirror copy, ruling 5), Full Rankings, headers 'Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience': \"Cameroon 116 34.50 34.92 53.75 22.49 29.23 39.93\"; \"In this year's edition, we assess the AI readiness of 195 countries.\"; \"This version was published in January 2026.\"; D&D is \"the Index pillar measuring human capital, sector maturity and technology diffusion\". Note: We Are Tech Africa (Samira Njoya, 10 Jul 2025, https://www.wearetech.africa/fr/fils/actualites/tech/60-000-talents-ia-a-former-d-ici-2040-un-defi-de-taille-pour-le-cameroun): \"Le Cameroun ambitionne de former 60 000 spécialistes en intelligence artificielle d'ici 2040, dont 40 % de femmes\" (SNIA target)."
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "GDG on Campus chapters: universities of Buea, Bamenda; ICT University (2026)",
+   "note": "Members: Buea 792, Bamenda 634, ICT University 436 (Dec 2026)",
+   "source": "https://gdg.community.dev/gdg-on-campus-university-of-buea-buea-cameroon",
+   "year": 2026,
+   "value": 3,
+   "unit": "GDG on Campus chapters (university student developer groups)",
+   "basis": "phase2",
+   "quote": "Read 2 Dec 2026. \"GDG on Campus University of Buea - Buea, Cameroon\"; \"792 Group members\"; last event \"GDG on Campus University of Buea: Online Info Session\" (20 Nov 2026). https://gdg.community.dev/gdg-on-campus-the-university-of-bamenda-bambili-cameroon: \"GDG on Campus The University of Bamenda - Bambili, Cameroon\"; \"634 Group members\"; last event \"Becoming a Backend Engineer\" (7 Mar 2026). https://gdg.community.dev/gdg-on-campus-ict-university-yaounde-cameroon: \"GDG on Campus ICT University - Yaoundé, Cameroon\"; \"436 Group members\"; \"university-based communities powered by Google Developers\"; last event \"Build Your Favorite App Screen with Flutter!\" (25 Nov 2026). A site search of gdg.community.dev returns only these 3 Cameroon campus chapters."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Orange POESAM: 8M FCFA to AI breast-cancer screening project Intellibra (2026)",
+   "note": "ODC facilitated 340M FCFA for ~30 startups; several now Orange partners (2025)",
+   "source": "https://www.wearetech.africa/fr/fils/actualites/tech/intellibra-remporte-le-grand-prix-du-poesam-2026-pour-representer-le-cameroun-a-l-international",
+   "year": 2026,
+   "value": 8000000,
+   "unit": "FCFA (POESAM 2026 grand prize, Orange Cameroun)",
+   "basis": "phase2",
+   "quote": "We Are Tech Africa (Severin Jiejip, 10 Jul 2026): \"Orange Cameroun a dévoilé, le lundi 6 juillet, les lauréats de la 16ᵉ édition du Prix Orange\"; Intellibra is \"une solution basée sur l'intelligence artificielle destinée à améliorer le dépistage du cancer du sein\"; \"Son projet remporte une dotation de 8 millions FCFA (14 000 USD).\"; \"les quatre lauréats bénéficieront d'un accompagnement technique de l'opérateur\"; 578 applications, 10 finalists; next steps \"les essais cliniques\" and \"les démarches réglementaires préalables à sa commercialisation\". Note: Digital Business Africa, 5 Jun 2025 (https://www.digitalbusiness.africa/orange-digital-center-340-millions-fcfa-mobilises-pour-booster-les-startups-camerounaises/): \"En l'espace de cinq ans\", ODC \"a déjà facilité des levées de fonds totalisant 340 millions FCFA pour une trentaine de startups\"; \"plusieurs sont déjà devenues partenaires stratégiques d'Orange Cameroun\"."
+  },
+  "26": {
+   "row": 26,
+   "status": "VERIFIED",
+   "finding": "1 exit found: EDF took majority stake in PAYG-solar startup upOwa (2024)",
+   "note": "PAYG solar distributor; sold Dec 2023, announced Feb 2024; terms undisclosed",
+   "source": "https://launchbaseafrica.com/2024/03/02/cameroonian-cleantech-startup-upowa-acquired-by-edf-to-boost-affordable-solar-solutions/",
+   "year": 2024,
+   "value": 1,
+   "unit": "on-target exits (acquisitions; PAYG solar under ruling 16)",
+   "basis": "phase2",
+   "quote": "Launch Base Africa, 2 Mar 2024: EDF \"has announced its acquisition of a majority stake in upOwa, a Cameroonian startup specializing in affordable solar kits\"; \"Founded in 2014 by Kilien De Renty and Caroline Frontigny\"; \"The undisclosed investment was revealed on Monday, February 19\"; \"the exact details of the transaction remain undisclosed\". ARE DRE Impact Story 'upOwa Cameroon' (https://renewelec.org/wp-content/uploads/2025/04/ARE_DREImpactStories_2upOwaCameroon_A4_250328.pdf): \"A \"pay as you go\" payment system makes SHS affordable to rural households\"; \"The company was sold by its former shareholders (including Gaia Impact Fund) to EDF in December 2023\"; \"upOwa designs, develops, finances, produces, installs and operates solar home systems (SHS)\"; \"more than 10,000 households\"."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "81.1% of formal firms use internet, mainly communication and e-commerce (2022)",
+   "note": "Latest available; INS survey of 1,852 firms; no advanced-tech uses measured",
+   "source": "https://unctad.org/node/43607",
+   "year": 2022,
+   "value": 81.1,
+   "unit": "% of formal businesses using internet (INS ICT survey, Sept-Oct 2022)",
+   "basis": "phase2",
+   "quote": "UNCTAD-hosted deck 'Survey on Access and Usage of ICT in Cameroon', Alain Talom, National Institute of Statistics - Cameroon; UNCTAD Working group on measuring e-commerce and the digital economy, fourth meeting, 30 November - 1 December 2023, Geneva. Fieldwork \"September - October 2022\"; \"1 852 formal enterprises, broken down by ISIC's sections (or grouping) and size (turnover)\". 'Proportion of businesses using internet': All enterprises 81,1%; Large 100,0%; Medium 83,3%; Small 81,9%; Micro 79,3% (\"Interpret with caution due to the small number of valid observations (less than 50)\" for some groups). Headline: \"Businesses mainly use internet for communication and e-commerce\": send and receive emails 78.1%; telephone via internet 62.4%; receive orders 67.2%; order goods or services 62.1%. No item on cloud, AI, IoT or robotics use by firms."
+  },
+  "47": {
+   "row": 47,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No programme specifically for deep-tech or science-based ventures found. Checker's checks: (1) UNDP UniPod/timbuktoo: FR search found no Cameroon UniPod; UNDP WACA regional AI bootcamp (UniPod Guinea, Conakry, 3 Dec 2025) participants \"Benin, Chad, Côte d'Ivoire, Gabon, Guinea, Mali, Mauritania, Rwanda, Senegal and Togo\" (no Cameroon). (4) Hub programmes with a deep-tech track: FR search found only general programmes (Scale 32 / Enovation Factory + UNDP; Enovation Factory) and the OIF Congo Basin eco-innovation incubator call (Jan 2026; environmental eco-innovation, no deep tech). Researcher's checks: Africa Prize 2025 and 2026 shortlists (no Cameroon); AAS (no GCA link); SNIA instruments planned only (OECD.AI \"Proposed or under development\"). Technipole Sup'Valor (ENSP incubator, 2009) is a general incubator and already in R31."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Founder Institute Yaoundé lists 57 current and past programme mentors (2026)",
+   "note": "Programme mentoring; no standing mentor network; Spring 2027 cohort recruiting",
+   "source": "https://fi.co/mentors/15326",
+   "year": 2026,
+   "value": 57,
+   "unit": "mentors listed for FI Yaoundé programme (current and past, cumulative)",
+   "basis": "phase2",
+   "quote": "Read 2 Dec 2026. Heading \"Yaounde Mentors\"; label \"Yaounde Spring 2027\"; \"See the list of current and past mentors for the Yaounde program below.\" 57 names, e.g. \"Alphonse Nafack: CEO @ Afriland First Bank Cameroun\"; \"Corine Fonkoue: Chef de projet Entrepreneuriat @ Orange Digital Center\"; \"Catherine Bissama: Intellectual Property Advisor|Accredited OAPI Patent and trademark Attorney @ JING & Partners\"; \"Serge Ntamack: Public Policy and Law Executive @ Cameroon Angels Network\"; \"Vanessa Ongmetana: Head of GICAM SME Development Centre @ GICAM\"; \"Steffe Kenfack: CEO @ African AI Solutions\". Apply page https://fi.co/apply/yaounde: \"Yaounde Spring 2027\", start \"Mar 16, 2027\", \"100% in-person\", \"Intro Deadline\" Dec 15, 2026; \"Join our structured accelerator for weekly mentorship, AI toolkits, and funding introductions.\" Researcher's page https://fi.co/s/yaounde lists 24 'Local support' names (\"top local investors, advisors, and mentors\"), none individually labelled mentor."
+  }
+ },
+ "t3": {
+  "103": "R&D spending and researcher counts are not reported, resident patenting is minimal (56 resident applications via OAPI, 2025), and funding is thin (US$1M–10M in 2025, Big Deal band; Partech counted US$14M across 3 deals in 2024). Infrastructure is the weakest GII pillar (rank 134), with 46% internet use and no public HPC; about a third of new doctors emigrate.",
+  "104": "Medical devices (Himore Medical's Cardiopad), off-grid solar with PAYG technology (upOwa, in which EDF took a majority stake in 2024) and biomedical research (Centre Pasteur, CIRCB) are the nearest deep-tech strengths. ENSPY, the University of Buea and AIMS Cameroon could anchor deep-tech programmes.",
+  "107": "Research-institute budgets under the research ministry (MINRESI, IRAD) and a list of the 18 public research, control and S&T monitoring bodies counted by OACPS (2023), Waspito's status and website, ActivSpaces' current activity, and any deep-tech programmes at ENSPY or Buea."
+ }
+}

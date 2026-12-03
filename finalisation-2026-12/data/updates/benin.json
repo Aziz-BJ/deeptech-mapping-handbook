@@ -1,0 +1,141 @@
+{
+ "slug": "benin",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/BEN/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no BEN record (control returned data); GII 2025: 2.3.2 n/a"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/BEN/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no BEN record (control returned data); GII 2025: 2.3.1 n/a"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "5 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI; down 71% on 2024",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/bj.pdf",
+   "year": 2025,
+   "value": 5,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 5 ↓70.6%' (lead decision: counts under 50 exempt from rule 7)"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 21.8% of tertiary graduates (2022)",
+   "note": "Share, not headcount; matches GII 2025 (21.8%, 2022)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=BEN&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2022,
+   "value": 21.76304,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "BEN|2022|21.76304"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$100M raised in 2025 (#6 in Africa)",
+   "note": "Africa: The Big Deal; almost all Spiro's US$100M round",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 100000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "In Benin (#6, $100m), almost all the funding came from Spiro's $100m round"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.30 (2025)",
+   "note": "B-READY 2025: regulatory framework 68.6, public services 57.9, operational efficiency 54.2",
+   "source": "https://api.worldbank.org/v2/country/BEN/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.2962958,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "BEN|2025|-0.2962958; IC.BRE.P1.RF 2025|68.5538829555895; IC.BRE.P2.PS 2025|57.87385171156; IC.BRE.P3.OE 2025|54.2161953227765"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "13 public research centres and 12 public research institutes (2017)",
+   "note": "Latest available; Tableau 48; also 100 labs; predates 2024 CBRSI-to-ABRI reform",
+   "source": "https://enseignementsuperieur.gouv.bj/uploads/documents_directory/47e050062b3aa3a6cc201193a499a7f2.pdf",
+   "year": 2017,
+   "value": 25,
+   "unit": "public research centres (13) plus public research institutes (12); value computed from MESRS yearbook 2016-17 Tableau 48 (source DNRSI 2017)",
+   "basis": "phase2",
+   "quote": "MESRS Annuaire Statistique Edition 2016-2017, 'Tableau 48 : Structures de Recherche du Bénin en 2017' (PUBLIQUE PRIVEE ONG TOTAL): 'Centres de Recherche 13 0 0 13'; 'Instituts de Recherche 12 0 0 12'; 'Laboratoires de Recherche 64 36 0 100'; 'Source : DNRSI (2017).' Note fact: gouv.bj 27 Mar 2025 (ABRI board installed): 'Cette nouvelle structure vient remplacer trois anciennes à savoir le CBRSI, l'ABeVRIT et le FNRSIT.'; dissolution decree N°2024-1068 of 31 Jul 2024 (beninwebtv 16 Sep 2024)."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "209 research doctorates from public universities, medicine excluded (2017)",
+   "note": "Latest available; computed from Tableau 47; UAC alone 273, medicine excluded (2022-23)",
+   "source": "https://enseignementsuperieur.gouv.bj/uploads/documents_directory/47e050062b3aa3a6cc201193a499a7f2.pdf",
+   "year": 2017,
+   "value": 209,
+   "unit": "doctorates awarded by doctoral schools of public universities; computed from MESRS yearbook 2016-17 Tableau 47 (UAC 200 + UP EDSAE 9); excludes medical doctorates UAC FSS 99 and UP FM 'Doctorat d'Etat' 102",
+   "basis": "phase2",
+   "quote": "Tableau 47 'Diplômés des universités publics selon le sexe et le diplôme obtenu en 2017', Doctorat rows (F M Total): ED-SJPA 2 12 14; ED Education Physique, Sport et Développement Humain 0 8 8; ED Espaces, Cultures et Développement 11 50 61; ED Sciences Agronomiques et de l'Eau 1 12 13; ED Sciences de la Santé 2 1 3; ED Sciences de la Vie et de la Terre 10 33 43; ED Sciences de l'Ingénieur 2 9 11; ED Sciences Economiques et de Gestion 3 14 17; ED Sciences Exactes et Appliquées 3 27 30; 'UAC FSS Doctorat 25 74 99'; 'UP EDSAE Doctorat 9 9' (F blank; 'UP Total EDSAE 12 49 61' minus Master Recherche '12 40 52' gives 0 F, 9 M); 'UP FM Doctorat d'Etat 34 68 102'. Tableau 46 (private) has no doctorate row. Note fact: UAC Annuaire 2022-2023 (Version provisoire, 2024), Tableau 58: 'Faculté des Sciences de la Santé (FSS) 103 181 284'; 'Total 161 396 557' (557 - 284 = 273)."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Moov Africa Bénin Startup Challenge: 3M FCFA first prize (2022)",
+   "note": "Latest available; first edition; won by Medom Bénin, home medical care",
+   "source": "https://beninwebtv.bj/moov-africa-startup-challenge-sacree-championne-medom-benin-attendue-au-maroc-pour-la-grande-finale/",
+   "year": 2022,
+   "value": 3000000,
+   "unit": "FCFA (first prize, Moov Africa Startup Challenge 2022, Benin)",
+   "basis": "phase2",
+   "quote": "Benin Web TV, 13 Nov 2022: 'Francky Aklé de la startup Medom Bénin (Médecin à domicile Bénin) est le grand gagnant de cette compétition.'; 'Le premier prix est un chèque de trois millions de FCFA'; 'les 10 startups ont reçu chacun un routeur 4G+ et 6 mois de connexion internet'; 'ce gagnant va participer à la finale à Casablanca au Maroc'; 'première édition de « Moov Africa Startup Challenge »'."
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "IMSP supercomputer: rare power for a West African institute (2025)",
+   "note": "Install year unstated; Tier 3 data centres ~2 MW, <30% used (2026)",
+   "source": "https://council.science/wp-content/uploads/2025/02/AI-Paper-Case-Study-Benin_V1.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "Case study 'Anticipating the impacts of artificial intelligence on West Africa's aspiring digital services hub', credited 'Ministry of Digital Economy and Communications' (ISC upload 2025/02; latest reference 'Accessed 21 February 2024'): 'the Institute of Mathematics and Physical Sciences (IMSP), established in 1988.'; 'it has a supercomputer with rare power for an institute in West Africa.'; 'The challenge for the IMSP today is to maintain computing power'. Note fact: CIO Mag 14 Apr 2026: 'une infrastructure de niveau Tier 3'; 'approche les 2 mégawatts'; 'taux d'utilisation inférieur à 30 %'."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "MTN Bénin health hackathon with Health Ministry at MTN Innovation Lab (2026)",
+   "note": "Y'ello Care, two days in Cotonou; also Moov Africa Startup Challenge (2022)",
+   "source": "https://setondji.org/explore/opportunites/p_hackathon-sant-y-ello-care-2026-les-candidatures-ouvertes-jusqu-au-18-juin",
+   "year": 2026,
+   "value": null,
+   "unit": "corporate innovation (qualitative)",
+   "basis": "phase2",
+   "quote": "Setondji, 'Publié le 15 juin 2026': 'MTN Bénin, en partenariat avec le Ministère de la Santé, lance le Hackathon Santé Y'ello Care 2026'; 'se déroulera du 22 au 23 juin 2026 au MTN Innovation Lab, situé à Ganhi' (Cotonou); participants 'bénéficieront d'un accompagnement par des experts'. Second source: La Nouvelle Tribune, 1 Jun 2026 (MTN Bénin Y'ello Care 2026): 'Un hackathon national viendra compléter ce dispositif'. Note fact: beninwebtv 13 Nov 2022 (R25 source), Moov Africa Startup Challenge first edition, 10 startups."
+  }
+ },
+ "t3": {
+  "103": "There is no GERD or researcher data, output is about 437 articles (2023) and 5 resident patent applications via OAPI (2025), and research–industry co-publications rank last (139/139). Funding is shallow: about $100m in 2025, almost all one Spiro round, and only one angel network (BBAN).",
+  "107": "Find national R&D spending and researcher counts (no World Bank or GII series exists), a national PhD count newer than 2017 (209 research doctorates then), STEM graduate headcounts (the share is 21.8%, 2022), corporate R&D data and the age and capacity of IMSP's supercomputer, and verify ABRI (ABeVRIT was dissolved in 2024), INRAB, IMSP and BBAN websites."
+ }
+}

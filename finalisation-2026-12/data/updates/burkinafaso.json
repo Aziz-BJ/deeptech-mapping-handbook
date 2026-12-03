@@ -1,0 +1,201 @@
+{
+ "slug": "burkinafaso",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.10% of GDP (2024)",
+   "note": "Down from 0.25% (2021); GII 2025 uses 0.25%",
+   "source": "https://api.worldbank.org/v2/country/BFA/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=30",
+   "year": 2024,
+   "value": 0.10477,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "BFA|2024|0.10477; 2023|0.09845; 2021|0.25057; GII 2025 2.3.2 0.25 (2021) r83; 'SSA avg c. 0.3-0.4%' removed: WB SSF/SSA aggregate empty"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "47 researchers per million (2010)",
+   "note": "Latest available; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/BFA/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2010,
+   "value": 46.5781,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "BFA|2010|46.5781; UIS 2016+: none; GII 2025 2.3.1 n/a"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "9 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/bf.pdf",
+   "year": 2025,
+   "value": 9,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 9 ↑80%'; OAPI resident 9"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 22.4% of tertiary graduates (2025)",
+   "note": "Share; 2024 spike of 61.4% not used (rule 7)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=BFA&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 22.35376,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "BFA|2025|22.35376"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.63 (2025)",
+   "note": "B-READY 2025: regulatory framework 63.2, public services 40.9, operational efficiency 50.0",
+   "source": "https://api.worldbank.org/v2/country/BFA/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.6313341,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "BFA|2025|-0.6313341; IC.BRE.P1.RF 2025|63.2323832365514; IC.BRE.P2.PS 2025|40.8618831168831; IC.BRE.P3.OE 2025|49.9751145486915"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "2iE student clubs: Génie-Civil, GEAAH, GEE; women engineers' association (2026)",
+   "note": "Club list undated (© 2026); IndabaX listed 2026; FIRST Global team 2025",
+   "source": "https://www.2ie-edu.org/vie-estudiantine/",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "2iE 'Vie estudiantine' page (no publication date; footer \"© 2026 Tous droits réservés\"): \"BUREAU DE L'ASSOCIATION DES ETUDIANTS\", \"CLUB GENIE-CIVIL\", \"CLUB GEAAH\", \"CLUB GEE\", \"ASSOCIATION DES FEMMES INGENIEURES (AFEIS)\". IndabaX 2026 (https://deeplearningindaba.com/2026/indabax/): \"IndabaX Participating Countries\" (48) includes \"Burkina Faso\" (no host or date). FIRST Global (https://first.global/2025-nations/burkina-faso-2025/, posted 6 Sep 2025): \"five young enthusiasts of science, technology, and robotics\"; no school named."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "SNGD diaspora strategy 2025-2029 adopted April 2025; DGBE since 2018",
+   "note": "Diaspora entrepreneurs forum (3rd edition 2025); remittances 2.6% of GDP (2024)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2025/03/CF_Burkina-Faso-v.2.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (policy + agency)",
+   "basis": "phase2",
+   "quote": "EUDiF factsheet (\"EUDiF (2026)\" editing & update): \"The National Strategy for the Management of the Diaspora (SNGD) 2025-2029 was validated in March 2024 and adopted by joint decree in April 2025.\"; \"The DGBE, established in 2018, is the main directorate-general\"; \"The 3rd edition of the forum was held in 2025\" (Forum of Entrepreneurs of the Burkinabé Diaspora; 2nd edition Sep 2024). EUDiF prints remittances \"2.9%\" (WB 2024); WB API BX.TRF.PWKR.DT.GD.ZS (lastupdated 2026-11-11) BFA|2024|2.57274984525714; 2023|2.90654737996497 -> API value used (https://api.worldbank.org/v2/country/BFA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&mrv=10&per_page=20)."
+  },
+  "31": {
+   "row": 31,
+   "status": "VERIFIED",
+   "finding": "Orange Digital Center digital-fabrication spaces at Université Norbert Zongo (2026)",
+   "note": "2iE: 3 research labs; fablabs.io lists Ouagalab (undated)",
+   "source": "https://burkina24.com/2026/08/04/koudougou-orange-burkina-faso-inaugure-son-troisieme-orange-digital-center-a-luniversite-norbert-zongo/",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "burkina24 04/08/2026 (inaugurated \"le vendredi 31 juillet 2026\"): \"ce nouveau pôle offre un accès direct à des espaces de fabrication numérique, des programmes de codage\"; \"un espace d'incubation pour accompagner les porteurs de projets innovants\". 2iE recherche (https://www.2ie-edu.org/recherche/, © 2026): \"LABORATOIRE EAUX, HYDROSYSTEMES ET AGRICULTURE (LEHSA)\", \"LABORATOIRE ENERGIES RENOUVELABLES & EFFICACITE ENERGETIQUE (LABEREE)\", \"LABORATOIRE ECO-MATERIAUX & HABITATS DURABLES (LEMHaD)\". fablabs.io/labs/ouagalab: \"ouagalab\", Ouagadougou, capabilities \"Impressão 3D\", \"Usinagem CNC\"; no status or date (dropped from finding)."
+  },
+  "36": {
+   "row": 36,
+   "status": "VERIFIED",
+   "finding": "EGDI 0.29, rank 175 of 193 (2024)",
+   "note": "Down from 0.35 (2022); GAIRI 2025 rank 127/195 (mirror copy)",
+   "source": "https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/27-Burkina-Faso",
+   "year": 2024,
+   "value": 0.28946,
+   "unit": "UN EGDI (0-1)",
+   "basis": "phase2",
+   "quote": "egovkb Burkina Faso: EGDI 2024 \"0.2895\", \"Rank 175 of 193\" (table \"0.28946\", \"175\"); 2022 \"0.34760\", rank \"166\". Oxford Insights GAIRI 2025 (mirror, https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf): \"Burkina Faso 127 23.00 23.39 48.13 48.35 15.03 30.78\"; \"In this year's edition, we assess the AI readiness of 195 countries.\""
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Faso Jawdi Business Angels Club (2025)",
+   "note": "Ouagadougou-based; activity level undocumented",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 1,
+   "unit": "angel networks (ABAN member directory)",
+   "basis": "phase2",
+   "quote": "ABAN directory: \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; filters Burkina Faso (1), Ouagadougou (1). ABAN REST API (https://abanangels.org/wp-json/wp/v2/network_directory?search=faso&per_page=50): id 547, date \"2025-07-11T11:42:26\", title \"Faso Jawdi Business Angels Club\", labels network_country-burkina-faso, network_city-ouagadougou; content empty."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Orange Summer Challenge: 4M FCFA equipment to VexDrone drone-AI team (2026)",
+   "note": "Orange POESAM 2024: Agri-Light won 3M FCFA first prize",
+   "source": "https://burkina24.com/2026/11/24/orange-summer-challenge-2026-vexdrone-remporte-la-competition-avec-sa-solution-dinspection-des-infrastructures-electriques/",
+   "year": 2026,
+   "value": 4000000,
+   "unit": "FCFA (equipment prize, 1st place)",
+   "basis": "phase2",
+   "quote": "burkina24 24 Nov 2026 (final 19 Nov 2026; theme \"L'intelligence artificielle comme accélérateur de business\"): \"Cette solution utilise des drones et l'intelligence artificielle pour faciliter l'inspection des infrastructures électriques.\"; VexDrone \"dotation en équipements d'une valeur de 4 millions de FCFA\"; Shango 3M, Ikan AI 2.5M, Previa 2M FCFA; VexDrone is a team \"projet\", not a company. burkina24 02/09/2024 POESAM (https://burkina24.com/2024/09/02/cloture-de-la-7e-edition-du-prix-orange-de-lentrepreneur-social-afrique-et-moyen-orient-poesam-au-burkina-faso-agri-light-remporte-le-premier-prix/): \"qui a remporté le premier prix de 3 000 000 FCFA\" (Agri-Light)."
+  },
+  "26": {
+   "row": 26,
+   "status": "VERIFIED",
+   "finding": "1 exit: Qotto acquired by Izili Group (2026)",
+   "note": "PAYG solar distributor; Ouagadougou HQ; deal terms undisclosed",
+   "source": "https://iziligroup.com/le-groupe-izili-acquiert-qotto/",
+   "year": 2026,
+   "value": 1,
+   "unit": "on-target exits (acquisitions)",
+   "basis": "phase2",
+   "quote": "Izili Group, \"Publié le 22/01/2026\": \"Izili Group acquiert Qotto !\"; \"Izili Group est fier d'annoncer l'acquisition de Qotto\"; Qotto \"un fournisseur de premier plan de PAYGo en solaire\" (Bénin and Burkina Faso); no amount or stake. StartupList (https://www.startuplist.africa/startups/qotto): \"Qotto sells solar home systems to rural households in West Africa with a pay-as-you-go model.\"; HQ Ouagadougou, Burkina Faso; founded 2016; status \"Acquired\"; sectors incl. IoT, Solar Energy. Ruling 16 (PAYG solar = climate hardware)."
+  },
+  "45": {
+   "row": 45,
+   "status": "VERIFIED",
+   "finding": "Telecel Faso runs state 3,000 km fibre backbone as PPP (2023)",
+   "note": "Selected 2021 (WB PAD fn 27); subsidiary BFS manages it",
+   "source": "https://documents1.worldbank.org/curated/en/099010324062521988/txt/BOSIB1820069fa08f184be153cc4df50669.txt",
+   "year": 2023,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "World Bank PAD, Burkina Faso Digital Acceleration Project (P177022), \"December 22, 2023\", footnote 27: \"In 2021, following a competitive process, a private operator (Telecel Faso) was selected to operate, maintain, and commercialize the GoBF's 3,000 km fiber-optic network through a Public-Private Partnership (PPP), according to open access principles.\" Para 25: \"operated as a PPP by Telecel Faso\". Connecting Africa 14 Mar 2023 (https://connectingafrica.com/fiber-networking/bfs-to-manage-burkina-faso-s-fiber-route): BFS \"a subsidiary of Telecel Faso SA\"; \"BFS will operate the 3,000km infrastructure\"."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "General tech adoption: firms' most-used technology 1.25 on 1–5 scale (2021)",
+   "note": "Latest available; WB FAT survey, 600 firms; Senegal 1.32, Ghana 1.61",
+   "source": "https://nber.org/system/files/working_papers/w32281/w32281.pdf",
+   "year": 2021,
+   "value": 1.25,
+   "unit": "FAT MOST technology sophistication (1-5)",
+   "basis": "phase2",
+   "quote": "NBER WP 32281 (Cirera, Comin, Cruz, March 2024), Table 11 \"Technology sophistication across countries\" (MAXj | MOSTj; Country lnGDP All Agri. Manu. Serv. All Agri Manu Serv): \"BurkinaFaso 7.66 1.84 1.98 1.82 1.85 1.25 1.31 1.31 1.26\"; \"Senegal 8.09 1.82 1.60 1.72 1.96 1.32 1.29 1.27 1.39\"; \"Ghana 8.58 2.45 2.29 2.16 2.56 1.61 1.89 1.53 1.63\". \"MOSTf,j reflects the sophistication of the most widely used technology in the business function.\"; range [1, 5]. Table 1 \"BurkinaFaso 600 80 142 378 335 187 78\"; Table A.3 \"Burkina Faso 2021 Telephone\"."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "AFP-PME Faso Scale-Up: mentoring and expert partnerships for 23 SMEs (2025)",
+   "note": "Programme mentoring; no standing mentor network",
+   "source": "https://fr.allafrica.com/stories/202503180473.html",
+   "year": 2025,
+   "value": null,
+   "unit": "programme",
+   "basis": "phase2",
+   "quote": "allAfrica (launch \"le lundi 17 mars 2025\", Ouagadougou): AFP-PME launched \"un dispositif d'accélération des PME dénommé « Faso Scale-Up »\"; 23 companies at least three years old; \"qui va durer 90 jours\"; support \"grâce à des mentorats, des formations et des partenariats avec des experts\". Mentors not named or counted. Startup Grind llms.txt: no Ouagadougou/Burkina chapter. ODC Summer Challenge \"coaching de la part de Orange Digital Center\" = own-staff coaching (ruling 17, not used)."
+  }
+ },
+ "t3": {
+  "102": "Strengths lie in science rather than commercialisation: articles rose from about 314 (2020) to 520 (2023), 22.4% of tertiary graduates are in STEM (2025), and CNRST institutes and CRUN Nanoro run solid agricultural and malaria research.",
+  "107": "Track adoption of the draft Startup Act and the AI action plan, find current researcher data (latest 2010), and verify further deep-tech startups, investors and the official sites of ANVAR, AFP-PME and the digital ministry."
+ }
+}

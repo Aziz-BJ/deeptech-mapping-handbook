@@ -1,0 +1,153 @@
+{
+ "slug": "sierraleone",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/SLE/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no SLE record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/SLE/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no SLE record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "11": {
+   "row": 11,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: IP.PAT.RESD empty for all years",
+   "source": "https://api.worldbank.org/v2/country/SLE/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": null,
+   "value": null,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "SLE;GMB;ERI;SSD;STP;SWZ date=1960:2025: 396 records all null; mrnev=1 total 0; WIPO 2025 sl.pdf 'Resident applications ⁕'"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 11.0% of tertiary graduates (2025)",
+   "note": "Share, not headcount; only usable UIS year; no GII profile",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=SLE&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 10.97013585,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "SLE|2025|10.97013585"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.10 (2025)",
+   "note": "B-READY 2025: regulatory framework 57.0, public services 30.0, operational efficiency 45.6",
+   "source": "https://api.worldbank.org/v2/country/SLE/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.1035484,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "SLE|2025|-1.1035484; IC.BRE.P1.RF 2025|56.963940506891; IC.BRE.P2.PS 2025|30.0028684664101; IC.BRE.P3.OE 2025|45.6132401207164"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "12": {
+   "row": 12,
+   "status": "VERIFIED",
+   "finding": "Universities require stronger institutional capacities to commercialize research outputs (WIPO, 2026)",
+   "note": "No TTO or spin-off found; SABER 2017: no programme strengthening university RDI",
+   "source": "https://www.wipo.int/fr/web/fit-japan/w/ip-week-in-sierra-leone-empowers-universities-researchers-msmes-and-creative-industries",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "WIPO FIT-Japan, 'IP Week in Sierra Leone Empowers Universities, Researchers, MSMEs and Creative Industries' (17 Nov 2026; National IP Week, Freetown, 13-16 Oct 2026): universities and R&D institutions, 'which require stronger institutional capacities to manage and commercialize research outputs'; need for 'institutional mechanisms that enable universities to manage and commercialize research outputs'. Note: SABER Tertiary Education Sierra Leone 2017 (World Bank): 'no policy mandate or program exists to strengthen RDI activities at TEIs'; 'no specific programs or actions designed to promote a stronger connection between TEIs and economic development are currently in place.'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "2 PhD graduates at Njala University congregation (Feb 2024)",
+   "note": "One session; lower bound; both Public Health; no national count",
+   "source": "https://njala.edu.sl/sites/default/files/2025-02/2024-njala-pg-congregation-book-final.pdf",
+   "year": 2024,
+   "value": 2,
+   "unit": "PhD graduands, Njala University higher-degrees congregation (24 Feb 2024)",
+   "basis": "phase2",
+   "quote": "Njala University congregation book: 'CONGREGATION CEREMONY FOR THE CONFERMENT OF HIGHER DEGREES AND POSTGRADUATE DIPLOMAS ON SATURDAY 24TH FEBRUARY 2024'; only doctoral heading 'DOCTOR OF PHILOSOPHY IN PUBLIC HEALTH': Angella Magdalene George; Abu-Bakarr Steven Kamara (2 graduands; officers' PhD credentials and MPhil excluded)."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 Development & Diffusion pillar 10.91/100; overall rank 175/195",
+   "note": "GAIRI 2025 (mirror copy); WB 2020: ICT skills mostly generalist; IndabaX listed",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 10.91,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "basis": "phase2",
+   "quote": "Oxford Insights GAIRI 2025 (mirror copy): header 'Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience'; row 'Sierra Leone 175 27.50 25.64 15.92 15.28 10.91 31.16'; pillar 'measuring human capital, sector maturity and technology diffusion'; 195 countries assessed. Note: World Bank Sierra Leone Digital Economy Assessment (2020), Ch.6: 'Such firms resort to recruiting staff with strong ICT skills from India and Kenya'; 'the current level of supply of ICT skills in country is mostly generalist skills.' IndabaX 2026 'IndabaX Participating Countries' lists 'Sierra Leone' (no event details)."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Orange SL Social Venture Prize: NLe 200,000 top cash award (2025)",
+   "note": "Pool over NLe 300,000; winners not deeptech; Afrimoney–Easy Solar PAYG partnership (2022)",
+   "source": "https://thecalabashnewspaper.com/?p=52358",
+   "year": 2025,
+   "value": 200000,
+   "unit": "NLe, Orange Social Venture Prize 2025 national-prize cash award",
+   "basis": "phase2",
+   "quote": "The Calabash Newspaper, 'Orange Concludes OSVP 2025, Awards Over NLe 300,000 to Top Innovators' (28 Jul 2025; event 25 Jul 2025, Orange Digital Centre, Freetown): finalists competed 'for a combined prize pool exceeding NLe 300,000'; 'Edward Kamara, founder of MiBuks, emerged as the National Prize Winner, receiving a cash award of NLe 200,000.'; 'Richlyn Kainekay Turay, representing Smart College, was crowned the Tech Queen Female Category Winner, receiving NLe 120,000.' MiBuks = SME bookkeeping/credit profiles; Smart College = edtech. Note: Africell, 'Afrimoney and Easy Solar make solar energy more accessible in Sierra Leone' (22 Aug 2022): 'customers paying for Easy Solar equipment using Afrimoney will earn a credit score'."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Nascent; limited adoption of digital technologies by companies (2020)",
+   "note": "Latest available DE4A; software demand largely donor-driven; 7% firms websites (2017)",
+   "source": "https://documents1.worldbank.org/curated/en/185761624271466646/pdf/Sierra-Leone-Digital-Economy-Diagnostic.pdf",
+   "year": 2020,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "World Bank, 'Sierra Leone Digital Economy Assessment' ('© 2020 The World Bank Group'), Ch.5 Digital Entrepreneurship: 'Sierra Leone's digital economy remains nascent with limited adoption of digital technologies by citizens, the government, and companies, and few digital enterprises that are successful at scaling up their businesses.'; 'The market for digital software solutions has been largely driven by donor project demands.'; 'with only 7 percent of firms having their own website compared to sub-Saharan Africa average of 29.3 percent' (WBES 2017; WB API IC.FRM.INNOV.T5 SLE 2017 = 7)."
+  }
+ },
+ "t3": {
+  "103": "Talent and capital are thin: 53% of tertiary-educated physicians and nurses live abroad, and cumulative disclosed startup funding is $73.6M only because $60M went to mining firm Sierra Rutile. The B-READY 2024 public-services score (30.73) signals weak execution.",
+  "107": "Verify the Startup Act text and incentives, Tech City funding progress, R&D and researcher data via UIS/national surveys, university STEM graduate numbers (UIS gives only a share, 11.0% in 2025), and SLIIF fund status."
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "slug": "mauritania",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/MRT/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no MRT record (control returned data); GII 2025: 2.3.1 n/a"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "4 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/mr.pdf",
+   "year": 2025,
+   "value": 4,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 4 ↑33.3%'; OAPI resident 4"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 34.6% of tertiary graduates (2020)",
+   "note": "Share; 20.2% in 2016 (multi-year gap); matches GII 2025",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=MRT&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2020,
+   "value": 34.55074,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "MRT|2020|34.55074"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.72 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/MRT/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.722703,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "MRT|2025|-0.722703; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "14": {
+   "row": 14,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Checker's checks (2 Dec 2026): (1) national HE statistics: MESRS https://www.mesrs.gov.mr/en/statistics re-fetched ('Mis à jour: 02/02/2026'; 45 384 students; 'Sortants 2024 par domaine' chart text-empty; 'Rapport annuel 2022/2023', '2023/2024', '2024/2025' 'Publié le 24/02/2026' with no download URL); shell curl proxy 403 -> browser task. FR search for ANSADE/MESRS higher-education yearbook: no Mauritanian doctoral count. (2) Flagship: https://www.un.mr/ robots_unreachable; FR and AR searches for Université de Nouakchott thesis defences / doctoral graduation: no count. Only figure: Stratégie Nationale de l'Enseignement Supérieur à l'horizon 2030 (MESRS, Dec 2022), re-fetched: 'La recherche doctorale s'effectue au sein de trois écoles, qui accueillent 329 doctorants et ont produit jusqu'ici 36 thèses.' (cumulative, undated; not annual)."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "AI Strategy SWOT: country deficient in AI skills and resources (2024)",
+   "note": "GAIRI 2025 Development & Diffusion 16.00/100 (mirror copy); IndabaX chapter listed (2026)",
+   "source": "https://mtnima.gov.mr/wp-content/uploads/2024/07/THE-NATIONAL-ARTIFICIAL-INTELLIGENCE-STRATEGY-OF-MAURITANIA-26-07-2024.pdf",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "'THE NATIONAL ARTIFICIAL INTELLIGENCE STRATEGY OF MAURITANIA 2025-2029' (Ministry of Digital Transformation, Innovation and Modernization of Administration; file dated 26-07-2024; drafts 16 May and 31 May 2024; timeline to 04 July 2024), SWOT weaknesses: \"The country is deficient in AI skills and resources in various fields.\"; threats: \"Brain drain talents due to the lack of conducive environment for innovation.\", \"Shortage of research and academic studies in AI technologies.\" No numeric talent figures. Note: GAIRI 2025 mirror https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf \"Mauritania 138 34.50 28.63 40.53 30.05 16.00 23.85\" (D&D = 5th pillar); IndabaX 2026 list https://deeplearningindaba.com/2026/indabax/ includes 'Mauritania'."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "DGME in foreign ministry coordinates diaspora engagement; strategy adoption unclear (2025)",
+   "note": "MESRS diaspora researchers' forum (2023); remittances 0.87% of GDP (2024)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2025/03/CF_Mauritania-v.1.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "EUDiF Mauritania factsheet ('Original research: Loksan Harley'; 'Editing & update: EUDiF (2026)'): \"The DGME is the foreign ministry's department responsible for coordinating diaspora engagement efforts.\" (Ministry of Foreign Affairs, Cooperation, and Mauritanians Abroad); diaspora strategy drafted from 2021 with IOM support, \"although it remains unclear whether the strategy has been adopted as of 2025.\"; MESRS 2023 Forum of Mauritanian Diaspora Researchers; \"Remittances as a share of GDP: 0.87%\" (World Bank 2024). WB API BX.TRF.PWKR.DT.GD.ZS MRT 2024 = 0.869003936095877 (lastupdated 2026-11-11)."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "Minimal structured angel investment activity (African Business, 2026)",
+   "note": "None ABAN-listed (2026); 2021 ministry study: angels not yet present",
+   "source": "https://african.business/2026/02/innov-africa-deals/mauritanias-startup-ecosystem-promise-at-the-periphery",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "African Business, 'Mauritania's startup ecosystem: Promise at the periphery' (URL path 2026/02; no on-page date or byline): \"Mauritania has no locally headquartered venture capital funds, minimal structured angel investment activity\". Note: ABAN directory (© 2026) \"75 member networks spanning 37 African countries\"; country filter has no Mauritania (Mauritius 5), no Nouakchott. MTNIMA 'Rapport de la phase I Etape 3', V1.4, Novembre 2021 https://mtnima.gov.mr/wp-content/uploads/2024/05/Rapport-I-3_V1.4-1-1.pdf s.V.8: \"Les Business Angels (BA) ne sont pas encore présents dans les mécanismes de financement.\""
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Kosmos Innovation Center: seed funding for 8 of 16 challenge businesses (2024)",
+   "note": "Oil-and-gas firm; challenge year unstated; amounts undisclosed; no telco/bank funds found",
+   "source": "https://www.kosmosenergy.com/?p=2273",
+   "year": 2024,
+   "value": 8,
+   "unit": "businesses seed-funded, latest KIC Mauritania Innovation Challenge (reported 8 Mar 2024)",
+   "basis": "phase2",
+   "quote": "Kosmos Energy, 'Supporting Women Entrepreneurs in Mauritania' (8 Mar 2024; modified 19 Aug 2024): \"The flagship program at KIC Mauritania is the annual Innovation Challenge.\"; KIC provides \"expert training, mentorship and seed funding through customized programs led by local experts.\"; \"The most recent Challenge featured 16 businesses in either the prototyping or early stages of operation.\"; \"A jury of business leaders and experts chose eight companies to receive seed funding\". No amounts."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Kosmos Innovation Center Mauritania: annual challenge; 96 startups supported since 2018 (2024)",
+   "note": "Training, mentorship, seed funding; DAI-implemented, active 2025; no telco programme found",
+   "source": "https://kosmosenergy.com/?p=2292",
+   "year": 2024,
+   "value": 96,
+   "unit": "startups supported by KIC Mauritania since 2018 (cumulative)",
+   "basis": "phase2",
+   "quote": "Kosmos Energy, 'Seeding Visionary Startups in Mauritania' (12 Jul 2024): \"At the Kosmos Innovation Center (KIC) Mauritania, our signature program is the annual KIC Mauritania Innovation Challenge.\"; for \"entrepreneurs under 40 and operating early-stage startups\"; \"a jury of experts choose a select group of companies to receive seed funding\"; since 2018 KIC Mauritania \"has trained over 400 young entrepreneurs\", \"supported 96 startups\". Note: DAI, 'Ra'idat 2025 Showcases Mauritania's Top Women Entrepreneurs' (11 Aug 2025) https://www.dai.com/news/raidat-2025-showcases-mauritanias-top-women-entrepreneurs: \"DAI-implemented Kosmos Innovation Center (KIC) Mauritania\"; Ra'idat 2025: 300+ applications, 10 finalists, four businesses seed-funded."
+  }
+ },
+ "t3": {
+  "105": "State-led and donor-dependent: the ministry for digital transformation, TECHGHIL and ANRSI drive policy, with World Bank and EU/OACPS support, while private capital and support structures (Hadina RIMTIC, the corporate Kosmos Innovation Center with 96 startups supported since 2018, an announced private Innovation Hub) remain thin."
+ }
+}

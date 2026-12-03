@@ -1,0 +1,177 @@
+{
+ "slug": "eswatini",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "138 researchers per million (2015)",
+   "note": "Latest available; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/SWZ/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2015,
+   "value": 137.91577,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "SWZ|2015|137.91577; UIS 2016+: none; SWZ not in GII 2025 ranking (139)"
+  },
+  "11": {
+   "row": 11,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: IP.PAT.RESD empty for all years",
+   "source": "https://api.worldbank.org/v2/country/SWZ/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": null,
+   "value": null,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "SLE;GMB;ERI;SSD;STP;SWZ date=1960:2025: 396 records all null; mrnev=1 total 0; WIPO 2025 fr/sz.pdf 'Demandes émanant de résidents ⁕'"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.68 (2025)",
+   "note": "B-READY 2025: regulatory framework 59.7, public services 41.1, operational efficiency 60.8",
+   "source": "https://api.worldbank.org/v2/country/SWZ/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.6760979,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "SWZ|2025|-0.6760979; IC.BRE.P1.RF 2025|59.7015050138737; IC.BRE.P2.PS 2025|41.1164306758057; IC.BRE.P3.OE 2025|60.7929588458687"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "12": {
+   "row": 12,
+   "status": "VERIFIED",
+   "finding": "UNESWA–industry project set up i-Lab and Innovation Hub (2021)",
+   "note": "Dated: project 2019–21, report undated; latest available; no spin-off counts",
+   "source": "https://www.raeng.org.uk/media/wyrlp0mj/uneswa_hep-ssa_case-study.pdf",
+   "year": 2021,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "RAEng 'Evaluation of Higher Education Partnerships in sub-Saharan Africa Programme (HEP SSA)' UNESWA case study (undated; project 2019-2021, extended for Covid-19, £193,461), UNESWA hub with industry partners EEC, EPTC, Palfridge, Touch-IT, TECH-SD, RSTP: \"the establishment of the virtual innovation lab (i-Lab), at Eswatini's Royal Science and Technology Park\" ... \"at the university in the newly established Innovation Hub.\"; activities include \"and the establishment of commercialisation infrastructure.\"; \"the University of Eswatini has adopted a strategic plan and appropriate policies to foster innovation and entrepreneurship\". No startup, spin-off, patent, licence or TTO counts reported."
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 4.1% of tertiary graduates (2006)",
+   "note": "Latest available; 2015 zero unused; WB enrolment 2017: S&E 5%, IT 7%",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=SWZ&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2006,
+   "value": 4.06945,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS release 20261110-392b682a, SWZ: F500600700 1999 4.70701, 2000 6.20621, 2001 4.54545, 2002 4.17827, 2005 6.8599, 2006 4.06945, 2015 0 (NIL). Components 2006: F500 natural sciences 2.38741 + F600 ICT 0 (NIL) + F700 engineering 1.68204 = 4.06945 (sum matches; ICT NIL in every year). 2015: all components 0 (NIL), not used. Note source: WB Eswatini Education Sector Analysis 2021: \"In 2017, enrolment in science and engineering programs and in IT programs at tertiary level only accounted for 5% and 7%\" respectively of total enrolment (enrolment, not graduates)."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "1 PhD conferred by UNESWA (2024)",
+   "note": "Flagship only; one session; lower bound; 39 PhD enrolled (2024)",
+   "source": "https://swazidailynews.com/?p=29930",
+   "year": 2024,
+   "value": 1,
+   "unit": "PhD degrees conferred, UNESWA 42nd graduation (one session)",
+   "basis": "phase2",
+   "quote": "Swazi Daily News (byline Ncaba Ntshakala; page undated), UNESWA 42nd graduation ceremony: graduating \"a total of 1,250 students,\" incl. \"183 certificate holders,\" \"17 diploma recipients,\" \"999 bachelor's degrees,\" \"50 master's degrees,\" and \"one PhD.\" (sum 1,250); \"the first doctoral graduands emerged from the Faculty of Agriculture in 2017.\" Year: companion article https://swazidailynews.com/2024/10/07/king-commands-university-of-eswatini-graduates-to-hit-the-ground-running/amp: \"42nd graduation ceremony\", \"1,250 graduands\", \"the class of 2024\"; MoET Annual Performance Report 2024/25 Table 3 Graduation Statistics for 2024, UNESWA total 1250. Note: same MoET report (ESHEC): \"only 449 students in master's programmes and 39 in PhDs\"; no PhD completions reported."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "Advanced digital skills limited; low STEM enrolment (World Bank, 2025)",
+   "note": "GAIRI 2025 (mirror copy) rank 137/195; IndabaX Eswatini Sep 2025",
+   "source": "https://documents1.worldbank.org/curated/en/099071725023534888/pdf/P508942-744d0258-f610-490e-8dd2-2f7c9928433c.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "World Bank Eswatini Economic Update (Jul 2025), digital skills section: \"The availability of advanced digital skills is limited because of low enrollment in STEM courses\"; \"...but the severe shortage of advanced skills is a major obstacle to its development.\"; MICT plan to \"roll out a nationwide coding school for 300 emaSwati over the next two years.\" Note sources: GAIRI 2025 mirror https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf \"Eswatini 137 16.00 35.45 42.99 34.88 10.61 29.06\"; \"we assess the AI readiness of 195 countries.\"; IndabaX Eswatini https://deeplearningindaba.com/2025/indabax/eswatini/ \"25 Sep - 26 Sep 2025\"."
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "Enactus: 14 active teams, 589 students (2026)",
+   "note": "GDG on Campus UNESWA, 130 members, last events 2024; IndabaX 2025",
+   "source": "https://enactus.org/network/",
+   "year": 2026,
+   "value": 14,
+   "unit": "active Enactus teams (network page undated; year = access date)",
+   "basis": "phase2",
+   "quote": "Enactus network: \"ESWATINI Country Leader: Sabelo Vusie Dlamini Founded: 2002 Active Teams: 14 Students: 589\" (page undated, fetched 1 Dec 2026). GDG https://gdg.community.dev/gdg-on-campus-university-of-eswatini-kwaluseni-eswatini/ : \"GDG on Campus University of Eswatini - Kwaluseni, Eswatini\", \"130 Group Members\", last events 25 Nov-9 Dec 2024 (PHP workshop series). IndabaX Eswatini \"25 Sep - 26 Sep 2025\" (organisers incl. two @uneswa.ac.sz addresses)."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Diaspora Unit in Foreign Affairs ministry (2022); no diaspora policy",
+   "note": "EUDiF factsheet, 2026 update; remittances 0.75% of GDP (2025)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2020/12/CF_Eswatini-v.1.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "EUDiF Eswatini factsheet (\"Original research: AFFORD (2020)\"; \"Editing & update: EUDiF (2026)\"; cites \"2025 The National Labour Migration Policy (NLMP)\" and World Bank 2024 remittances): \"Eswatini has no policy frameworks for diaspora engagement.\"; \"Diaspora Unit within the Ministry of Foreign Affairs and International Cooperation 2022\"; \"The unit aims to advocate for policy development and diaspora engagement\"; \"However, in the NLMP there is mention of a plan to a diaspora engagement policy.\" Older edition CF_Eswatini-v.7.pdf: \"Updated September 2022\". Note: WB BX.TRF.PWKR.DT.GD.ZS SWZ 2025 = 0.74969 (2024 0.686; 2023 1.730), lastupdated 2026-11-11."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "MSME Policy: limited angel investors and seed funds (2025)",
+   "note": "JA Eswatini youth angel network programme (undated); none ABAN-listed",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-02/eswatini_msme_national_policy_2024-2029.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "National MSME Policy 2024-2029 (Ministry of Commerce, Industry and Trade; launched 6 Feb 2025 per UNDP press release), s.6.5.9 Lack of Seed Capital: \"There are limited financial resources available from family and friends and limited other early-stage equity funding options for start-ups, such as seed funds and angel investors.\" Note sources: Eswatini Positive News (undated) https://eswatinipositivenews.com/support-ja-eswatini-angel-investor-network \"called on high-net worth individuals to support the Junior Achievement Eswatini Angel Investor Network Programme\"; ABAN directory \"75 member networks spanning 37 African countries\", no Eswatini/Swaziland, no Mbabane/Manzini."
+  },
+  "22": {
+   "row": 22,
+   "status": "VERIFIED",
+   "finding": "MSME Policy: very few VC/PE deals, mostly locally managed funds (2025)",
+   "note": "No deeptech investor found; Swoop 2026 seed is consumer delivery",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-02/eswatini_msme_national_policy_2024-2029.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "National MSME Policy 2024-2029 (launched 6 Feb 2025), s.6.5.10 Limited Private equity and venture capital funds: \"There is limited private equity and venture capital funding available for growth-stage companies. This is due, in part, to limited exit options, which in most cases are restricted to founder's buy-back and acquisitions. The very few private equity and venture capital deals taking place, usually come from locally managed funds investing for their own balance sheet or clients mandate, usually, an institutional/pension fund investor.\" Note: TechCabal 23 Apr 2026 \"Swoop raises $7.3 million seed for African super app, food delivery first\" (Long Journey, Variant, Version One, Dune Ventures, Soma Capital, Zero Knowledge Ventures, Walter Kortschak, Base Capital) = consumer, off-target."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "38": {
+   "row": 38,
+   "status": "ABSENT",
+   "finding": "None (2025)",
+   "note": "No MSME law; Small Business Act planned; CBE fintech sandbox exists",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-02/eswatini_msme_national_policy_2024-2029.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "National MSME Policy 2024-2029 (Ministry of Commerce, Industry and Trade; launched 6 Feb 2025), Annex Pillar 1 Enabling Business Environment, Baseline: \"Currently no legislation to support growth of MSMEs in the country.\"; Output: \"Enactment of Small Business Act.\"; Activity: \"2. Development of Small Business Act.\"; s.7.4.1 \"development and enactment of Small Business/MSME Act\"; s.8.4 \"i. Enactment of an MSME Business Act.\"; s.7.7.9 \"leveraging sandbox regulations within the Central Bank\". No Startup Act or tabled MSME bill found (searches Dec 2026; 2026 Budget Speech 27 Feb 2026 silent)."
+  }
+ },
+ "t3": {
+  "103": "Risk capital is the binding constraint. The only large disclosed deal is consumer app Swoop's $7.3M seed round (2026). Other finance is small UNDP/RSTP seed grants and DFI or youth-fund loans (FINCORP, YERF); the very few VC/PE deals come mostly from locally managed funds (MSME Policy, 2025), and no deeptech investor, startup or MSME law (a Small Business Act is planned) or STI strategy was found.",
+  "107": "Next, investigate a current STEM graduate share (latest UIS value 4.1%, 2006), a national PhD count (UNESWA conferred one PhD in 2024), RSTP incubatee outcomes, the status of the National Research Council Bill and the planned Small Business Act, and whether Eswatini appears in StartupBlink rankings (it has no GII 2025 profile)."
+ }
+}

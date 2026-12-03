@@ -1,0 +1,153 @@
+{
+ "slug": "seychelles",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: latest SP.POP.SCIE.RD.P6 value 2005; none since",
+   "source": "https://api.worldbank.org/v2/country/SYC/indicator/SP.POP.SCIE.RD.P6?format=json&mrnev=1",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "mrnev=1: SYC|2005|146.54162; UIS RESDEN.INHAB.TFTE only 2005; GII 2025 sc.pdf 2.3.1 n/a"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 21.3% of tertiary graduates (2025)",
+   "note": "Share; GII 27.2% (2023); UniSey 1,859 graduates cumulative to 2021",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=SYC&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 21.32797,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "SYC|2025|21.32797"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score 0.31 (2025)",
+   "note": "B-READY 2025: regulatory framework 58.7, public services 39.1, operational efficiency 57.3",
+   "source": "https://api.worldbank.org/v2/country/SYC/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": 0.3148438,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "SYC|2025|0.3148438; IC.BRE.P1.RF 2025|58.729282330324; IC.BRE.P2.PS 2025|39.0920430495431; IC.BRE.P3.OE 2025|57.3487173985264"
+  },
+  "14": {
+   "row": 14,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No page states absence of doctoral graduates or programmes for Seychelles (ruling 7). Nation 9 Apr 2024: 'The University of Seychelles launched its first Doctoral degree - the Doctor of Business Administration (DBA)' (UniSey-level only; no country statement; paywalled after lead). UniSey DBA page: 'completed in a minimum of 3 years'; 'Programme Commencement: 28th July'. State House 3 Dec 2024: '90 students were awarded their certificates, diplomas, and degrees at both undergraduate and postgraduate levels' (no doctorate). National HE statistics search: no graduates-by-level table."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "Only 6% of tertiary graduates specialize in ICT (World Bank, 2026)",
+   "note": "Data year unprinted; UIS ICT 5.8% (2025); GAIRI D&D 11.77 (mirror copy)",
+   "source": "https://documents1.worldbank.org/curated/en/099100726053521931/pdf/P519389-3686ebf0-3571-42c6-8a87-daf4b73c4551.pdf",
+   "year": 2026,
+   "value": 6,
+   "unit": "% of tertiary graduates specializing in ICT (WB PID; data year not printed)",
+   "basis": "phase2",
+   "quote": "WB PID 'Seychelles Transformative and Resilient Inclusive Digital Economy (P519389)', 'Date Prepared/Updated: 05-Oct-2026 | Report No: PIDDC01797': 'Only 6 percent of tertiary graduates specialize in ICT, 59 percent of firms have a website, and there are no tech hubs or incubators, limiting productivity, diversification and jobs.' (no year or footnote for the figure). UIS FOSGP.5T8.F600 SYC: 2025 5.83501; 2024 3.125; 2023 5.86957. GAIRI 2025 (8th ed., 'published in January 2026', 195 countries, nanet mirror): 'Seychelles 140 8.00 43.75 39.66 26.98 11.77 25.67'."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "National Diaspora Policy launched (Jul 2024); Consular Diaspora Affairs Division",
+   "note": "Foreign Affairs & Diaspora ministry (2026); remittances 0.52% of GDP (2025)",
+   "source": "https://statehouse.gov.sc/news/6203/launching-of-the-seychelles-national-diaspora-policy",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative (policy + agency)",
+   "basis": "phase2",
+   "quote": "State House, 30 Jul 2024: 'in collaboration with the Consular Diaspora Affairs Division of the Department of Foreign Affairs' ... 'officially launched the Seychelles National Diaspora Policy this morning'; Diaspora Capital for Development pillar: engaging diaspora investment; 'heritage tourism, conservation and mentorship programs' (aims). Nation 8 Aug 2026: 'Minister for Foreign Affairs & the Diaspora'; IOM 'support in developing the Seychelles National Diaspora Policy, launched in July 2024.' WB BX.TRF.PWKR.DT.GD.ZS SYC (lastupdated 2026-11-11): 2025 0.523919139479008."
+  },
+  "23": {
+   "row": 23,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Big Deal 2025ir2 (13 Jan 2026) text: no Seychelles; 'another 6 saw some minimal deal activity'; 'In 26 country though, we were not able to identify any deal above $100k' (countries only on map image; Seychelles band unresolved). Partech 2025: Seychelles only in 'Mango Network's US$13.5M Series D round, despite its Seychelles HQ, was not counted'. Press search: only Fusepay US$350k pre-seed (single deal, no tracker total)."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Nouvobanq sponsored R100,000 prize in tech start-up pitching contest (2023)",
+   "note": "Latest available; Nouvobanq a government JV bank; MCB in 2026 blue-economy challenge",
+   "source": "https://www.nation.sc/articles/17082/seybookingcom-wins-pitching-competition",
+   "year": 2023,
+   "value": 100000,
+   "unit": "SCR grand prize sponsored by Nouvobanq (tech start-up pitching competition)",
+   "basis": "phase2",
+   "quote": "Seychelles Nation, 10 March 2023 (Diane Larame): 'to claim the grand prize of R100,000 sponsored by Nouvobanq.'; winner 'beat 10 other tech start-ups'; 'organised jointly by the United Nations International Trade Centre based in Geneva' with DSTI; 'being funded by United Kingdom's Foreign, Commonwealth and Development Office' ... 'in partnership with DSTI and Nouvobanq.' SNA 11 Oct 2024: Nouvobanq 'a joint venture between the Seychelles' government and Standard Chartered Bank'; Standard Chartered '22 percent minority shareholding'. Nation 6 Feb 2026 (https://www.nation.sc/articles/29279/young-entrepreneurs-take-on-blue-economy-challenges-in-national-business-competition): Department of Blue Economy 'has launched' the 'Blue Economy Business Challenge Fund competition' with Empowering Seychelles Blue Economy Entrepreneurs, Enterprise Seychelles Agency and Mauritius Commercial Bank as collaborators; no amounts visible (paywalled)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No page states zero exits for Seychelles. Big Deal 2025ir2: no exits by country. TechCabal 2025 M&A roundup: no Seychelles in 9 visible deals. Press search (Dec 2026): no Seychellois startup acquisition. Adjacent, off-target (ruling 13): Seychelles-registered crypto exchange Blockfinex bought Nigeria's Fluidcoins (2023)."
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "Airtel Tier III (2021) and C&W (2024) data centres; no HPC found",
+   "note": "Two govt data centres planned (2026); GAIRI AI infrastructure 43.75 (mirror copy)",
+   "source": "https://nation.sc/articles/24190/cable--wireless-inaugurates-state-of-the-art-data-centre",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "Nation 22 Nov 2024: 'Cable and Wireless Seychelles proudly inaugurated the state-of-the-art Bon Espoir Data Centre last Friday' (specs paywalled). Nation 16 Jul 2021 (https://nation.sc/articles/9771/airtel-seychelles-opens-new-tier-three-data-centre): 'its newly-built state-of-the-art Tier Three Data Centre at Persévérance'; 'a data storage centre'. wearetech 31 Oct 2026: 'Seychelles plans to establish a sovereign cloud platform and two data centers'; agencies 'continue to operate without a shared cloud infrastructure'; no schedule or budget. GAIRI 2025 (nanet mirror): Seychelles AI Infrastructure 43.75."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Firm-level technology adoption is lagging compared to high-income country peers (2024)",
+   "note": "59% of firms have a website (WB PID 2026); BlueTech priority use-case",
+   "source": "https://documents1.worldbank.org/curated/en/099062824140525944/pdf/BOSIB1ef7c0d1f09e1b8e51ad7b97ff288d.pdf",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "World Bank Group, 'COUNTRY PARTNERSHIP FRAMEWORK FOR THE REPUBLIC OF SEYCHELLES FOR THE PERIOD FY25-FY30', 'June 25, 2024', 'Report No. CPF0000014', para 24: 'Firm-level technology adoption is lagging compared to high-income country peers'; 'there are few data and metrics to track digital adoption in the private sector'; para 45: 'strengthening high-impact use-cases in key sectors such as BlueTech'. Same text on the finance.gov.sc copy. WB PID P519389 (05-Oct-2026): '59 percent of firms have a website'."
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "BTI Incubator 12-month cohort; blue technology among eligible areas (2026)",
+   "note": "One of four themes; marine biotech, smart buoys; prototyping seed fund",
+   "source": "https://seyccat.org/?p=3724",
+   "year": 2026,
+   "value": null,
+   "unit": "programme (qualitative)",
+   "basis": "phase2",
+   "quote": "SeyCCAT, 'Seychelles launches an incubator for coral-positive and nature-based enterprises' (undated; info sessions 18-19 Aug, deadline 15 September 2026): NISTI launched the Business, Technology & Innovation Incubator (BTI) under SeyCCAT's Ocean's Resolve Programme, backed by GFCR and the GOS-GEF-UNDP GEF 7 Blue Economy Project; areas: coral-positive tourism, nature-based solutions, circular economy, 'Blue technology (water quality monitoring, marine biotechnology, smart marine buoy systems)'; 'competitive access to the BTI Seed Fund for prototyping and piloting'; 12-month cohort; ventures must be Seychelles-owned."
+  }
+ },
+ "t3": {
+  "105": "A small, state-led model: the BTI Incubator (DSTI, 2022, one staff member; NISTI opened a 12-month cohort with a prototyping seed fund in 2026), the revised Seed Capital Grant Scheme (May 2026) and the COMFWB hub due mid-2027, supported by AfDB, UNDP and UNCTAD. Startup rankings for Victoria are inflated by offshore crypto and fintech registrations; Fusepay ($350K pre-seed) is the main local raise found.",
+  "107": "Confirm the 2026 ministry placement of NISTI (which now runs the BTI Incubator; DSTI in 2022) and the new ITI portfolio's plans, obtain post-2016 R&D and researcher data and any doctoral graduate count (the STEM share is known: 21.3% of graduates, 2025), and track BTI and COMFWB hub tenants and any local deeptech ventures."
+ }
+}

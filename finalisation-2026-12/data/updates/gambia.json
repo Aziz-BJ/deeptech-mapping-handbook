@@ -1,0 +1,189 @@
+{
+ "slug": "gambia",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.07% of GDP gross expenditure on R&D (2018)",
+   "note": "0.08% in 2011; Gambia not ranked in GII 2025",
+   "source": "https://api.worldbank.org/v2/country/GMB/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrnev=3",
+   "year": 2018,
+   "value": 0.06933,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "GMB|2018|0.06933; 2011|0.0848; GMB not in GII 2025 ranking; MoHERST claim removed (moherst.gov.gm is a banned/compromised domain)"
+  },
+  "11": {
+   "row": 11,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: IP.PAT.RESD empty for all years",
+   "source": "https://api.worldbank.org/v2/country/GMB/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": null,
+   "value": null,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "SLE;GMB;ERI;SSD;STP;SWZ date=1960:2025: 396 records all null; mrnev=1 total 0; WIPO 2025 gm.pdf 'Resident applications ⁕'"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 49.5% of population (2024)",
+   "note": "Up from 36.0% (2020); ITU via World Bank",
+   "source": "https://api.worldbank.org/v2/country/GMB/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 49.49430084,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "GMB|2024|49.49430084"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.64 (2025)",
+   "note": "B-READY 2025: regulatory framework 54.0, public services 27.2, operational efficiency 45.8",
+   "source": "https://api.worldbank.org/v2/country/GMB/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.6444575,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "GMB|2025|-0.6444575; IC.BRE.P1.RF 2025|53.9739746595997; IC.BRE.P2.PS 2025|27.2192630671797; IC.BRE.P3.OE 2025|45.7906403694662"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: UIS STEM share unreliable; 54.1% (2011), 2.4% (2025)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=GMB&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "UIS FOSGP.5T8.F500600700 GMB: 2004|20; 2011|54.13648; 2025|2.36626. Components: F500 natural sciences 2011|0 (NIL), 2025|0 (NIL); F600 ICT 2011|48.49409, 2025|1.40604; F700 engineering 2011|5.64239, 2025|0.96022. Lead ruling 15: both points contradicted by own breakdown; no GII profile; no national field counts (GBoS, NAQAA dashboards JS-only)"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "5 PhD graduates at UTG, Public Administration (2021)",
+   "note": "Flagship only; one session, lower bound; latest available; 2026 Law PhDs uncounted",
+   "source": "https://thepoint.gm/africa/gambia/headlines/1st-home-grown-phd-students-graduate-as-utg-holds-13th-convocation",
+   "year": 2021,
+   "value": 5,
+   "unit": "PhD graduates (one UTG convocation)",
+   "basis": "phase2",
+   "quote": "The Point, 1 Mar 2021: \"We will make history today by conferring the Doctor of Philosophy degree in Public Administration on these five gallant candidates\"; 13th convocation, 973 graduates. Standard, 4 May 2026: \"the university's first PhD graduates in law\" (no count)"
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 rank 153/195; Development & Diffusion pillar 10.31",
+   "note": "GAIRI 2025 (mirror copy); IndabaX at UTG 2023; GDG Banjul 1,129 members",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 10.31,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "basis": "phase2",
+   "quote": "p.62: \"Gambia (Republic of The) 153 15.50 32.99 37.79 15.32 10.31 33.01\"; p.59 header \"Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience\"; \"we assess the AI readiness of 195 countries\". IndabaX 2023 (deeplearningindaba.com/2023/indabax/gambia/): host \"University of the Gambia\", \"Number of Attendees: 75\". GDG Banjul (gdg.community.dev/gdg-banjul/): \"1129 Group members\", DevFest Banjul 2026 \"AI and the Agentic Era\""
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "UTG Google Developer Student Club (active Jan 2024); IndabaX at UTG (2023)",
+   "note": "Later activity not found; USET pitch, 7 student teams; FIRST Global school team (2025)",
+   "source": "https://gdsc.community.dev/events/details/developer-student-clubs-university-of-the-gambia-presents-introduction-to-javascript-and-react/",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "GDSC event page (Introduction to JavaScript and React): \"Thursday, January 25, 2024\", venue \"University of The Gambia\" / \"UTG Peace Build Kanifing Campus, Kanifing\"; roles \"GDSC Lead\", \"Backend co-lead\", \"Frontend co-lead\", \"Mobile development team lead\", \"Planning and Management team lead\". Earlier event (https://gdsc.community.dev/events/details/developer-student-clubs-university-of-the-gambia-presents-tech-talk-why-we-code/): \"Tech Talk (Why we code)\", \"Saturday, September 9, 2023\", \"University of The Gambia, kanifing, Serrekunda\", \"GDSC LEAD\". No GDG on Campus UTG page found after the 2024 rename (two searches, Dec 2026). IndabaX 2023 (deeplearningindaba.com/2023/indabax/gambia/): host \"University of the Gambia\", \"25 Jul - 27 Jul 2023\", \"Number of Attendees: 75\"; IndabaX 2026 lists \"Gambia\". USET Innovation Week report: \"seven project proposals were submitted by students from the USET College of Science and Engineering\" (24-28 Feb 2025). first.global: \"Team Gambia 2025 brings together 23 high school students from across The Gambia.\""
+  },
+  "22": {
+   "row": 22,
+   "status": "VERIFIED",
+   "finding": "Venture-capital drought; angel network GAIN only beginning to build deal flow (2025)",
+   "note": "TechCabal; GAIN's only deal non-digital (WB 2021); no 2025 deal ≥US$100k",
+   "source": "https://techcabal.com/2025/11/05/how-gambias-farm-fresh-is-evolving-into-a-tech-enabled-food-distribution-platform/",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "TechCabal, 5 Nov 2025: \"This reflects the wider venture-capital drought in The Gambia.\"; \"There are a few VC firms operating locally\" (none named); \"The few available channels, such as the Gambia Angel Investors Network (GAIN),\" \"are only beginning to build investor confidence and deal-flow capacity.\"; \"Most startups still depend on donor programmes like the Youth Empowerment Project\". WB DE4A (2021) p.122: \"GAIN's investment portfolio includes only one non-digital business\"; p.123: \"absent venture capital (VC) culture in The Gambia\". Big Deal 2025 map: no deal above US$100k (R23)"
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "10 tracked startups (StartupList Africa, 2026)",
+   "note": "No rounds disclosed; ~25 founders, mostly AI-driven, got Google AI credits (2026)",
+   "source": "https://www.startuplist.africa/countries/gambia",
+   "year": 2026,
+   "value": 10,
+   "unit": "startups tracked (StartupList Africa)",
+   "basis": "phase2",
+   "quote": "\"StartupList Africa tracks 10 Gambia startups.\" (updated 1 Dec 2026): InnovaRx Global Health, Deka, Tenders.GM, Norex Africa, Indil, HEREIQ, Farm Fresh, CONNEKT, Limitlast, Nextus; all \"No rounds\"; none AI, biotech, hardware or climate. Standard, 6 May 2026: \"About 25 Gambian startup founders gained access to $350,000 in Google AI credits\"; \"most of them are AI-driven\""
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "MRC Unit The Gambia (LSHTM) runs Fajara-based research HPC systems (2024)",
+   "note": "MRCG Data Science Cluster HPC Centre since 2022; QGroup data centre opened 2026",
+   "source": "https://jobs.lshtm.ac.uk/Upload/vacancies/files/5566/MRCG%20Research%20Compute%20officer%20(HPC)%20-%20JD.pdf",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "LSHTM job description \"Research Compute Officer (HPC)\", \"Date compiled: November 2024\", location \"Fajara, The Gambia\", \"fixed term until 31 March 2027\": \"Responsible for supporting and developing MRCG@LSHTM's Fajara-based HPC systems\"; \"supports and manages MRCG@LSHTM's high-performance computing (HPC) and cloud solutions\"; \"Administer job-scheduling and cluster management software\". MRCG platforms page (https://www.lshtm.ac.uk/research/units/mrc-gambia/platforms, undated): \"The Data Science Cluster (DSC), established in January 2022, is an amalgamation of four entities at MRCG at LSHTM\" incl. \"the High Performance Computing (HPC) Centre\"; DSC \"is supporting over 95% of research here\"; no capacity figures. The Point 30 Apr 2026: \"In this facility stands The Gambia's first Data Centre\" (QGroup House); billionaires.africa 7 May 2026: \"QGroup did not disclose the building's size, capacity or specifications.\" WB DE4A (2021) p.51: \"the GoTG has recently constructed a Tier-3 data center\", \"managed by Gamtel\", \"usage appears limited\""
+  },
+  "45": {
+   "row": 45,
+   "status": "VERIFIED",
+   "finding": "Gambia Submarine Cable Company: PPP SPV, private sector owns ≥51% (2021)",
+   "note": "Latest available; GSC operates ACE landing station; UNDP–Africell UniPod connectivity deal (2026)",
+   "source": "https://thedocs.worldbank.org/en/doc/1f7221545bf1b7c89b850dd85cb409b0-0400072021/related/The-Gambia-Digital-Economy-Diagnostic-Report-Final.pdf",
+   "year": 2021,
+   "value": 51,
+   "unit": "% minimum private-sector ownership of GSC",
+   "basis": "phase2",
+   "quote": "WB DE4A pp.42-43: \"Subsequently, the GoTG established the Gambia Submarine Cable Company Limited (GSC)\", \"at least 51 percent of which is owned by the private sector\", \"as a special purpose vehicle (SPV) or a member-owned cooperative form of a public-private partnership (PPP)\"; \"The GSC acquired, owns, and operates the submarine cable landing station\". UNDP, 29 Jan 2026: \"The United Nations Development Programme (UNDP) and Africell are teaming up\"; \"essential digital connectivity services to the UniPods, including 4G MiFi devices\""
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Embryonic digital economy; business digital adoption comparatively low (2021)",
+   "note": "WB DE4A, latest available; uptake rising: finance, ICT; no advanced-tech demand found",
+   "source": "https://thedocs.worldbank.org/en/doc/1f7221545bf1b7c89b850dd85cb409b0-0400072021/related/The-Gambia-Digital-Economy-Diagnostic-Report-Final.pdf",
+   "year": 2021,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "WB DE4A p.14: \"digital economy remains embryonic\"; \"uptake of digital technologies has been rising among enterprises\" \"particularly by companies offering financial and ICT services.\"; p.127: \"Adoption of digital technologies amongst businesses in The Gambia remains comparatively low\"; p.96: \"remains predominantly cash based\"; p.101: \"As of June 2019, there are only about 135 point-of-service (POS) terminals installed in merchants\""
+  }
+ },
+ "t3": {
+  "105": "A donor- and hub-led model: internet penetration is 49.5% (2024), manufacturing is only 1.5% of GDP (2024), and the only HPC identified is the research HPC Centre at MRC Unit The Gambia (LSHTM, 2022). Support comes from a few hubs (Startup Incubator Gambia, The Disruptive Lab, UNDP Accelerator Lab) and USET's new World Bank-funded engineering labs.",
+  "107": "Next: track NRIF disbursements and the NSTIP 2027–2035, the AIMS satellite centre, and USET engineering output. Also look for STEM graduate, national PhD and patent data, which are largely missing, and for funding rounds among the 10 startups StartupList tracks (none disclosed)."
+ }
+}

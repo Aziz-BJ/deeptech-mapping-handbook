@@ -1,0 +1,177 @@
+{
+ "slug": "madagascar",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.01% of GDP (2017)",
+   "note": "Down from 0.10% (2010)",
+   "source": "https://api.worldbank.org/v2/country/MDG/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=15",
+   "year": 2017,
+   "value": 0.01275,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "MDG|2017|0.01275; 2016|0.01264; 2010|0.09903; GII 2025 2.3.2 0.01 r113 (2017)"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "33 researchers per million (2018)",
+   "note": "Up from 24 (2016)",
+   "source": "https://api.worldbank.org/v2/country/MDG/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2018,
+   "value": 32.94427,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "MDG|2018|32.94427; 2017|29.61421; 2016|23.87432; GII 2025 2.3.1 32.94 r99 (2018)"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 22.9% of tertiary graduates (2024)",
+   "note": "Share, not headcount; GII 2025: 24.2% (2023)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=MDG&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2024,
+   "value": 22.90176007,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "MDG|2024|22.90176007"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.83 (2025)",
+   "note": "B-READY 2025: regulatory framework 60.4, public services 33.4, operational efficiency 50.0",
+   "source": "https://api.worldbank.org/v2/country/MDG/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.8332701,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "MDG|2025|-0.8332701; IC.BRE.P1.RF 2025|60.372404878521; IC.BRE.P2.PS 2025|33.3964677529261; IC.BRE.P3.OE 2025|49.9548165615776"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "4 doctoral theses defended over two days, IHSM Toliara (2025)",
+   "note": "One session; lower bound; IHSM doctoral school: 50 theses since 2011",
+   "source": "https://www.lexpress.mg/2025/05/toliara-quatre-nouveaux-docteurs-en.html",
+   "year": 2025,
+   "value": 4,
+   "unit": "doctoral theses defended in one session (lower bound)",
+   "basis": "phase2",
+   "quote": "L'Express de Madagascar, 'TOLIARA - Quatre nouveaux docteurs en sciences marines' (credited Mirana Ihariliva; the page prints a time only, '05:43'). Blogger feed https://www.lexpress.mg/feeds/posts/default?alt=json&q=%22Quatre+nouveaux+docteurs%22 gives 'published' 2025-05-06T05:43:00.000+03:00 for this URL. 'Quatre doctorants ont soutenu leur thèse avec la mention « Très bien avec les félicitations du jury »'; defences 'mardi et mercredi derniers' (i.e. 29-30 Apr 2025) 'à l'Institut halieutique et des sciences marines (IHSM) de Toliara'; four candidates named (Aina Le Don Nomenisoa, Rodine Claudia, Fidèle Rakotonjanahary, Max Lahitsiresy Gasimandova); 'Depuis sa création en 2011, l'École doctorale a vu la soutenance de cinquante thèses de doctorat et de dix HDR.' Ruling 11 single-session count (one defence round over two days). UIS: no ISCED 8 graduate count (Phase 1). Researcher's MESUPRES 'Doctorat' 444 (2020) rejected: same series gives 1 338 (2017) vs doctoral enrolment in the six public universities of 1 054 (2016-17) and 620 (2017-18)."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 rank 168/195; Development & Diffusion pillar 11.93/100",
+   "note": "GAIRI 2025 (mirror copy); IndabaX listing only; UNDP: 51% report staff shortage",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 11.93,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "basis": "phase2",
+   "quote": "GAIRI 2025 mirror: header 'Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience'; 'Madagascar 168 0.00 27.37 30.16 30.87 11.93 19.54'; 'In this year's edition, we assess the AI readiness of 195 countries.'; 'This version was published in January 2026.'; D&D: 'a mature AI sector ... backed up by sufficient human capital'. IndabaX 2026 'IndabaX Participating Countries' lists 'Madagascar' (48 countries). UNDP DRA p.37: '51 % des répondants signalent une pénurie majeure dans presque tous les domaines'; 'La disponibilité de personnel qualifié constitue un enjeu majeur pour exécuter la stratégie numérique.'"
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "ENI robotics club Cerise to represent Madagascar at Robotex, Seoul (2026)",
+   "note": "ENI and IT University teams in PARC 2026 final; IndabaX listed",
+   "source": "https://newsmada.com/?p=192786",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "Newsmada, 25 août 2026: 'Concours robotique de Séoul: Cinq étudiants de l'ENI représenteront Madagascar'; 'Cinq étudiants de l'Ecole nationale d'informatique (ENI) de l'université de Fianarantsoa'; 'Club de l'électro-robotique et des systèmes embarqués' (Cerise); 'au prochain concours Robotex International 2026, du 25 au 30 novembre à Séoul'. Newsmada 3 Nov 2026 (?p=201936): 'L'équipe «Mazavaloha» de l'Ecole nationale d'Informatique (ENI) de Fianarantsoa'; 'l'équipe «Fosa», composée d'étudiants de l'IT University'; 'se sont qualifiées pour la grande finale du «Pan African Robotics Competition 2026 (Parc 2026)»'. IndabaX 2026 page lists 'Madagascar'."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Diaspora Directorate (MFA, 2015); diaspora engagement policy adopted 2021",
+   "note": "AFD TADY to mobilise 20 diaspora experts; remittances 3.1% of GDP (2025)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2021/10/CF_Madagascar-v.2-2.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative (agency + policy)",
+   "basis": "phase2",
+   "quote": "EUDiF Madagascar factsheet, 'Editing & update:' 'EUDiF (2026)': 'The Diaspora Directorate was established within the MFA in 2015.'; LPNED 'formally adopted by the Council of Ministers on 17 February 2021'. Expertise France TADY page: 'Agence Française de Développement'; EUR 7m; 6 Jun 2023 to 6 Jun 2027; 'Ongoing'; '20 experts from the diaspora will be mobilised to support the private sector'. WB BX.TRF.PWKR.DT.GD.ZS MDG (lastupdated 2026-11-11): 2025 3.14147286091497."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Researcher's ANKA item ruled off-target: CrossBoundary release 15 Jan 2026: 'completed the acquisition of an asset company owning four operational mini-grid projects'; 'CrossBoundary Access becomes new majority shareholder alongside ANKA which remains a shareholder of the asset company'; 'first phase of the US$20 million partnership' (infrastructure asset sale, no startup acquired). Baobab+ (BioLite controlling stake, May 2025): 'the Paris-based financial services company that founded Baobab+ in 2015'; 'operates in Senegal, Ivory Coast, Nigeria and Madagascar' (multi-country, not a Madagascar startup; Oolu precedent). Checker's checks: Big Deal 2025ir2 (13 Jan 2026) no Madagascar, no exits by country; Condia 'Top 10 acquisitions in 2025' (15 Dec 2025) Madagascar only as acquirer ('Madagascar-based AXIAN Telecom completed its $63 million acquisition of Wananchi Group'); EN press search: no Malagasy startup acquired."
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "Antananarivo: two data centres referenced, one operational (UNDP DRA 2025)",
+   "note": "No HPC found; national data centre use limited; GAIRI infrastructure 27.37 (mirror copy)",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "UNDP 'Madagascar Digital Readiness Assessment' ('Copyright © PNUD 2025'): p.55 'Deux data centers sont référencés à Antananarivo'; p.15 'deux data centers sont référencés'; p.67 'L'infrastructure de données repose sur un unique centre de données opérationnel' ... 'un seul point d'échange internet (IXP), tous deux situés à Antananarivo'; p.18 'Le Data Center national, mis en place dans le cadre du projet MRTAM, constitue une avancée importante' ... 'son exploitation demeure limitée'. GAIRI 2025 mirror 'Madagascar 168 0.00 27.37 ...' (AI Infrastructure = 'adequate compute capacity and enabling technical infrastructure'). iRENALA services list: no HPC, cluster or GPU."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Orange Summer Challenge: 32 youths built prototypes in three months (2025)",
+   "note": "Orange Madagascar/ODC; HI-IMPACT industry–research co-development call (2026); GII university–industry rank 123/139",
+   "source": "https://fr.allafrica.com/stories/202511110216.html",
+   "year": 2025,
+   "value": 32,
+   "unit": "participants building prototypes (Orange Summer Challenge Madagascar 2025)",
+   "basis": "phase2",
+   "quote": "allAfrica 202511110216 (Nov 2025): 'Orange Madagascar a clôturé l'édition nationale du Orange Summer Challenge'; 'GazNika remporte l'édition 2025 du Orange Summer Challenge'; 'au terme de trois mois d'innovation'; '32 jeunes, choisis pour leur potentiel et leur créativité, ont rejoint quatre équipes pluridisciplinaires'; 'ont transformé des concepts en prototypes fonctionnels'; 'plus de 400 candidats'. Midi Madagasikara via allAfrica 8 Oct 2026 (202610080555): HI-LAB / HI-IMPACT 'porté par le MESUPRES, le MIDSP et le Syndicat des industries de Madagascar'; 'Les entreprises pourront soumettre leurs besoins technologiques'; 'pour du codéveloppement ou la recherche d'un premier client'. GII 2025 mg.pdf: '5.2.2 University–industry R&D collaboration† 14.5 123'; 139 economies."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Under 0.1% of Africa's AI job postings analysed (GSMA, 2026)",
+   "note": "Smartech study, Mar 2026; only 25.3% of firms have websites (UNDP 2025)",
+   "source": "https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/10/GSMA-Digital-Economy-Madagascar-Report-ENG.pdf",
+   "year": 2026,
+   "value": 0.1,
+   "unit": "% of Africa AI job postings analysed (upper bound)",
+   "basis": "phase2",
+   "quote": "GSMA 'Madagascar digital economy: Policy reforms that will drive Madagascar's digital future', Box 14 'Skills for the future – GSMA study of AI talent in Africa' (p.64): 'AI talent regional champions are Ghana, Nigeria and Egypt.' 'Madagascar accounts for less than 0.1% of the AI job postings and of the code repositories analysed.'; workstream 'mapped AI job postings, research output and open-source activity across the continent'; 'Source: GSMA (2026i).' Reference: 'Talent Landscape Mapping and Pathways: African AI/LLM Initiative, Talent Workstream, report prepared by Smartech Global for the GSMA, March 2026.' UNDP DRA p.23: 'seuls 25,3 % des entreprises disposent d'un site web, bien en deçà de la moyenne régionale (38,8 %)'."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Orange Summer Challenge teams guided by ODC and technical-partner mentors (2025)",
+   "note": "Programme mentoring; no standing mentor network; UN-run energy incubator offers strategic mentoring (2025)",
+   "source": "https://fr.allafrica.com/stories/202511110216.html",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (programme mentoring)",
+   "basis": "phase2",
+   "quote": "allAfrica 202511110216 (Nov 2025): 'Encadrées par des mentors et des formateurs d'Orange Digital Center et de partenaires techniques'; 'ont transformé des concepts en prototypes fonctionnels'; 'au terme de trois mois d'innovation'; mentors not named or counted. allAfrica 202508130218 (Aug 2025): Incubateur d'Énergie Durable 'mis en oeuvre par le PNUD, l'UNCDF et l'ONUDI, avec l'appui du Joint SDG Fund'; 'Cela comprend des formations, un mentorat stratégique, un coaching personnalisé et des opportunités de réseautage.' Endeavor local offices: 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'"
+  }
+ },
+ "t3": {
+  "105": "A donor- and telco-led model concentrated in Antananarivo (Habaka, Orange Digital Center/Orange Fab, FabLab at the University of Antananarivo). Internet use is only 18.7% (2024), ICT access ranks 137/139, and no HPC or AI compute was found (two data centres are referenced in Antananarivo, one operational; UNDP, 2025).",
+  "107": "Investigate small startup deals (Big Deal recorded none of US$100k or more in 2025), any startup exits (none found, Dec 2026) and gender data; whether the Startup Act is adopted; the AI institute feasibility study; and deeptech potential in solar mini-grids, agri-data and biomedical research building on Institut Pasteur."
+ }
+}

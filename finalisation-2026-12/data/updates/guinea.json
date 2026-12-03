@@ -1,0 +1,178 @@
+{
+ "slug": "guinea",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/GIN/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no GIN record (control returned data); GII 2025: 2.3.2 n/a"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/GIN/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no GIN record (control returned data); GII 2025: 2.3.1 n/a"
+  },
+  "7": {
+   "row": 7,
+   "status": "VERIFIED",
+   "finding": "~55 S&E journal articles (2023)",
+   "note": "World Bank fractional count; ~50 in 2022",
+   "source": "https://api.worldbank.org/v2/country/GIN/indicator/IP.JRN.ARTC.SC?format=json&mrv=15",
+   "year": 2023,
+   "value": 54.9,
+   "unit": "S&E journal articles (fractional count)",
+   "basis": "phase1",
+   "quote": "GIN|2023|54.9; GIN|2022|50.37"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "3 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/fr/gn.pdf",
+   "year": 2025,
+   "value": 3,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Profil 2025 (11/2026): 'Demandes émanant de résidents 3 ↑50%'; OAPI résident 3; en/gn.pdf still edition 2024 (2)"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 23.0% of tertiary graduates (2020)",
+   "note": "Share, not headcount; matches GII 2025 (23.0%, 2020)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=GIN&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2020,
+   "value": 22.98088356,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "GIN|2020|22.98088356"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.95 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/GIN/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.9512821,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "GIN|2025|-0.9512821; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$1M–10M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; amount not itemised",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 1M–10M",
+   "basis": "phase2",
+   "quote": "Map legend '$1m to $10m'; text: 'An additional 8 markets attracted between $1m and $10m in funding'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "34 doctoral graduates nationally (2023/24)",
+   "note": "Research doctorates, all fields (MESRSI definition); 8 STEM/health, computed from Tableau 11.4",
+   "source": "https://www.stat-guinee.org/images/Documents/Publications/INS/annuelles/annuaire/Annuaire_Statistique_2024_INS_VF1.pdf",
+   "year": 2024,
+   "value": 34,
+   "unit": "doctoral graduates (Doctorat), national, all fields, academic year 2023-24",
+   "basis": "phase2",
+   "quote": "INS Annuaire statistique 2024, ch. 11: \"Tableau 11. 4:Nombre de diplômés en 2023-2024\"; columns Master / Doctorat / Total (Homme, Femme); \"Total général 392 105 30 4 422 109\" (Doctorat 30 H + 4 F = 34); domain rows Doctorat: 02 Maths-Physique-Chimie 3/0, 03 Sciences de la Nature et Agronomie 2/0, 06 Médecine-Pharmacie-Odontostomatologie-vétérinaire 2/1, 07 Sciences et Techniques de l'Ingénieur 0/0 (= 8); \"Source : BSD de l'enseignement supérieur et de la Recherche scientifique\". Definition, MESRSI Annuaire 2022-2023 (https://stat-guinee.org/images/Documents/Publications/SSN/mesrs/Annuaire_statistique_2022_2023_MESRSI.pdf): \"Doctorat : C'est une formation à la recherche, par la recherche et pour le développement et l'innovation.\""
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Guinea Business Angel Investor Network, Conakry (2025)",
+   "note": "ABAN profile blank; angel networks nascent in Guinea (WB DE4A, 2020)",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 1,
+   "unit": "angel networks (ABAN member directory)",
+   "basis": "phase2",
+   "quote": "ABAN directory (© 2026): \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; country filter \"Guinea 1\", \"Guinea Bissau 0\"; city filter \"Conakry 1\". ABAN REST API (https://abanangels.org/wp-json/wp/v2/network_directory?search=guinea&per_page=50): id 558, date \"2025-07-11T11:48:06\", title \"Guinea Business Angel Investor Network\", \"network_country-guinea\", \"network_city-conakry\", content empty. Note: WB DE4A Guinea (© 2020) p.66 \"Les réseaux d'investisseurs providentiels et les fonds de capital-risque\" ... \"naissants en Guinée\"; p.70 \"sont à une phase embryonnaire en Guinée\"."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "38": {
+   "row": 38,
+   "status": "VERIFIED",
+   "finding": "Legal framework does not meet digital industries' needs; startup law recommended (2020)",
+   "note": "WB DE4A, latest available; MSME charter exists; research-innovation law voted Oct 2025",
+   "source": "https://thedocs.worldbank.org/en/doc/1f27e46f67848dbf244c2e7a523ef521-0200022021/original/Guinea-DE4A-Final-French-CLEAN-07042021.pdf",
+   "year": 2020,
+   "value": null,
+   "unit": "startup regulation (qualitative)",
+   "basis": "phase2",
+   "quote": "World Bank Group, « Économie numérique pour l'Afrique (DE4A) : Etude diagnostique de la Guinée – Rapport » (© 2020). p.63: \"Le cadre juridique actuel ne répond pas aux besoins des industries numériques\"; p.63: \"Les politiques conçues pour stimuler l'investissement dans l'industrie numérique font défaut.\"; p.63: \"pour promouvoir la production industrielle et la Charte nationale des MPME\"; p.68: \"Adopter une loi sur les startups pour promouvoir la création et la croissance des startups en Guinée.\"; p.69: \"établirait un cadre spécial d'appui et de gouvernance pour les startups\". Note: Guinéenews 1 Nov 2025 (https://guineenews.org/?p=203556): CNT adopted \"le projet de loi sur l'orientation de la recherche scientifique et de l'innovation\" on \"le 31 octobre 2025\", \"à l'unanimité\"."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Employers' body CGE-GUI launched AI adoption programme targeting 250+ firms (2026)",
+   "note": "AI Xcelerate, with IOE, Microsoft; target, not uptake; AI 'largely underused'",
+   "source": "https://www.wearetech.africa/en/fils-uk/news/tech/guinea-launches-ai-adoption-programme-for-250-companies-with-microsoft",
+   "year": 2026,
+   "value": 250,
+   "unit": "companies targeted (AI Xcelerate); a target, not measured adoption",
+   "basis": "phase2",
+   "quote": "WeAreTech Africa, 12 Apr 2026: \"Guinea Launches AI Adoption Programme for 250 Companies With Microsoft\"; Confédération Générale des Entreprises de Guinée (CGE-GUI) launched \"AI Xcelerate\" in Conakry on 8 April; \"developed in partnership with the International Organisation of Employers (IOE) and Microsoft\"; \"The programme targets more than 250 Guinean companies\"; \"technologies that remain largely underused in the country\" (AI). FR confirmation, Digital Business Africa 14 Apr 2026: \"L'initiative cible plus de 250 entreprises guinéennes\"; \"un tissu économique encore faiblement digitalisé\"."
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "UniPod Guinée (UNDP) four-week regional AI bootcamp; teams reached prototyping (2025)",
+   "note": "50+ innovators, 10 countries incl. Guinea; Japan-funded; closing Conakry, Dec 2025",
+   "source": "https://www.undp.org/fr/africa/waca/communiques/plus-de-50-jeunes-innovateurs-presentent-leurs-projets-lissue-du-bootcamp-regional-sur-lintelligence-artificielle",
+   "year": 2025,
+   "value": null,
+   "unit": "deep-tech programme (qualitative)",
+   "basis": "phase2",
+   "quote": "UNDP WACA, 4 Dec 2025: \"Conakry, Guinée - 3 décembre 2025 : L'UniPod Guinée, accueilli par le Programme des Nations Unies pour le développement (PNUD), a organisé une cérémonie, nommée UniPod Innovation Day, du Bootcamp Régional sur l'Intelligence Artificielle (IA), une initiative phare lancée lors du Transform Africa Summit 2025.\"; \"Pendant quatre semaines d'intenses travaux, plus de 50 jeunes innovateurs provenant de plus de 10 pays d'Afrique principalement francophone\" (incl. Guinée); \"un programme pratique et immersif\"; \"arrivés au prototypage\"; \"l'Ambassadeur du Japon en Guinée, dont le gouvernement a assuré le financement du programme\"."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Guinean accelerator Trustee gives startups access to experienced mentors (2023)",
+   "note": "Programme mentoring; no standing mentor network; DE4A: centres lack experienced mentors (2020)",
+   "source": "https://www.wearetech.africa/fr/fils/tech-stars/guinee-trustee-aide-les-start-up-a-se-developper-lever-des-fonds-et-atteindre-leurs-objectifs-commerciaux",
+   "year": 2023,
+   "value": null,
+   "unit": "mentorship (qualitative)",
+   "basis": "phase2",
+   "quote": "WeAreTech Africa, 20 Nov 2023 (Melchior Koba): \"Trustee est une structure guinéenne d'appui à l'entrepreneuriat\"; \"Fondée en 2018 par Ibrahima Kalil Kaba\"; accelerator \"en leur fournissant un accès à des mentors expérimentés\"; \"des séances de pitchs, des réunions de mentorat, des séminaires\". Note: WB DE4A Guinea (© 2020) p.64: most centres \"manquant de personnel qualifié et de mentors expérimentés\"."
+  }
+ },
+ "t3": {
+  "103": "Gaps: very low R&D output (about 55 S&E articles in 2023 and 3 resident patent applications via OAPI in 2025), internet use at 33%, no startup act identified, c. $5.5M cumulative disclosed startup funding, women 28.5% of HE students and 9% of professors, and only 7.2% of firms funding R&D.",
+  "105": "State-led and donor-supported: the state budget is the main R&D funder and partners the second, while support infrastructure is mostly digital and generalist (ANSUTEN hubs, Orange Digital Center, small maker spaces) with no deep-tech accelerator or tech park; UNDP's UniPod Guinée adds AI programming (a four-week regional AI bootcamp, 2025).",
+  "107": "Investigate mining local-content links to university labs, the status of the I&P Guinea fund, the planned AI strategy, implementation of the LORI research law (voted October 2025), and diaspora (TOKTEN) mentoring for scientists."
+ }
+}

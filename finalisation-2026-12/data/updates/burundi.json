@@ -1,0 +1,152 @@
+{
+ "slug": "burundi",
+ "rows": {
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 19.7% of tertiary graduates (2018)",
+   "note": "Share; UIS 2024 value 9.8% unconfirmed (rule 7)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=BDI&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2018,
+   "value": 19.67246,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "BDI|2018|19.67246"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.87 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/BDI/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.8680546,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "BDI|2025|-0.8680546; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "19 PhD theses defended at Université du Burundi (2025)",
+   "note": "Flagship only, lower bound; computed from UB thesis list; 2024 also 19",
+   "source": "https://ecoledoctorale.ub.edu.bi/theses/",
+   "year": 2025,
+   "value": 19,
+   "unit": "doctoral theses defended (Université du Burundi doctoral school, calendar 2025; computed from list)",
+   "basis": "phase2",
+   "quote": "École Doctorale UB thesis list, 9 pages ('Page 1 sur 9' ... 'Page 9 sur 9'), header '106 doctorant(s) trouvé(s)'; each entry prints 'Soutenance' date or year. Checker recount (2 Dec 2026) of entries dated 2025: p.2 KWIBUKA BASHANGWA '2025'; p.3 BORIBO KIKUNDA, NTAYAGABIRI, NSHIMIRIMANA, NZOSABA, NZUNOGERA '2025'; p.4 NDIKUMASABO, WASSO KISEKI, GAHUNGU '2025', BIZIBU KUSHOMBERE '12/07/2025', MANIRAKIZA F '13/05/2025', SINDAYIGAYA '29/04/2025', MUGARUKA BUDUGE '07/04/2025'; p.5 NKESHIMANA '07/03/2025', GATORE SINIGIRIRA '21/02/2025'; p.6 NKURIKIYE '2025', NDIHOKUBWAYO '21 janv. 2025', NTIRAMPEBA '13-févr.-25'; p.8 KAYONDE '13/03/2025' = 19. All years: 2019 2, 2020 1, 2021 6, 2022 8, 2023 17, 2024 19, 2025 19, 2026 33, undated 1 = 106. ABP 4 Jul 2023 (interview 29 Jun 2023): '33 doctoral theses already produced' vs at most 25 list entries dated on or before then."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 Development & Diffusion pillar 12.19/100; overall rank 185/195",
+   "note": "GAIRI 2025 (mirror copy); WB 2020: advanced training inadequate; IndabaX Dec 2025",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 12.19,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100); overall rank 185 of 195",
+   "basis": "phase2",
+   "quote": "Oxford Insights GAIRI 2025 (mirror copy; 'This version was published in January 2026'; 'we assess the AI readiness of 195 countries'): 'Burundi 185 11.50 16.63 11.63 36.43 12.19 16.62' (cols: Rank, Policy Capacity, AI Infrastructure, Governance, Public Sector Adoption, Development & Diffusion, Resilience); D&D 'explores human capital, sector maturity and technology diffusion'. Note: WB Burundi Digital Economy Assessment (© 2020, EN revised Aug 2021): 'Quality / availability of advanced level training is inadequate.'; 'a weak pipeline of digital talent'. IndabaX Burundi: '11 Dec - 12 Dec 2025', 'Université du Burundi, Campus Mutanga', 'Number of Attendees: 150'."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No Burundi DeepTech exit found; no page states zero exits (not ABSENT). Checker: Big Deal 2025ir2 (13 Jan 2026) does not mention Burundi or exits; TechCabal Burundi tag page: 5 items (2015-2024), none an exit; tech-press domain search (techcabal, disruptafrica, wearetech): no Burundi exit. Researcher: Partech 2025 excludes M&A; AVCA 2025 '81 exits' no Burundi; Briter AIR 2025 no Burundi; TechCabal 60 M&A deals 2025 no Burundi. Mediabox (Burundi) 'L'acquisition de SpiderNet a élargi notre positionnement.' (2 Sep 2026): acquirer-side, SpiderNet undated, infrastructure, not a DeepTech startup exit (ruling 13)."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "8 tracked startups (StartupList Africa, 2026)",
+   "note": "Payments, marketplace, delivery, mobility firms; VC4A lists 68 ventures (all sectors)",
+   "source": "https://www.startuplist.africa/countries/burundi",
+   "year": 2026,
+   "value": 8,
+   "unit": "startups tracked (StartupList Africa)",
+   "basis": "phase2",
+   "quote": "'StartupList Africa tracks 8 Burundi startups.' ('StartupList Africa, “Startups in Burundi”, updated 2 Dec 2026.'): Baza Burundi, AfriPay, Tokende, Kilakitu, Kashflow, EastMarket, Planet Pay, IBloTec; every one 'Not disclosed' / 'No rounds'; no sector tags. VC4A Burundi: 'Only displaying the first 10 out of 68 results.' (self-registered, all sectors)."
+  },
+  "31": {
+   "row": 31,
+   "status": "VERIFIED",
+   "finding": "P3 biosafety containment laboratory handed to INSP, Bujumbura (2024)",
+   "note": "Entrepreneurs cite lack of labs, workshops; UNDP prototyping lab planned (2026)",
+   "source": "https://www.undp.org/fr/node/499376",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative (named lab)",
+   "basis": "phase2",
+   "quote": "UNDP Burundi, 11 novembre 2024, 'Remise du laboratoire de confinement biologique de niveau de sécurité P3 à l’Institut National de Santé Publique (INSP) du Burundi': 'Bujumbura, le 08 novembre 2024'; 'ont remis officiellement le laboratoire de confinement biologique de niveau de sécurité P3'; 'Projet d’un montant de 1,124 millions de dollars'; 'Autoclaves, Hottes de sécurité, Centrifugeuses, Amplificateur, Extracteur'; 'la recherche dans le domaine de la biologie moléculaire et la formation des personnels de santé et des étudiants'. Note: UNDP Burundi 18 Mar 2026 (node/577491): 'un laboratoire de prototypage' in planned co-production space; 'l'absence d'infrastructures adaptées telles que des bureaux opérationnels, des laboratoires, des ateliers ou des zones de stockage'; no timeline or site."
+  },
+  "38": {
+   "row": 38,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No Startup Act, bill or startup status; no page states absence of a startup or MSME framework (ruling 18 not met). Checker: i4Policy library (14 Nov 2025) names DRC, Mauritania, Uganda only, no Burundi; FR search (loi startups / jeunes entreprises innovantes / charte PME): only data-protection bill (Jan 2026), Senate ratification of IDA grant E2650-BI (PRETE, 14 Feb 2024), other countries' acts; IFC CPSD Burundi (Nov 2022) mentions 'des start-ups et petites et moyennes entreprises (PME) dynamiques', no legal framework. WB DE4A (2020) 'Il n'y a pratiquement pas de stratégies, de programmes ou de réglementations dédiés au secteur privé pour l'accompagnement de la transformation numérique' is hedged and not about a startup framework."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Lack of collaboration between main telecoms and digital entrepreneurs (2020)",
+   "note": "WB DE4A, latest available; GII university–industry collaboration rank 104/139",
+   "source": "https://thedocs.worldbank.org/en/doc/7f58444a5485798a5fed5d9fcad0de21-0400072021/related/DE4A-Burundi-FR-revised-Aug-2021.pdf",
+   "year": 2020,
+   "value": null,
+   "unit": "corporate innovation (qualitative)",
+   "basis": "phase2",
+   "quote": "World Bank, 'Évaluation de l’économie numérique au Burundi' ('© 2020 Groupe de la Banque mondiale'; mission 'février 2020'): 'Il y a un manque de collaboration entre les principaux fournisseurs de télécommunications et les entrepreneurs numériques' (digital platforms / e-commerce section); 'Il n’existe actuellement qu’un seul accélérateur de startups'. GII 2025 bi.pdf: '5.2.2 University–industry R&D collaboration† 22.9 104'; 'Burundi ranks 127th among the 139 economies featured in the GII 2025.'; '2.3.3 Global corporate R&D investors, top 3, mn USD 0 44'."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "MSME use of digital platforms very low, mainly mobile payments (2020)",
+   "note": "WB DE4A, latest available; strong private demand for digital services; nascent AgTech",
+   "source": "https://thedocs.worldbank.org/en/doc/7f58444a5485798a5fed5d9fcad0de21-0400072021/related/DE4A-Burundi-FR-revised-Aug-2021.pdf",
+   "year": 2020,
+   "value": null,
+   "unit": "qualitative (sector adoption)",
+   "basis": "phase2",
+   "quote": "World Bank, 'Évaluation de l’économie numérique au Burundi' (© 2020): 'L'utilisation des plateformes numériques reste très faible parmi les micro, petites et moyennes entreprises (MPME) et se limite principalement aux plateformes de paiement mobile.'; executive summary: 'L’utilisation des plateformes numériques dans le secteur privé reste très faible'; 'il existe des exemples encourageants d’AgTech naissantes'; 'Il y a une forte demande du secteur privé et des citoyens pour davantage de services numériques'."
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "Pan-African UNDP timbuktoo ManuTech Hub (Addis) selected Burundian AI-inspection startup (2025)",
+   "note": "Vision Boosters (prototype); Cohort One, May 2025; not in 2026 acceleration cohort",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-05/undp_timbuktoo_cohort_1_booklet_version_2_004.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "deep-tech programme (qualitative; pan-African, hosted in Ethiopia)",
+   "basis": "phase2",
+   "quote": "timbuktoo ManuTech Hub Cohort One booklet (published on UNDP Ethiopia 'timbuktoo ManuTech Hub - Meet the first cohort', https://www.undp.org/ethiopia/publications/timbuktoo-manutech-hub-meet-first-cohort, 'May 27, 2025', which links this PDF): 'The manutech hub is timbuktoo's engine for advanced manufacturing and industrial technology.'; hub in Addis Ababa, Ethiopia; 639 applications, 40 startups from across Africa (profiles: Ethiopia 12, Nigeria 7, DRC 4, Kenya 3, Cameroon 3, Zambia 3, Tanzania 2, Malawi 2, South Africa 1, Uganda 1, Zimbabwe 1, Burundi 1); 'Vision Boosters', country 'Burundi', founded 2024, 5 employees; real-time quality-inspection systems that blend inexpensive sensors and AI analytics; 'A prototype is in pilot.' Only Burundi entry of 40. UNDP Ethiopia 'Moving on to the Acceleration Cohort' (March 5, 2026): top 20 from Cameroon, DR Congo, Ethiopia, Kenya, Nigeria, Tanzania and Uganda; Burundi not named. Ruling 19 (pan-African programme, national venture selected)."
+  }
+ },
+ "t3": {
+  "107": "Find a national PhD count (Université du Burundi alone recorded 19 theses defended in 2025), a current STEM graduate share (latest confirmed 19.7%, 2018), a deeptech venture count (StartupList tracks 8 startups, none with disclosed rounds), tech parks or compute capacity, a Startup Act or entrepreneurship strategy, and verify websites for BujaHub, SETIC and the digital economy ministry."
+ }
+}

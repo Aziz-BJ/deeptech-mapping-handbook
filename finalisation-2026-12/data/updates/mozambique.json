@@ -1,0 +1,153 @@
+{
+ "slug": "mozambique",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "44 researchers per million (2015)",
+   "note": "Latest available; GII 2025 also 44.4 (rank 97)",
+   "source": "https://api.worldbank.org/v2/country/MOZ/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2015,
+   "value": 44.41136,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "MOZ|2015|44.41136; 2010|40.21198; UIS 2016+: none; GII 2025 2.3.1 44.4 r97 (2015)"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 9.6% of tertiary graduates (2018)",
+   "note": "Share, not headcount; matches GII 2025 (9.6%, 2018)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=MOZ&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2018,
+   "value": 9.56001,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "MOZ|2018|9.56001"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.76 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/MOZ/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.7604291,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "MOZ|2025|-0.7604291; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "18 public research institutes; 7 private/NGO institutes identified (2023)",
+   "note": "Peer-reviewed mapping, UNESCO 2021 list; private partial; MCTES (undated): 27 centres",
+   "source": "https://www.redalyc.org/journal/3505/350581162007/350581162007.pdf",
+   "year": 2023,
+   "value": 18,
+   "unit": "public research institutes",
+   "quote": "Macucule, Sambo, Woida & Valentim, Palabra Clave (La Plata) 14(2) e246, 1 Apr 2025: identification from UNESCO (2021) of \"18 (dezoito) institutos públicos de investigação\" and \"7 (sete) institutos privados e não-governamentais\"; \"O processo de coleta foi realizado entre 19 e 30 de dezembro de 2023.\"; p.21 \"São 18 (dezoito) os institutos públicos de investigação\"; MCTES website: \"8 (oito) instituições de investigação científica públicas; 27 (vinte e sete) centros de investigação\" \"4 (quatro) laboratórios de investigação; e 12 (doze) unidades de investigação\"; p.25 \"não corresponde ao número de institutos privados de investigação\"; \"não sendo prioridade desta pesquisa mapear a totalidade dos institutos privados de investigação\"",
+   "basis": "phase2"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "26 doctoral graduates nationally (2019)",
+   "note": "Latest available; year via table totals; UEM Nov 2026 ceremonies: 4 PhDs",
+   "source": "https://estudo-ares.cplp.org/sites/default/files/Relat%C3%B3rio_Fase%201_MO%C3%87AMBIQUE.pdf",
+   "year": 2019,
+   "value": 26,
+   "unit": "doctoral graduates (diplomados, Doutoramento), all HEIs",
+   "quote": "CPLP ARES Fase 1 Moçambique (Matosinhos, 17 Mar 2023; \"Fonte: Dados fornecidos pelo consultor de Moçambique.\"), Table 10 Número de diplomados, columns 2011-2020: Total nacional 10.070 11.288 10.255 13.133 14.512 18.244 19.197 24.205 22.586 21.845; Licenciatura 9.116 12.476 13.559 16.933 17.978 21.551; Mestrado 502 656 950 1.310 1.188 1.009; Doutoramento 0 1 3 1 4 26 (six values each, blanks not extracted). Checker recount: 21,551 + 1,009 + 26 = 22,586 = 2019 total only; 2011, 2014, 2015, 2016 also exact; 2017 off by 27. UEM: Club of Mozambique 18 Nov 2026 \"The graduates include 697 bachelor's degree holders, 111 master's graduates and four PhD recipients\" (Maputo ceremonies, part of a 2026 series)",
+   "basis": "phase2"
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Diaspora Policy adopted 2024; INACE serves Mozambicans abroad since 2004",
+   "note": "President's account (Dec 2025); EUDiF: pending May 2024; remittances 1.19% GDP (2025)",
+   "source": "https://clubofmozambique.com/news/chapo-describes-mozambican-diaspora-as-strategic-reserve/ https://diasporafordevelopment.eu/wp-content/uploads/2024/05/CF_Mozambique-v.2-1.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative",
+   "quote": "Club of Mozambique (Source: AIM), 22 Dec 2025, President Chapo at end-of-year ceremony with diaspora representatives: \"the government's Diaspora Policy, adopted in 2024\"; \"a fundamental strategic instrument\". EUDiF factsheet v.2 (\"Editing & update: EUDiF (2026)\"): \"National Institute for Mozambican Communities Abroad, INACE, 2004\"; \"INACE (under the remit of MINEC)\"; draft policy \"still pending approval by the Council of Ministers as of May 2024\". WB BX.TRF.PWKR.DT.GD.ZS MOZ 2025 1.18794367211623",
+   "basis": "phase2"
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Business Angels Mozambique (2025)",
+   "note": "Maputo; name via ABAN API; activity undocumented",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 1,
+   "unit": "angel networks (ABAN member directory)",
+   "quote": "ABAN directory: \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; country filter \"Mozambique 1\"; city filter \"Maputo 1\"; \"Copyright © 2026 ABAN.\" API https://abanangels.org/wp-json/wp/v2/network_directory?search=mozambique&per_page=50 : one entry, id 537, date 2025-07-11T11:33:59, title \"Business Angels Mozambique\", network_country-mozambique, network_city-maputo, content empty",
+   "basis": "phase2"
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "quote": "No Mozambique DeepTech exit found; no page states zero exits (not ABSENT). Checker: Big Deal 2025ir2 (13 Jan 2026) does not mention Mozambique or exits; Disrupt Africa 26 Feb 2026 M&A report: 'South Africa accounted for nine (39.1%) of the acquired startups', Egypt 7, Nigeria 4, no Mozambique; tech-press domain search (techcabal, disruptafrica, techafricanews, wearetech, launchbaseafrica, techpoint): no Mozambique exit; SolarWorks! (PAYG solar, ruling 16) May 2023 recapitalisation by existing shareholders EDP and Persistent (Africa Private Equity News), no exit. Researcher: Partech 2025 excludes M&A; AVCA 2025 '81 exits' no Mozambique; Briter AIR 2025 '63 acquisitions' no Mozambique; TechCabal 2025 M&A list no Mozambique; StartupList SolarWorks! 'Operating'. Globeleq bought Mocuba 41 MW solar plant from Scatec (2023): infrastructure asset, not a startup exit.",
+   "basis": "phase2"
+  },
+  "38": {
+   "row": 38,
+   "status": "VERIFIED",
+   "finding": "MSME Law 7/2024: 20% procurement set-aside, tax benefits, science-park fee cut (2024)",
+   "note": "No Startup Act found; crowdfunding bill for MSMEs passed parliament (Nov 2026)",
+   "source": "https://lexafrica.com/2025/01/legal-framework-to-promote-protect-msmes/",
+   "year": 2024,
+   "value": null,
+   "unit": "legal framework (qualitative)",
+   "quote": "LEX Africa / JLA Advogados, 16 Jan 2025, \"New Legal Framework to Promote and Protect MSMEs\": \"Law 07/2024 of 06 June was recently published, approving the legal framework for Micro, Small and Medium-sized Enterprises\"; \"This Law will enter into force within 90 days of its publication\"; \"the State and other public bodies must set aside a minimum margin of 20 per cent for MSMEs\"; \"The new regime establishes a series of tax benefits for MSMEs\"; \"a 25% reduction in the fees for establishing MSMEs in science and technology parks\"; \"the Support Fund for the Promotion and Development of MSMEs was introduced\". clbrief: MSME law in force 4 Sep 2024. Note: Club of Mozambique (AIM) 12 Nov 2026 \"Parliament unanimously approves crowdfunding bill\", to \"facilitate access to financing, particularly for Micro, Small and Medium-sized Enterprises (MSMEs)\"",
+   "basis": "phase2"
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Standard Bank incubator; banks, mobile operators sporadically sponsor contests (2023)",
+   "note": "Sponsorship as marketing/CSR; Vodacom PUXAP accelerator (2022); GII university–industry rank 119/139",
+   "source": "https://maputo.aics.gov.it/wp-content/uploads/2024/01/Relatorio-final-mapping-ecossistema-digital-mocambicano.pdf",
+   "year": 2023,
+   "value": null,
+   "unit": "corporate innovation (qualitative)",
+   "quote": "CA Inovação for AICS Maputo, \"relatório sobre o papel do sector privado no ecossistema digital\", dated \"Maputo, 24 de Novembro de 2023\": p.10 actors incl. banks and \"Operadoras de telefonia móvel (TMCell, VODACOM)\" \"patrocinam esporadicamente concursos e eventos\" as part of \"estratégias de marketing/branding ou responsabilidade social\"; pp.37-38 \"Incubadora de Negócios do Standard Bank\" (ideation, incubation, acceleration; mentoring); \"parcerias com IPEME, ministérios, Shell, Embaixada do Reino dos Países Baixos\"; \"Vodacom Moçambique lançou o \"PUXAP,\" um programa acelerador para startups de tecnologia e negócios digitais\". Note: 360mozambique 18 Mar 2022 PUXAP; GII 2025 mz \"5.2.2 University–industry R&D collaboration† 16.8 119\"; \"Mozambique ranks 128th among the 139 economies\"",
+   "basis": "phase2"
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "61% of CEOs expect AI in workflows, platforms within 3 years (2025)",
+   "note": "PwC, 38 CEOs; expectations, not measured use; ITA: slow digital adoption (2026)",
+   "source": "https://pwc.com/mz/pt/ceo-survey/2025/pwc-28-ceo-survey-mocambique.pdf",
+   "year": 2025,
+   "value": 61,
+   "unit": "% of Mozambican CEOs (n=38) expecting AI in business processes, workflows and tech platforms within 3 years",
+   "quote": "PwC 28.º CEO Survey – Moçambique, \"Janeiro 2025\"; \"38 respostas em Moçambique\"; p.6 \"Para os próximos três anos, 26% dos CEO em Moçambique esperam integrar a IA na estratégia de negócios principal\" … \"61% acreditam que ela será utilizada em processos e fluxos de trabalho empresariais e plataformas tecnológicas\"; p.7 \"Previsões de integração da IA nos próximos 3 anos\". Note: US ITA CCG Mozambique Digital Economy (2026-04-08) \"traditional businesses are slow to adopt digital technologies\"",
+   "basis": "phase2"
+  }
+ },
+ "t3": {
+  "105": "Policy is in flux: the STI Policy (2024) and ENDE 2025–2044 plan to strengthen the Maluana park and build 4 science parks, while MCTES was abolished in Jan 2025 and digital affairs moved to the Ministry of Communications and Digital Transformation. INTIC is drafting a National AI Strategy and an AI association (AMIA) launched in 2026; no Startup Act was found, but MSME Law 7/2024 (in force since Sep 2024) gives MSMEs a 20% public-procurement set-aside and tax benefits, and parliament passed a crowdfunding bill for MSMEs in Nov 2026.",
+  "107": "Investigate whether very high FDI inflows (GII rank 1) and donor digital programmes (World Bank US$200m) can anchor industrial, geospatial and climate deep-tech demand. Also verify INTIC's AI strategy timeline, FNI grant volumes, a current PhD count (the latest national figure is 26 doctoral graduates in 2019), and data on engineers and any startup exits (none found in Dec 2026)."
+ }
+}

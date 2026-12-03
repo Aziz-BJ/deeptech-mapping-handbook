@@ -1,0 +1,153 @@
+{
+ "slug": "algeria",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "1,764 researchers in R&D per million people (2024)",
+   "note": "822 in 2017 (GII 2025 value); multi-year jump",
+   "source": "https://api.worldbank.org/v2/country/DZA/indicator/SP.POP.SCIE.RD.P6?format=json",
+   "year": 2024,
+   "value": 1763.99214,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "DZA|2024|1763.99214; 2023|1782.46286; 2017|821.66519; GII 2025 2.3.1 821.67 (2017) r59; 'method change' claim unverifiable, removed"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 30.3% of tertiary graduates (2025)",
+   "note": "Share, not headcount; GII 2025: 31.1% (2023)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=DZA&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 30.25091,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "DZA|2025|30.25091"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$8M raised in 2025 (18th in Africa, Partech)",
+   "note": "Partech 2025 via Le Matin; Big Deal names no amount",
+   "source": "https://lematin.ma/economie/tech-africaine-le-maroc-7e-en-levees-de-fonds-en-2025/326269",
+   "year": 2025,
+   "value": 8000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "selon un nouveau Rapport de Partech ... l'Algérie (8 millions de dollars ; 18e)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.79 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/DZA/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.7890922,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "DZA|2025|-0.7890922; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "144 doctoral theses defended at Université de Laghouat (2024)",
+   "note": "One university only; lower bound; STEM 43, computed from faculty table",
+   "source": "https://lagh-univ.dz/wp-content/uploads/2025/02/Monographie-2024-2025-v3.pdf",
+   "year": 2024,
+   "value": 144,
+   "unit": "doctoral theses defended in 2024, one university (Doctorat LMD + Doctorat en sciences)",
+   "basis": "phase2",
+   "quote": "Monographie de l'Université de Laghouat 2024-2025 (Jan 2025), table 'Le nombre des soutenances pour 2024 par faculté et le diplôme préparé': Faculté de technologie 6+4=10; Faculté des sciences 18+13=31; Génie civil et architecture 2; Sciences économiques 19; Droit 21; Lettres et langues 37; Sciences sociales 13; Sciences humaines et islamiques 9; STAPS 2; 'LES SOUTENANCES PAR DIPLOMES - - 45 99 144'. Summary table: 'Diplômés de post graduation 81 144' (2023/2024 vs 2024/2025). STEM 43 = technologie 10 + sciences 31 + génie civil/architecture 2 (computed). No national count found (checker FR + AR searches)."
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "GDG on Campus chapters include ENSIA, USTO-MB Oran, Batna 2 (2026)",
+   "note": "Partial list; IEEE branches incl. Boumerdes, Djelfa, M'sila; IndabaX Algeria 2025",
+   "source": "https://gdg.community.dev/gdg-on-campus-ecole-nationale-superieure-de-lintelligence-artificielle-algiers-algeria/",
+   "year": 2026,
+   "value": 3,
+   "unit": "GDG on Campus chapters found (partial list, not a national total)",
+   "basis": "phase2",
+   "quote": "'GDG on Campus Ecole Nationale Supérieure de l'Intelligence Artificielle - Algiers, Algeria', '654 Group members', last event 'TechnoCraft: hackathon X case competition' (26 Nov 2026); 'GDG on Campus Université des Sciences et de la Technologie d'Oran Mohamed-Boudiaf USTOMB - Oran, Algeria', '533 Group members', 'Spark Up' 1-3 Dec 2026; 'GDG on Campus University of Batna 2 - Batna, Algeria', '68 Group members', last event 24 Jun 2026. IEEE R8: 'IEEE Student Branch University of Boumerdes is the first IEEE student branch in Algeria founded in 2016'; vTools m/507238 IEEE Day 2025 'organized by: Djelfa University, M'sila University, and Aflou University Center IEEE Student Branches' (#IEEEAlgeria). deeplearningindaba.com/2025/indabax/algeria: 'IndabaX: Algeria', organiser 'TABOUNI DHOHA'."
+  },
+  "33": {
+   "row": 33,
+   "status": "VERIFIED",
+   "finding": "4 AfriLabs member hubs: Sylabs, IncubeMe, PAUWES, Constantine Hill (2026)",
+   "note": "5 listings, one duplicate; 100+ university incubators (Jan 2026)",
+   "source": "https://www.afrilabs.com/hub_country/algeria/",
+   "year": 2026,
+   "value": 4,
+   "unit": "AfriLabs member hubs (distinct; computed from 5 listings; page undated, year = access date)",
+   "basis": "phase2",
+   "quote": "'Hub Country: Algeria'; 5 entries, no pagination: Technopole Constantine Hill, PAUWES Entrepreneurship Hub, IncubeMe Algeria (/hub/incubeme-algeria-2/), Sylabs ('a hub of entrepreneurship and technology in the heart of Algiers'), Incubme Algeria (/hub/incubeme-algeria/, same hub); 'AfriLabs ©2011 – 2026'. Note: algerie-eco 26 Jan 2026 (?p=234807): 'le pays compte plus de 100 incubateurs universitaires'."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Casbah Business Angels, Algiers (2025)",
+   "note": "Unites over ten investors; no precise angel-activity figures (GTAI 2025)",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 1,
+   "unit": "angel networks (ABAN member directory)",
+   "basis": "phase2",
+   "quote": "ABAN REST API network_directory?search=casbah: id 523, 'Casbah Business Angels', date 2025-07-11, class_list 'network_country-algeria, network_city-algiers'; taxonomy network_country 'Algeria' count 1. GTAI 03.06.2025: 'Zu der Aktivität von Business Angels gibt es in Algerien keine genauen Zahlen.' 'Ein bekanntes Netzwerk ist das Casbah Business Angels CBA, das über zehn Investoren vereint.'"
+  },
+  "24": {
+   "row": 24,
+   "status": "VERIFIED",
+   "finding": "Algerian entities in 99 of 269 PRIMA-funded projects, 2018–2026",
+   "note": "€6M 2025–27 agreement awaiting entry into force; DGRSDT relays 2026 call",
+   "source": "https://prima-med.org/eu-and-algeria-conclude-prima-negotiations/",
+   "year": 2026,
+   "value": 99,
+   "unit": "PRIMA-funded projects with Algerian participation (cumulative since 2018, of 269)",
+   "basis": "phase2",
+   "quote": "PRIMA 12.03.26: 'Algeria has been involved in PRIMA since its launch in 2018 and has participated in 99 out of 269 PRIMA funded projects'; 'Algeria is expected to contribute EUR 6 million to the Partnership between 2025 and 2027.'; 'finalise the next procedural steps required for the agreement to enter into force.' Participating-states page (modified 2026-04-30): Algeria footnote 'remains subject to the outcome of ongoing negotiations with the European Union'. DGRSDT 05-04-2026: 'Announcement regarding the official launch of the PRIMA 2026 Call for Projects' to 'the entire community of researchers and teacher-researchers'."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "2,300 labelled startups of 7,800+ registered on Startup.dz (2025)",
+   "note": "All sectors; same 2,300 reported Jul 2024; StartupList tracks 58 (2026)",
+   "source": "https://www.tsa-algerie.com/du-nouveau-pour-les-startups-en-algerie-ce-qui-change/",
+   "year": 2025,
+   "value": 2300,
+   "unit": "startups holding the Startup label (all sectors)",
+   "basis": "phase2",
+   "quote": "TSA, Badreddine Khris, 14 décembre 2025: 'Selon les statistiques officielles, plus de 7.800 startups se sont enregistrées sur la plateforme dédiée (Startup.dz), dont 2.300 bénéficiant du label « Start-up »'. Launchbaseafrica 18 Jul 2024: 'over 2,300 startups have now been officially labelled'. StartupList Africa (updated 2 Dec 2026): 'StartupList Africa tracks 58 Algeria startups'."
+  },
+  "45": {
+   "row": 45,
+   "status": "VERIFIED",
+   "finding": "StartAlgeria: startups ministry, IFC and Flat6Labs partner on incubators (2026)",
+   "note": "Netherlands-backed; ASF–CERIST–Deep Minds deep-tech pact targets 1,000 projects (2025)",
+   "source": "https://itweb.africa/article/algeria-strengthens-start-up-support-network/4r1ly7R9kXlvpmda",
+   "year": 2026,
+   "value": null,
+   "unit": "partnership (qualitative)",
+   "basis": "phase2",
+   "quote": "ITWeb Africa 24 Jun 2026: 'StartAlgeria is a joint initiative between venture capital firm Flat6Labs and the International Finance Corporation (IFC),' 'in partnership with the Ministry of Knowledge Economy, Start-ups and Micro-Enterprises.'; 'This IFC programme is implemented in partnership with the Government of the Netherlands.'; 'StartAlgeria will pilot its first cohort, focusing on incubators in the capital, Algiers.' awras 1 Jun 2025: tripartite agreement ASF-CERIST-Deep Minds 'لإنشاء ألف مشروع تكنولوجي' (target), 'لا سيما في مجالات التكنولوجيا العميقة'."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Aljazair Builders 2026: expert mentorship offered; 100 projects to be selected",
+   "note": "Programme mentoring; Endeavor Tunisia covers Algeria; access 'remains a challenge' (ITWeb 2026)",
+   "source": "https://www.cerist.dz/index.php/en/news-en/1753-second-edition-of-the-aljazair-builders-program-2026",
+   "year": 2026,
+   "value": 100,
+   "unit": "projects to be selected (2nd edition, stated aim)",
+   "basis": "phase2",
+   "quote": "CERIST: 'Applications are now open for the second edition of the Aljazair Builders program.'; 'an initiative dedicated to discovering, mentoring, and developing innovative projects'; 'Receive advice and mentorship from experts and specialists'; 'select and support 100 innovative projects'; 'before June 12, 2026'. Endeavor local offices: 'Endeavor Tunisia launched in 2017 and supports high-impact entrepreneurs in Tunisia and Algeria.' ITWeb 24 Jun 2026: 'access to early-stage funding, mentorship and market networks remains a challenge for many entrepreneurs'."
+  }
+ },
+ "t3": {
+  "102": "A large technical talent base: STEM is 30.3% of tertiary graduates (2025, UIS; GII 2025 ranks the 2023 share of 31.1% 15th globally), women are 51% of STEM graduates and about 65,000 doctoral candidates are enrolled. The labelling regime works (2,300 labelled startups, Scale-up label added Dec 2025), public research capacity is sizeable (1,440 labs, 23 centres) and a dedicated AI school (ENSIA) exists.",
+  "107": "Whether the 2026 startup IPO pipeline (at least 5 expected) and the Scale-up label yield real exits; what Afiya and the Algérie Télécom fund actually deploy; the AI strategy's budget; whether the 2017 to 2023 jump in researchers per million is a method change; and manual checks of robots-blocked actors (ANADE, CRTSE, Ouedkniss, Maystro, Sylabs, Minassa)."
+ }
+}

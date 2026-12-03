@@ -1,0 +1,167 @@
+{
+ "slug": "gabon",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/GAB/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no GAB record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "0 resident patent applications via OAPI (2025)",
+   "note": "WIPO 2025; down 100% on 2024, unconfirmed (rule 7)",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/ga.pdf",
+   "year": 2025,
+   "value": 0,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 0 ↓100%'; OAPI resident 0; 2024 edition no longer served (fr, es also 2025)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.73 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/GAB/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.7298169,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "GAB|2025|-0.7298169; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$1M–10M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; amount not itemised",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 1M–10M",
+   "basis": "phase2",
+   "quote": "Map legend '$1m to $10m'; text: 'An additional 8 markets attracted between $1m and $10m in funding'"
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: UIS STEM share empty; IT graduate capacity c.500/yr (DE4A 2019)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=GAB&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API re-fetched by checker 2 Dec 2026 (pinned release): {\"hints\":[],\"records\":[],\"indicatorMetadata\":[]}; control CMR same release: 8 records (2023 = 31.03282). No GII 2025 profile (Phase 1). Note count: WB DE4A 'Diagnostic de l'économie numérique GABON' (© 2019), p.9: \"...le Gabon peut produire annuellement environ 500 diplômés spécialisés en informatique.\" (capacity statement; no data year or source printed)"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "6 PhD theses defended at USTM (sciences), one session (2020)",
+   "note": "One session; lower bound; latest STEM count; 43 cumulative since 2015",
+   "source": "https://www.gabonreview.com/ustm-la-recherche-scientifique-senrichit-de-6-nouveaux-docteurs/",
+   "year": 2020,
+   "value": 6,
+   "unit": "PhD theses defended, one USTM session (17 Mar 2020)",
+   "basis": "phase2",
+   "quote": "Gabonreview, 18 Mar 2020 (Loic Ntoutoume): USTM \"vient de s'enrichir de six nouveaux docteurs\" who \"ont soutenu leurs thèses le 17 mars\"; \"3 candidats ont soutenu leurs thèses en Géologie, un en biochimie, un en Physique et un autre en Biologie.\"; \"La sortie de cette nouvelle cohorte porte à 43 thèses soutenues dans cette université depuis la mise en fonction de l'école doctorale en sciences fondamentales et appliquées\" \"au sein de cet établissement en octobre 2015.\""
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "Lags in foundational AI, data engineering and machine-learning skills (GSMA 2026)",
+   "note": "GAIRI 2025 (mirror copy) rank 133/195, D&D 20.37; on IndabaX 2026 list",
+   "source": "https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/10/GSMA-Africa-Gabon-Digital-Economy-Report-FR.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "GSMA 'Économie numérique du Gabon' (FR; internal dates to Oct 2026), p.72: \"La GSMA a analysé les compétences en intelligence artificielle recherchées par les employeurs en Afrique\" (fn 138 \"Analyse de la GSMA.\"); \"Le Gabon accuse un retard dans les compétences fondamentales en IA, l'ingénierie des données, l'apprentissage automatique\" \"et l'exploitation des grands modèles de langage\"; p.86 same finding. Note: GAIRI 2025 mirror (nsp.nanet.go.kr) \"Gabon 133 16.00 35.19 51.25 16.48 20.37 27.58\", \"we assess the AI readiness of 195 countries\"; DLI 2026 IndabaX list includes \"Gabon\"."
+  },
+  "36": {
+   "row": 36,
+   "status": "VERIFIED",
+   "finding": "EGDI 0.57, rank 121 of 193 (2024)",
+   "note": "0.54 in 2020 (rank 113); GAIRI 2025 rank 133/195 (mirror copy)",
+   "source": "https://desapublications.un.org/sites/default/files/publications/2024-10/Technical%20Appendix%20%28Web%20version%29%2030102024.pdf",
+   "year": 2024,
+   "value": 0.5741,
+   "unit": "UN EGDI (0-1)",
+   "basis": "phase2",
+   "quote": "UN E-Government Survey 2024 Technical Appendix, Table 2.1: \"Gabon Middle Africa High EGDI H2 121 0.5741 0.3187 0.8263 0.5772 0.1233 UMC\" (mean of OSI, TII, HCI = 0.5741, rechecked). GSMA FR p.19: score \"est passé régulièrement de 0,54\" \"en 2020 à 0,57 en 2024, mais son classement mondial a reculé de la 113e à la 121e place\"."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "n/a. Checker re-ran: (1) Big Deal 2025ir2 (no Gabon; no exits by country); (3) TechCabal 2025 M&A roundup (9 visible deals, none Gabonese) and Disrupt Africa ?s=Gabon (no exit; latest Gabon deal POZI $755k raise, Oct 2025); FR search (only ACK holding buying Colas Gabon, road construction). StartupBlink client_error. No page states zero exits, so not ABSENT."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "11 tracked startups (StartupList Africa, 2026)",
+   "note": "All sectors; Kimba Connect coordinator cites 150–200 Gabonese startups (2026)",
+   "source": "https://www.startuplist.africa/countries/gabon",
+   "year": 2026,
+   "value": 11,
+   "unit": "startups tracked (StartupList Africa, all sectors)",
+   "basis": "phase2",
+   "quote": "StartupList (\"updated 2 Dec 2026\"): \"StartupList Africa tracks 11 Gabon startups, which have raised $755K across 2 rounds. 4 investors have backed them.\" (POZI, Gab-POS Tech, Gombo, Olatano Market, AkibaShop, Harmonie Santé, Ekena, LogistiNG, Toc Toc, Timmy, CodFlow). Researcher saw 3 on 23 Oct 2026. Gabonreview 14 Jul 2026, coordinator Yves Benoit Andecko: \"aux quelques 150 à 200 startups gabonaises\"."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "National open-innovation challenge Kimba Connect links firms with startups (2026)",
+   "note": "Ministry with employers' federation FEG; no firm named; finale postponed (Aug 2026)",
+   "source": "https://www.gabonreview.com/kimba-connect-le-gabon-lance-son-premier-defi-national-dopen-innovation-pour-accelerer-la-transformation-numerique/",
+   "year": 2026,
+   "value": null,
+   "unit": "corporate open-innovation programme (qualitative)",
+   "basis": "phase2",
+   "quote": "Gabonreview 14 Jul 2026 (Brice Gotoa): \"Kimba Connect, la première plateforme nationale d'Open Innovation\"; ministry \"en partenariat avec la Fédération des entreprises du Gabon (FEG)\"; needs \"à la cybersécurité, à la gestion des données\" \"ou encore à l'intégration de l'intelligence artificielle\"; coordinator: \"les entreprises fassent confiance aux startups, les challengent et leur confient leurs besoins de digitalisation\"; final \"le 4 août 2026\". GSMA FR p.26: \"En juillet, le ministère et la Fédération des Entreprises du Gabon ont lancé Kimba Connect\" \"afin de mettre en relation les start-up avec des entreprises établies.\" TechAfrica News 6 Aug 2026: ministry \"will postpone the final of the inaugural KIMBA Connect programme\"; \"a new schedule will be communicated at a later date\"."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Eramet (mining) uses AI, onboard locomotive sensors to predict railway wear (2026)",
+   "note": "GSMA report; one firm; mine-vehicle sensors planned; timber traceability being digitised",
+   "source": "https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/10/GSMA-Africa-Gabon-Digital-Economy-Report-FR.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "sector adoption evidence (qualitative)",
+   "basis": "phase2",
+   "quote": "GSMA 'Économie numérique du Gabon' p.21: \"Ailleurs au Gabon, Eramet utilise déjà l'intelligence artificielle et des capteurs embarqués sur des locomotives\" \"afin de prévoir la dégradation du chemin de fer Transgabonais\"; \"Eramet envisage déjà l'installation de capteurs sur les véhicules de la mine\"; p.23: \"Des initiatives sont en cours pour numériser la traçabilité du bois et les licences d'exploitation forestière.\""
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "UNDP AI Hub: acceleration track and supercomputer access for Gabonese startups (2026)",
+   "note": "Info session 1 Oct 2026; selection under way; Italy-backed (Plan Mattei)",
+   "source": "https://gabonmediatime.com/gabon-le-pnud-mobilise-lai-hub-italien-pour-accelerer-les-startups-locales/",
+   "year": 2026,
+   "value": null,
+   "unit": "deep-tech (AI) programme (qualitative)",
+   "basis": "phase2",
+   "quote": "Gabonmediatime 2 Oct 2026: on 1 Oct \"la Maison verte du PNUD Gabon a abrité une séance de travail\" with the AI Hub of UNDP's Italian office; \"un parcours d'accélération accompagne directement les projets répondant aux urgences socio-économiques\"; access to supercomputers via the \"Compute & Talent Accelerator\"; sectors \"la santé, l'agriculture, l'énergie ou les services financiers\"; \"dans le cadre du Plan Mattei\". Gabonreview 1 Oct 2026: \"AI Hub for Sustainable Development du PNUD\"; \"avec une phase de sélection en cours pour intégrer les programmes du PNUD\"."
+  }
+ },
+ "t3": {
+  "103": "R&D spending data are stale (0.58% of GDP in 2009), resident patenting is negligible (WIPO counts 0 resident applications via OAPI in 2025) and technology transfer is barely visible. Brain drain is serious enough that scholarships to the US, Canada and France are suspended from 2026.",
+  "105": "A state-led, donor-supported model: the Ministry of Digital Economy drives a draft startup labelling decree (May 2026) and a national AI strategy with UNDP, while the World Bank's Gabon Digital project focuses on digital government. Private capital is minimal: US$1M–10M raised in 2025 (Big Deal band; Partech counted about USD 1M in 2024), the GAIN angel network and FGIS's Okoumé Capital.",
+  "106": "Nascent: support infrastructure (Ogooué Labs, SING, Akewa, telco challenges, hackathons and Vivatech Gabon side events) is oriented to digital and social innovation rather than deep tech, apart from the UNDP AI Hub's acceleration track with supercomputer access (selection under way, 2026). A merger of SING with the Centre gabonais de l'innovation was reported to be under study (Aug 2026, not officially confirmed), and Pozi's 2025 seed was reportedly the first foreign VC deal.",
+  "107": "Check Gabon's status in StartupBlink (it has no GII 2025 profile), obtain current researcher and STEM graduate data and a national PhD count (one USTM session gave 6 doctorates in 2020), confirm official websites of AGEOS, CENAREST, USTM and SING (and SING's status), and track adoption of the startup decree and AI strategy."
+ }
+}

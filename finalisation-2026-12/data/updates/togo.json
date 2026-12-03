@@ -1,0 +1,164 @@
+{
+ "slug": "togo",
+ "rows": {
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "2 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI; down 83% on 2024",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/tg.pdf",
+   "year": 2025,
+   "value": 2,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 2 ↓83.3%' (lead decision: counts under 50 exempt from rule 7)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$31M raised in 2025 (#10 in Africa)",
+   "note": "Africa: The Big Deal, deals ≥$100k",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 31000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "Ghana (#8, $56m), Togo (#10, $31m), CIV (#11, $28m) & Mali (#14, $18m)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.48 (2025)",
+   "note": "B-READY 2025: regulatory framework 66.3, public services 60.9, operational efficiency 57.4",
+   "source": "https://api.worldbank.org/v2/country/TGO/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.4756185,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "TGO|2025|-0.4756185; IC.BRE.P1.RF 2025|66.2577589523859; IC.BRE.P2.PS 2025|60.9150888848806; IC.BRE.P3.OE 2025|57.3841333765794"
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: UIS STEM share empty for all years",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=TGO&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API re-fetched 2 Dec 2026, pinned and unpinned: {\"hints\":[],\"records\":[],\"indicatorMetadata\":[]}. GII 2025 tg.pdf: '2.2.2 Graduates in science and engineering, % n/a n/a'. No national graduates-by-field count found; INSEED Annuaire Statistique National 2022-2024 unreadable (client_error; proxy 403)."
+  },
+  "14": {
+   "row": 14,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No national or flagship count of doctorates awarded. HCERES Université de Lomé report (publié le 27/05/2024), full text read: enrolment only, '1 323 dont 269 femmes en doctorat' (2021-2022), '1 144 en doctorat' (2017-2018); no theses-defended or doctors-awarded figure. INSEED yearbooks 2024/2023/2022 (download/7668, 7009, 5461) unreadable; Kara 'vague de soutenances' article unreadable (browser task)."
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "Student Tech Pulse: 10 student teams from 9 institutions selected (2025)",
+   "note": "IndabaX hosted by Université de Lomé (2025); Crunch Time 2026: 300 students",
+   "source": "https://www.togofirst.com/en/training/2411-17627-ten-student-teams-advance-in-togo-s-student-tech-pulse-innovation-program",
+   "year": 2025,
+   "value": 10,
+   "unit": "student teams selected (Student Tech Pulse inter-university round)",
+   "basis": "phase2",
+   "quote": "TogoFirst, 24 Nov 2025, 'Ten Student Teams Advance in Togo's \"Student Tech Pulse\" Innovation Program': 'Ten teams were selected for the next phase.'; institutions: ISM Bakpessi Kara, University of Kara, DEFITECH, ESCEN, IAEC, University of Lomé, ESAG NDE, ESGIS, ESIG Global Success; fields agri-food, agritech, digital education, travel, robotics; led by Dagba with IYBA-Seed Togo; round held 22 Nov 2025 at CERSA, University of Lomé. Note: IndabaX 'IndabaX: Togo', host 'University of Lomé', '30 Sep - 04 Oct 2025', 'Number of Attendees: 350'; allAfrica/Togonews 11 Mar 2026: 'cette compétition réunit cette année 300 étudiants en ingénierie et filières techniques' (Crunch Time Innovation, EPL)."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Moov Africa Togo startup challenge: 11M FCFA prizes for three startups (2022)",
+   "note": "Latest available; first edition; GII business-financed GERD n/a",
+   "source": "https://cio-mag.com/?p=47684",
+   "year": 2022,
+   "value": 11000000,
+   "unit": "FCFA prize money (three startups)",
+   "basis": "phase2",
+   "quote": "CIO Mag, 13 Aug 2022 (updated 15 Aug 2022), headline 'Moov Africa Togo débloque 11 millions de francs CFA pour trois startups'; 'cette 1ère édition de la startup challenge de Moov Africa Togo'; 'Les trois premiers bénéficieront respectivement comme prix : six (6) millions, (3) trois millions et (2) deux millions.' (6+3+2 = 11M, matches headline). GII 2025 tg.pdf: '5.1.5 GERD financed by business, % n/a n/a'."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Off-target only (ruling 13): Disrupt Africa ?s=Togo (83 results) 2020-10-20 'West African startup Gozem acquires Togolese food delivery service ...' (food delivery/e-commerce); 2023-11-09 Gozem acquires Benin's Moneex (Beninese fintech). TechCabal 'The 60 major M&A deals in Africa's tech ecosystem in 2025': no Togo in visible deals. StartupList Togo: no startup marked Acquired/Exited. No page states zero exits, so not ABSENT."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "~42 tracked startups (StartupList Africa, 2026)",
+   "note": "All tech sectors, incl. bank Oragroup; not deep-tech only",
+   "source": "https://www.startuplist.africa/countries/togo",
+   "year": 2026,
+   "value": 42,
+   "unit": "tracked startups (StartupList Africa, all tech sectors)",
+   "basis": "phase2",
+   "quote": "'StartupList Africa tracks 42 Togo startups, which have raised $192.8M across 23 rounds.' '35 investors have backed them.' Citation 'updated 2 Dec 2026'. Visible list includes Oragroup SA (banking), Gozem, Ohana Africa, CVReady (AI CV scoring), ALIA (AI/language data). US$192.8M is cumulative (not R23). Replaces Tracxn-derived '300+ registered startups'."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Ecobank Fintech Challenge final in Lomé; Togolese MiaPay won People's Choice (2024)",
+   "note": "Pan-African fintech challenge; Ivorian winner got US$50k plus Ecobank partnership",
+   "source": "https://togofirst.com/en/economic-governance/3009-14885-togo-daba-finance-wins-2024-ecobank-fintech-challenge",
+   "year": 2024,
+   "value": null,
+   "unit": "corporate innovation programme (qualitative)",
+   "basis": "phase2",
+   "quote": "TogoFirst, 30 Sep 2024, 'Togo: Daba Finance Wins 2024 Ecobank Fintech Challenge': 'The competition took place on September 27 in Lomé, Togo' (12 finalists); Daba Finance (Côte d'Ivoire) won $50,000 and a strategic partnership with Ecobank; Melanin Kapital (Kenya) $10,000; YMO (Guinea) $5,000; People's Choice: Togolese startup MiaPay; 'Daba Finance joins over 60 fintechs that have participated in the Ecobank Fintech Fellowship program' (since 2017); applications from 70 countries."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "AI, cloud and cybersecurity listed as leading digital sub-sectors (US guide, 2026)",
+   "note": "Government plans AI across public services; GII knowledge absorption rank 132/139",
+   "source": "https://www.trade.gov/country-commercial-guides/togo-digital-economy",
+   "year": 2026,
+   "value": null,
+   "unit": "industry demand (qualitative)",
+   "basis": "phase2",
+   "quote": "US Commercial Guide 'Togo - Digital Economy', 'Last published date: 2026-06-16'. Leading Sub-sectors: 'AI-enabled solutions', 'Cloud and data-center services', 'Cybersecurity and data protection', 'E-Government and digital public services', 'Fintech and digital finance/mobile money', 'ICT infrastructure and connectivity'. 'The government has ambitious plans to digitalize all ministries ...' 'to integrate artificial intelligence (AI) across public services.' 'While there is interest in U.S. AI solutions, regulatory conditions are still being evaluated' (government). GII 2025 tg.pdf: '5.3 Knowledge absorption 15.3 132'; 139 economies."
+  },
+  "50": {
+   "row": 50,
+   "status": "VERIFIED",
+   "finding": "UniPod Togo incubator opened at Université de Lomé (Feb 2025)",
+   "note": "UniPod targets 500 startups in five years; AfriLabs lists 2 Togo hubs",
+   "source": "https://www.undp.org/fr/node/512171",
+   "year": 2025,
+   "value": null,
+   "unit": "incubator (qualitative)",
+   "basis": "phase2",
+   "quote": "UNDP Togo, 10 Mar 2025, 'UniPod Togo : Un Tremplin pour l'Innovation et l'Entrepreneuriat des Jeunes': 'Situé au cœur de l'Université de Lomé'; inaugurated 'ce vendredi 28 février 2025'; services 'Incubation et Accélération des Startups', 'Formation et Mentorat'; '500 startups dans les cinq prochaines années'. AfriLabs hub_country/togo: 2 hubs, Couveuse PAPRICAI and WoeLab (© 2011-2026)."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Moov Africa Togo Startup Challenge: expert mentoring announced for startups (2022)",
+   "note": "Programme mentoring; no standing mentor network; latest available",
+   "source": "https://cio-mag.com/?p=47684",
+   "year": 2022,
+   "value": null,
+   "unit": "programme mentoring (qualitative)",
+   "basis": "phase2",
+   "quote": "CIO Mag, 13 Aug 2022: 'cette 1ère édition de la startup challenge de Moov Africa Togo'; 'Trois d'entre eux seront retenus pour être accompagnés dans leur maturation.'; coordinator: 'de l'accompagnement en termes de formations' and 'du mentoring d'experts de leurs domaines respectifs'. No mentors named or counted. Startup Grind Lomé: 309 members, no organisers, no local events (not a standing network)."
+  }
+ },
+ "t3": {
+  "106": "Nascent ecosystem (unranked in StartupBlink 2026; 42 startups tracked by StartupList Africa in 2026, few of them deeptech)."
+ }
+}

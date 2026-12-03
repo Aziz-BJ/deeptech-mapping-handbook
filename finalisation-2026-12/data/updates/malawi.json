@@ -1,0 +1,114 @@
+{
+ "slug": "malawi",
+ "rows": {
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.59 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/MWI/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.589032,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "MWI|2025|-0.589032; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$0.1M–1M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; minimal deal activity",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 0.1M–1M",
+   "basis": "phase2",
+   "quote": "Map legend '$100k to $1m'; text: 'another 6 saw some minimal deal activity'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "23 research institutions listed in NCST directory (2017)",
+   "note": "Latest available; partial, MLW absent; 8 more mixed-research bodies",
+   "source": "https://www.ncst.mw/directory/institution_table_view.php",
+   "year": 2017,
+   "value": 23,
+   "unit": "entities with Type 'Research Institution' in the NCST (national research council) directory",
+   "basis": "phase2",
+   "quote": "NCST Directory, 'All Instituion View Table' (re-read 2 Dec 2026): 23 rows with Type 'Research Institution', Published Date 2017-05-11 to 2017-09-13, e.g. 'Chitedze Agricultural Research Station', 'Forestry Research Institute of Malawi FRIM', 'Molecular Biology and Ecology Research Unit', 'Tea Research Foundation - Central Africa', 'The World Fish Center'; 8 more with mixed research types (e.g. 'Research and Extension', 'Industrial and Scientific Research Institution'); Malawi-Liverpool-Wellcome not listed."
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: UIS STEM share empty for all years",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=MWI&indicatorMetadata=false",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API, 2 Dec 2026: {\"hints\":[],\"records\":[],\"indicatorMetadata\":[]}; GII 2025 mw.pdf: \"2.2.2 Graduates in science and engineering, % n/a n/a\"; no national HE statistics yearbook or ministry graduate-by-field table found."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "8 PhD graduates at one UNIMA congregation (Apr 2025)",
+   "note": "Flagship only; one session; lower bound; Aug 2026: 5 (breakdown mis-sums)",
+   "source": "https://www.unima.ac.mw/speeches/VC_Graduation_speech_30April_Morning%20(final)A5.pdf",
+   "year": 2025,
+   "value": 8,
+   "unit": "PhD graduands, one University of Malawi congregation (30 Apr-1 May 2025)",
+   "basis": "phase2",
+   "quote": "UNIMA VC speech, Wednesday 30th April 2025: \"For the Graduation ceremony today and tomorrow, we have 2643.\" \"Out of these, 8 graduands will graduate with PhDs, 218 with Masters degrees, 12 with Postgraduate diplomas,\" \"329 with Bachelors degrees (Honours), 1998 with Bachelors degrees 53 with Diplomas and 25 with certificates.\" (sum 2,643). Note: UNIMA news on 26 Aug 2026 congregation: \"five PhD graduates\", but its level breakdown sums to 2,133 vs stated 2,191."
+  },
+  "21": {
+   "row": 21,
+   "status": "ABSENT",
+   "finding": "None (2021)",
+   "note": "World Bank 2021, latest available; none ABAN-listed (2026)",
+   "source": "https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Malawi-Economic-Monitor-Investing-in-Digital-Transformation.pdf",
+   "year": 2021,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "World Bank, Malawi Economic Monitor June 2021 'Investing in Digital Transformation' (information current as of June 18th, 2021), para 101, p.37: \"Additionally, Malawi lacks angel investors and angel investor networks which also provide MVP and seed financing.\" ABAN directory API search=malawi, 2 Dec 2026: []."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "NBM plc: K10.5M prizes plus funded incubation, ICTAM Innovation Jam (2025)",
+   "note": "Computed from prize list; K75.5M total sponsorship unitemised; FDH–MUST startup programme 2026",
+   "source": "https://www.natbank.co.mw/media-centre/668-nbm-plc-honours-6-innovation-jam-winners",
+   "year": 2025,
+   "value": 10500000,
+   "unit": "MWK cash prizes to innovators (computed: 2.5M + 2M + 4 x 1.5M), NBM-sponsored ICTAM Innovation Jam 2025",
+   "basis": "phase2",
+   "quote": "National Bank of Malawi, 27 Nov 2025: \"The 2025 edition marks our highest commitment yet, with K75.5 million invested.\"; overall winner K2.5 million plus a fully funded incubation programme; FinTech winner K2 million plus incubation in Zambia in 2026; four category winners K1.5 million each; \"We are funding an incubation programme for the winning innovators.\"; supporter \"since 2019\". AllAfrica 18 Nov 2025: NBM \"has donated K75.5 million to the ICT Association of Malawi (ICTAM)\" (no breakdown)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "n/a. No page states zero exits for Malawi. Big Deal 2025ir2 (13 Jan 2026) does not mention Malawi; tech-press search found only Mukuru's purchase of Zoona's Malawi assets (2020, payments fintech, off-target); Yellow (PAYG solar) shows funding rounds only; StartupBlink unreachable (client_error)."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Companies starting to use IoT; Illovo Sugar uses AI, IoT sensors (2026)",
+   "note": "GSMA report, Aug 2026; Digital Africa Index low on AI, IoT, startups",
+   "source": "https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/08/Driving-digital-transformation-of-the-economy-in-Malawi.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "sector adoption evidence (qualitative)",
+   "basis": "phase2",
+   "quote": "GSMA 'Driving digital transformation of the economy in Malawi' p.25: \"IoT solutions are starting to be used by companies in Malawi\"; \"Illovo Sugar Malawi uses AI, IoT sensors and energy-monitoring systems for mill production and safety.\" p.27: \"there are low scores for mobile commerce, AI and innovation, tech startups, and IOT\"; \"a low score for digital business pillar of 14\". Press release dated \"Thursday 20 August, 2026\"."
+  }
+ },
+ "t3": {}
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "congo",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.38% of GDP (2022)",
+   "note": "Only value in series; GII 2025 also 0.38%; world 2.6% (2023)",
+   "source": "https://api.worldbank.org/v2/country/cog/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=10",
+   "year": 2022,
+   "value": 0.38339,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "COG|2022|0.38339 (only non-null value 1960-2025); GII 2025 2.3.2 0.38 (2022) r69; WLD|2023|2.59737836465431; SSA phrase removed: WB SSF/SSA empty"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "7 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI; up 250% on 2024",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/cg.pdf",
+   "year": 2025,
+   "value": 7,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 7 ↑250%' (lead decision: counts under 50 exempt from rule 7)"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 15.1% of tertiary graduates (2017)",
+   "note": "Share, not headcount; only UIS year; matches GII 2025",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=COG&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2017,
+   "value": 15.13064,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "COG|2017|15.13064"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.20 (2025)",
+   "note": "B-READY 2025: regulatory framework 52.2, public services 24.9, operational efficiency 45.0",
+   "source": "https://api.worldbank.org/v2/country/COG/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.1967667,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "COG|2025|-1.1967667; IC.BRE.P1.RF 2025|52.2053934178313; IC.BRE.P2.PS 2025|24.9044702982203; IC.BRE.P3.OE 2025|45.0348181705087"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "14": {
+   "row": 14,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 Development & Diffusion pillar 17.80/100; overall rank 178/195",
+   "note": "GAIRI 2025 (mirror copy); WB 2020: insufficient specialized digital skills; IndabaX 2025",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 17.8,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "basis": "phase2",
+   "quote": "Oxford Insights GAIRI 2025 (mirror copy; 'This version was published in January 2026'), Full Rankings, header 'Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience': 'Congo 178 12.00 22.41 31.49 3.89 17.80 20.39'; DRC separate: 'Democratic Republic of the Congo 144 23.00 19.98 46.75 17.58 23.45 28.09'; 'the Index pillar measuring human capital, sector maturity and technology diffusion'; 'we assess the AI readiness of 195 countries'. Note: World Bank DE4A Republic of Congo (Dec 2020) p.6 'Insufficient availability of basic and specialized digital skills limits the local digital ecosystem'; IndabaX Congo Brazaville '01 Aug - 02 Aug 2025', 'Number of Attendees: 125'."
+  },
+  "18": {
+   "row": 18,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "21": {
+   "row": 21,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Qualcomm Make in Africa (pan-African): US$5,000 grant to IoT startup Mvutu (2026)",
+   "note": "Paid at programme end; L'Archer–BantuHub €1m equity for startups, SMEs (2025)",
+   "source": "https://fr.allafrica.com/stories/202604100286.html",
+   "year": 2026,
+   "value": 5000,
+   "unit": "US$ grant per laureate (paid at end of programme)",
+   "basis": "phase2",
+   "quote": "AllAfrica / Les Dépêches de Brazzaville, 9 Apr 2026: 'Programme « Qualcomm Make in Africa » 2026 - La startup congolaise Mvutu parmi les 10 lauréates'; Mvutu 'originaire de la République du Congo'; 'solution innovante combine l'Internet des objets (IoT) et l'énergie solaire' (smart cold storage); 4th edition, 'plus de 1200 candidatures provenant de 45 pays', 10 selected; 'une bourse de 5000 $ à l'issue du programme'; access to Qualcomm and Arduino AI platforms; patent-filing training; eligibility for Qualcomm for Good impact fund. Note: Launch Base Africa 22 Dec 2025: L'Archer and Fondation BantuHub committed '€1m (approx. 655m FCFA or $1.1m) in equity' into Congolese SMEs and startups in 2026."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "45": {
+   "row": 45,
+   "status": "VERIFIED",
+   "finding": "Mamb Services operates Congo–Gabon link under 7-year public service delegation (since 2019)",
+   "note": "GSMA 2026; term ends c. 2026; World Bank 2020 calls it PPP",
+   "source": "https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/06/GSMA-Digital-Economy-CongoB-English-final-pdf.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "PPP (qualitative)",
+   "basis": "phase2",
+   "quote": "GSMA, 'Driving Digital Transformation of the Economy in The Republic of Congo' (June 2026), p.18: 'Congo has been interconnected to Gabon since 2018.' 'This was developed as part of the regional Central African Backbone (CAB) project, the first phase of which' 'was financed by the World Bank.' 'This infrastructure has been operated and marketed since 2019 by Mamb Services, a Congolese company,' 'under a seven-year public service delegation.' World Bank DE4A Republic of Congo (Dec 2020) p.33 fn 10 on the Congo–Gabon network: 'the government has established a public-private partnership with a local operator'."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Zanaga Iron Ore Project exploring AI, autonomous equipment, remote monitoring (2026)",
+   "note": "GSMA cites firm's website; DE4A 2020: low digital culture hinders demand",
+   "source": "https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/06/GSMA-Digital-Economy-CongoB-English-final-pdf.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "sector adoption evidence (qualitative)",
+   "basis": "phase2",
+   "quote": "GSMA, 'Driving Digital Transformation of the Economy in The Republic of Congo' (June 2026), p.27: 'For example, companies such as the Zanaga Iron Ore Project are exploring the use of AI and real-time analytics' 'to map mineral-rich zones, autonomous equipment and remote monitoring to reduce risk and improve yield,' 'and digital systems to optimise extraction and maintenance.' fn 20 'Zanaga Iron Ore Project website.' Note: World Bank DE4A Republic of Congo (Dec 2020) p.8 'Digital culture, however, is still low in Congo, which hinders demand for digital services.'"
+  }
+ },
+ "t3": {
+  "103": "Research output is tiny (about 96 articles in 2023, about 127 researchers per million) with only 7 resident patent applications via OAPI in 2025. Regulatory quality is weak (GII rank 134), venture capital is almost absent beyond the €1m BantuHub/L'Archer seed fund, and Big Deal recorded no startup deal of US$100k or more in 2025.",
+  "101": "The Republic of the Congo's deep-tech ecosystem is at a foundational stage: it ranks 137th of 139 in GII 2025 and oil provides about half of GDP and 80% of exports. R&D spending is 0.38% of GDP (2022), far below the world average of about 2.6%."
+ }
+}

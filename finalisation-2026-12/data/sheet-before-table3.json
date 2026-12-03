@@ -1,0 +1,488 @@
+{
+"morocco": {
+"101": "Emerging/early-growth. GII 2025 ranks Morocco 57th of 139 (outputs 51st, inputs 77th) and StartupBlink 2026 places it 90th globally; research assets (UM6P, Toubkal) are strong but research-to-industry links are weak (112th on co-publications) and no deeptech exit is recorded.",
+"102": "Rising scientific output (9,725 articles in 2023), the UM6P/OCP anchor with the Toubkal HPC and UM6P Ventures, active state co-financing (InnovInvest, Startup Venture Building), and record 2025 startup funding ($108M across 48 rounds).",
+"103": "R&D spend unmeasured since 2010 (0.66% of GDP), thin growth capital (six Series A and no Series B in 2025), no deeptech exits, engineer brain drain (2,000–3,000 a year), and no enacted Startup Act.",
+"104": "AgriTech, renewables & green hydrogen, and applied AI (including AI healthtech such as DeepEcho).",
+"105": "Hub-and-spoke around UM6P/OCP, complemented by the state Technopark network, Tamwilcom funding and donor co-financing (World Bank, GIZ).",
+"106": "Emerging DeepTech ecosystem with strong anchor institutions; among the regional leaders in North Africa.",
+"107": "A current GERD figure (none since 2010), PhD output, a sourced deeptech startup count, more verified deeptech startups, survival/founder data, and whether the Startup Policy Act is enacted."
+},
+"southafrica": {
+"101": "One of Africa's most developed deeptech ecosystems: GII 2025 ranks South Africa 61st of 139, StartupBlink 2026 places it #52 globally with 1,252 startups, and it ranked #1 in Africa by equity funding in 2025 (US$643M of US$715M total, Partech). R&D intensity fell to 0.61% of GDP in 2022 from 0.76% in 2017.",
+"102": "A deep research base (38,098 Scopus documents in 2024, 2nd in Africa), national facilities (SARAO/MeerKAT, iThemba LABS, CHPC Lengau), a satellite-hardware niche (CubeSpace) and dedicated deeptech capital (Savant, Knife Capital) alongside TIA funding.",
+"103": "Research capacity is shrinking (444 researchers per million in 2022, down from 517 in 2017). There is no Startup Act, only a 2025 DSBD startup-policy plan; Institutions are the weakest GII pillar (97th), policy stability ranks 98th, patenting is modest (413 by origin, 2023) and no deeptech exit was verified.",
+"104": "Satellite hardware (ADCS), radio-astronomy-driven big data and HPC, industrial AI for mining and manufacturing (Stone Three, DataProphet), African-language AI (Lelapa AI), agri-AI (Aerobotics), and health research via SAMRC and iThemba LABS radioisotopes.",
+"105": "Mixed model: a state science system (DSTI, TIA, NRF, CSIR) plus a private VC layer (156 active equity investors in 2025, Partech), university incubators (LaunchLab, TuksNovation, Tshimologong) and a fund-of-funds (SA SME Fund).",
+"106": "Maturing emerging-market deeptech ecosystem, leading Africa on equity funding and among its strongest research systems, but sub-scale globally and without a verified deeptech exit track record.",
+"107": "Which deeptech exits exist (SAVCA VC Exit Reports)? Source the STI Decadal Plan from a DSTI document, PhD graduate counts (DHET/CHE), university spin-off numbers, and how accessible CHPC is to startups."
+},
+"egypt": {
+"101": "Emerging, research-heavy but commercialisation-light. Egypt spends 1.02% of GDP on R&D (2024), has 1,120 researchers per million (2024) and published 22,854 articles (2023), yet ranks 86th of 139 in the GII 2025 and 65th on StartupBlink 2026.",
+"102": "Scale and capital: Egypt ranks 8th on cluster development and 17th on domestic market scale (GII 2025), and startups raised US$604M in 2025 across 100 deals with 132 active equity investors (Partech). ITIDA runs TIEC incubation, ITAC university–industry grants and Egypt Makes Electronics, and a Startup Charter launched in February 2026.",
+"103": "Weak research-to-market links: research–industry co-publications are 0.9% (98th) and business funds only 3.9% of R&D (82nd). Science and engineering are 11.9% of graduates (113th), resident patent filings fell from 1,027 (2019) to 563 (2024), and no deeptech-dedicated fund or deeptech exit was verified.",
+"104": "AI applications (Arabic NLP, decision intelligence), electronics and semiconductor design under Egypt Makes Electronics, cloud-lab biotech services and agritech, building on a large domestic market and software spending ranked 31st.",
+"105": "Government-led core (MCIT, ITIDA, TIEC, STDF, Egypt Ventures) with an active private VC and accelerator layer (Algebra, A15, Sawari, Flat6Labs) driving commercialisation. The 2026 Startup Charter brought 15+ public entities into one framework.",
+"106": "Emerging DeepTech ecosystem with strong research capacity and market scale but weak commercialisation; it needs dedicated deeptech capital, stronger tech transfer and more patent-based spin-offs.",
+"107": "Verify STEM-university and research-centre counts (ASRT), the deeptech startup share and exits, the 2024 researcher-density jump against UNESCO UIS, and the content of the National AI Strategy 2025–2030."
+},
+"kenya": {
+"101": "Emerging, capital-rich but research-thin. Kenya led Africa in startup capital in 2025 (US$1.04B, debt-led, per Partech) and ranks 2nd in Africa on StartupBlink 2026 (61st globally), but sits 102nd of 139 on the Global Innovation Index 2025, with outputs (85th) ahead of inputs (116th).",
+"102": "A deep investor base (Novastar's Fund III closed at US$147M in 2026; Kenya took four of Africa's nine 2025 megadeals) and R&D spending of 0.81% of GDP (2024), high for the region. Research anchors include KEMRI, KALRO, ILRI and icipe, and climate and hardware ventures are real (Octavia Carbon DAC, BasiGo and Roam e-mobility).",
+"103": "A thin research and talent pipeline: PhD graduates fell to 852 in 2025 from 1,022, researcher density is low (201 per million in 2023), and resident patent filings are small (396 in 2024). Internet use is only 35%, the Startup Bill remains in mediation, much headline funding is debt, and Gro Intelligence shut down in 2024 after raising US$117M.",
+"104": "Climate tech (direct air capture on Rift Valley basalt, climate enterprises via KCIC), e-mobility hardware, agritech and food systems (agriculture is 23.2% of GDP), health and biomedical research (KEMRI, icipe), and applied AI under the National AI Strategy 2025–2030 with first local GPU capacity at iXAfrica.",
+"105": "Private-capital-led with state and donor scaffolding. VC and debt funds drive startup finance; government contributes Konza Technopolis, 300+ public Digital Innovation Hubs and the AI strategy (at least KSh152bn needed); development partners such as the UN DigiKen programme and Mastercard Foundation fund hubs and skills.",
+"106": "Emerging, market-driven: a strong venture-finance and climate-hardware layer sits on a comparatively weak research and commercialisation base.",
+"107": "Whether the Startup Bill clears mediation and how its eligibility tests treat deeptech. Why World Bank researchers per million jumps to 384 in 2024 from 201 in 2023. A current deeptech startup count, which universities run working technology-transfer offices, and NRF grant volumes."
+},
+"nigeria": {
+"101": "Emerging, digitally led, with a thin research base. Nigeria ranks 105th of 139 on the Global Innovation Index 2025 (outputs 80th, inputs 127th) but 62nd globally and 3rd in Africa on StartupBlink 2026. Its startup scene is large; its science system is small, with 22 researchers per million and R&D spending of 0.28% of GDP (2019).",
+"102": "Scale and capital access: Africa's highest deal count in 2025 (102 deals, US$572M equity plus debt) and 118 active local and foreign equity investors. Remittances of US$20.9bn (2024) point to a large diaspora. Research output is growing (9,799 articles in 2023), and AI capability is emerging around NCAIR, the N-ATLaS LLM and startups such as Awarri and Intron.",
+"103": "Very low research inputs: 22 researchers per million and 0.28% of GDP on R&D, both last measured in 2019, and university-industry collaboration ranked 128th of 139. Public AI compute is minimal (a 100-vCPU pilot cloud) and only 410 resident patent applications were filed (2020). Capital is concentrated in fintech (56% of equity), equity fell 21% in 2025, and the flagship biotech 54gene shut down in 2023.",
+"104": "AI and data technologies, healthtech, fintech infrastructure, logistics optimization, climate solutions, and digital tools for large industries. Nigeria's large consumer market creates strong demand for scalable technology solutions, especially those addressing financial inclusion, healthcare, and business efficiency.",
+"105": "Private-sector and startup-driven ecosystem with growing government and donor support. Nigeria's ecosystem is mainly powered by entrepreneurs, investors, corporates, accelerators, and innovation hubs, while government initiatives and international organizations provide additional support.",
+"106": "Emerging, private-sector-driven digital ecosystem with nascent deeptech. It has strong startup and investor density but weak research inputs and commercialisation pathways.",
+"107": "Whether the National AI Strategy (Sept 2025) is funded and implemented, and NCAIR's compute plans. A current researcher and R&D survey, since nothing has been published since 2019. A verified deeptech startup count and any deeptech exit. Technology transfer activity at UI, UNILAG and Covenant, and the fate of dormant public incubators such as iDEA Hub."
+},
+"senegal": {
+"101": "Nascent. Senegal ranks 89th of 139 in GII 2025 and spends 0.58% of GDP on R&D (2015, latest), above the Sub-Saharan average. The startup scene is fintech-led (Wave), and little venture-backed, R&D-intensive tech was verified.",
+"102": "Comparatively high R&D intensity and researcher density for the region (572 per million, 2015), anchor institutions (UCAD, Institut Pasteur de Dakar, ISRA, AIMS Senegal with its machine-intelligence master's) and a Startup Act (Loi 2020-01) now in operation. 2025 funding reached US$223M (Partech).",
+"103": "R&D and researcher data are 10 years old, patenting is low (21 filings in 2023) and university–industry collaboration is weak (GII rank 76). Funding is debt-heavy ($139M of $223M) and equity investors fell 66%; no DeepTech-dedicated fund or accelerator was found.",
+"104": "AI and data science building on the AIMS machine-intelligence programme, agritech around ISRA and Afrikamart-style value-chain platforms, biomedical research at Institut Pasteur de Dakar, and solar/renewable energy research at CERER.",
+"105": "State- and donor-supported: DER/FJ, the Startup Act, FONSIS, World Bank Group/infoDev and AFD. The private side is led by Partech Africa (Dakar HQ), SME and gender-lens funds (Teranga, Brightmore, WIC Capital) and Sonatel backing incubation.",
+"106": "Nascent, fintech-led ecosystem with relatively strong research inputs but a thin DeepTech layer.",
+"107": "Post-2015 R&D survey data; how many startups hold the Startup Act label; the status of Sénégal Numérique SA, PTN Diamniadio, Orange Fab, Tolbi and Oolu; working sites for UGB, UASZ, UAM and ITA; and any DeepTech-specific fund or programme."
+},
+"cotedivoire": {
+"101": "Nascent. Côte d'Ivoire ranks 110th of 139 on GII 2025, with R&D at 0.07% of GDP (2016, latest), 17 patent filings (2023) and about 390 scientific articles a year. The startup scene is digital and fintech-led, and no deeptech-dedicated fund, programme or startup was verified.",
+"102": "An improving business climate (B-READY 2025 10th in Africa; StartupBlink IBEI 2026 81st of 125) and a legal base in Loi 2023-901 on digital startups. Research anchors include CNRA, Institut Pasteur CI and CSRS, engineering talent comes from INP-HB and ESATIC, and Abidjan hosts the AfDB.",
+"103": "Research inputs are near the bottom of global tables: R&D at 0.07% of GDP and the only researcher-density figure from 2005. Startup capital is thin at c. US$28M across 23 deals in 2025 (single source), and public seed money is small (Startup Boost Capital, XOF 1bn).",
+"104": "Agritech and agri-processing (agriculture is over a fifth of GDP; c. 40% of world cocoa), biomedical diagnostics around Institut Pasteur CI, and AI and data services if the March 2025 AI strategy's sovereign data centres and cloud are funded.",
+"105": "State-led and DFI-supported: the digital ministry, CDC-CI Capital, Agence Emploi Jeune and the VITIB free zone drive programmes, with AfDB, Digital Africa and Dutch-funded Orange Corners alongside. Private VC (Saviu, Comoé Capital, Janngo, Mstudio) is small and generalist.",
+"106": "Nascent, government-driven digital ecosystem with a negligible deeptech layer; the business climate is improving faster than the research base.",
+"107": "Whether the AI strategy was adopted and budgeted; how many startups hold the Startup numérique label; a Partech or Big Deal figure to confirm 2025 funding; whether any university runs a technology-transfer office; and whether VITIB hosts R&D facilities beyond offices and data centres."
+},
+"ghana": {
+"101": "Emerging, startup-led and research-thin: Ghana ranks 101st of 139 in the GII 2025 and 87th on StartupBlink 2026, and its latest measured R&D spend is 0.38% of GDP from 2010. Deeptech is a small layer (agri-hardware, e-mobility, biomedical research) inside a largely digital startup scene.",
+"102": "A dense support layer (over 100 hubs and accelerators; 103+ Ghana Hubs Network members), MEST Africa's Accra training-and-investment model, NEIP and YouStart public finance, and an apex angel network (GAIN). Publications doubled from 1,653 (2019) to 3,270 (2023), biomedical institutes are strong (Noguchi, KCCR), and Google runs an AI research centre and AI Community Center in Ghana.",
+"103": "Very weak R&D measurement and spend: no GERD data since 2010, 87.5 researchers per million (2015) and only 6 resident patent applications in 2023. Startup capital is thin and debt-heavy at c. US$90M in 2025 (about 45% debt), the Startup Bill is not confirmed as law, and women are only 24% of STEM professionals.",
+"104": "Agritech and agri-hardware (grain-moisture and storage sensing, cocoa research), healthtech and diagnostics built on Noguchi and KCCR, e-mobility and clean energy (ST Mobility, Kofa), and applied AI around Google's Ghana research centre.",
+"105": "Hub-and-donor-supported model: private hubs and foundations (MEST Africa, Mastercard Foundation, KIC) carry most startup support, while government acts through NEIP, MoCDTI and MEST and is pushing research commercialisation as external aid falls.",
+"106": "Emerging/nascent deeptech ecosystem: strong support density and rising research output, but very low R&D investment, researcher density and patenting.",
+"107": "Which universities run technology transfer offices; the 2026 status of the Startup Bill; whether R&D survey data newer than 2010 exist; and which Ghana-based VC funds actively back deeptech."
+},
+"tunisia": {
+"101": "Emerging, research-rich but commercialisation-poor. Tunisia ranks 76th of 139 on the Global Innovation Index 2025 and 84th on StartupBlink 2026, combining strong scientific output (17th worldwide on articles per unit of GDP) with among the world's weakest research-to-industry links (136th of 139 on research-industry co-publications).",
+"102": "A deep STEM talent base: science and engineering are 37.93% of all tertiary graduates, 2nd of 139 economies, supported by 526 university research laboratories and units and 1,668 researchers per million. Gender balance is unusually strong (women are 58% of STEM advanced-degree graduates). The Startup Act is a mature, functioning regime with 1,314 labels granted and 1,124 active as of April 2026.",
+"103": "Research does not reach market: 136th of 139 on research-industry co-publications and 123rd on business sophistication. Brain drain is severe, with the Order of Engineers estimating more than 45,000 engineers have emigrated against ~110,000 registered. R&D spending is stuck at 0.75% of GDP with no observation published since 2019, and capital is thin (~US$42M in 2025 on Partech's equity-plus-debt basis).",
+"104": "AI and machine learning, on the strength of the InstaDeep precedent and the 2026-2030 national AI strategy; biotech and health, anchored by Institut Pasteur de Tunis and the Sidi Thabet biotech technopole; and climate, water and agritech, where Kumulus Water, Wattnow and nextProtein have raised international rounds.",
+"105": "State-led and donor-financed. Smart Capital/Startup Tunisia, the ANAVA fund of funds (EUR 100M target, EUR 45M committed across 10 funds as of Feb 2025) and the Startup Act form the ecosystem's spine, financed largely by development partners including a US$75M World Bank project alongside KfW, the EU and AFD. Private capital exists but is shallow, and corporate demand is nascent.",
+"106": "Emerging, government-driven. Strong research and talent inputs with weak commercialisation and funding outputs; closest in shape to the government-driven cluster, but without the scale of Egypt or South Africa.",
+"107": "Whether Startup Act 2.0 (drafting announced April 2026) addresses commercialisation and capital rather than labelling alone; whether the El Khawarizmi supercomputer gets published specifications and an access regime; whether the 2026-2030 AI strategy is funded and published in full; and a current deeptech startup count, since the only figure available (40, Briter) is press-relayed, gated at source and dated April 2024."
+},
+"algeria": {
+"101": "Early-stage and state-built. Algeria ranks 115th of 139 in the GII 2025 (unchanged) and 109th on StartupBlink 2026. Research inputs are rising (1,764 researchers per million in 2024, 7,677 articles in 2023, resident patent filings up from 471 in 2022 to 1,084 in 2024), but Disrupt Africa counted only two funded Algerian startups in 2025.",
+"102": "A large technical talent base: science and engineering are 31.1% of graduates (15th globally), women are 51% of STEM graduates and about 65,000 doctoral candidates are enrolled. The labelling regime works (2,300 labelled startups, Scale-up label added Dec 2025), public research capacity is sizeable (1,440 labs, 23 centres) and a dedicated AI school (ENSIA) exists.",
+"103": "Capital and commercialisation: research-industry co-publications are 0.6% (120th), only one VC fund (Afiya, July 2025) has been approved and there are no deeptech exits. R&D spending is low at 0.44% of GDP, IP protection is weak (IPRI 103rd of 126) and medical brain drain is significant (6,891 Algerian-trained doctors in France).",
+"104": "AI (Dec 2024 national strategy, ENSIA, the Algérie Télécom DZD 1.5bn AI/cyber/robotics fund, 7%-of-GDP target by 2027); renewables (CDER); biotech (CRBt); robotics and microelectronics (CDTA); and space and quantum, where new university tracks open in 2026-27.",
+"105": "State-led: the startup ministry, label decrees, ASF, Algeria Venture and state-owned corporates such as Algérie Télécom supply most support and capital. Private VC is only now forming (Afiya, Tell Group), and development partners (World Bank technical assistance, GIZ) play an advisory rather than financing role.",
+"106": "Emerging, government-driven. Research and talent inputs are improving, but private capital is minimal and no deeptech exits have occurred.",
+"107": "Whether the 2026 startup IPO pipeline (at least 5 expected) and the Scale-up label yield real exits; what Afiya and the Algérie Télécom fund actually deploy; the AI strategy's budget; whether the 2017 to 2023 jump in researchers per million is a method change; and manual checks of robots-blocked actors (ANADE, CRTSE, Ouedkniss, Maystro, Sylabs, Minassa, Casbah Business Angels)."
+},
+"somalia": {
+"101": "Very early-stage and fragile: about 40 tracked startups and a #108 StartupBlink rank (2026), with no measurable R&D. Momentum comes from mobile money (c. 73% penetration) and a small hub network (iRise, SIMAD iLab, Harhub), backed by telecoms, banks and donors.",
+"102": "Widespread mobile money and a strong telecom/payment backbone (EVC Plus; National Payment System US$2.4bn in 2025); a large remitting diaspora (c. US$2bn a year); active university incubation (SIMAD iLab, LEAP fund).",
+"103": "Insecurity and weak institutions; no R&D or researcher data and only 578 Scopus papers (2024); scarce capital (over $1.2M total tracked, $0 VC per Dealroom); no startup act and an IP law still in drafting.",
+"104": "Fintech and mobile money, e-commerce and logistics, edtech, agritech and climate-resilience tech.",
+"105": "Private-sector- and diaspora-driven (telecoms, banks) with hub- and donor-supported incubation; the state role is growing via the MoCT digital strategy and the UNIDO-backed BIC Somali network.",
+"106": "Nascent, fragility-constrained ecosystem with strong fintech foundations: high need, early infrastructure.",
+"107": "Map active startups and their survival; quantify mobile-money and fintech rails; assess university tech programmes; identify any local angel/seed capital; gauge security and connectivity constraints."
+},
+"rwanda": {
+"101": "Among Africa's most deliberately built ecosystems, with strong state leadership, R&D at 0.79% of GDP, top graduate institutions (CMU-Africa, AIMS) and anchors such as Zipline and Ampersand. Scale is still small: about 133 researchers per million, 11 patent applications (2024), GII 2025 rank 104th and StartupBlink 2026 rank #100.",
+"102": "Business-ready regulation (B-READY 2024 top in Sub-Saharan Africa); coordinated state programmes (NCST research funding, the $200M Rwanda Digital Acceleration Project, Hanga grants); Kigali Innovation City under development; e-government at scale (Irembo); a dense hub network (Norrsken House, kLab, Impact Hub).",
+"103": "Small domestic market; thin local capital with no annual funding total tracked; a small AI talent pool and limited local GPU/HPC capacity; reliance on DFIs and foreign institutions; Startup Act still only proposed; research commercialisation just starting.",
+"104": "Drone and robotics logistics, e-mobility and climate tech, AI and data science (backed by the AI Scaling Hub), govtech and fintech, and healthtech.",
+"105": "Strongly government-orchestrated (MINICT, RDB, NCST, KIC) with DFI backing (AfDB, World Bank/AIIB, Africa50) and a growing private hub and VC layer (Norrsken, Rwanda Innovation Fund).",
+"106": "Fast-rising, government-built hub with deep-tech anchors: strong on policy and institutions, still scaling in market, capital and compute.",
+"107": "Track KIC build-out and tenants; follow the Startup Act; map UR, ACEIoT and CMU-Africa spin-offs and patents (RDB: 35 filings in 2025); quantify Rwanda Innovation Fund and Hanga deal flow; measure annual startup funding, PhD output, gender balance and talent retention."
+},
+"ethiopia": {
+"101": "Nascent but accelerating. A very large (~120M) market and recent telecom liberalization are unlocking a young ecosystem long constrained by connectivity, forex scarcity and limited private capital.",
+"102": "Huge market, strong state ambition in AI (EAII, AI UniPod) and space (SSGI), an enacted 2025 Startup Proclamation, strong regional publication output (12,837 Scopus documents in 2024, 6th in Africa), and growing fintech/e-mobility traction (Dodai, Chapa, Kifiya).",
+"103": "Very low and dated R&D intensity (~0.27% of GDP, 2017), ~89 researchers per million, very thin VC (~$3M tracked in 2023), low internet penetration (~22%), and heavy Addis Ababa concentration.",
+"104": "Fintech/digital payments, EV/e-mobility & battery-swapping, agritech, and state-led AI and geospatial applications.",
+"105": "State-led and donor-supported, top-down (MInT, EAII, SSGI, IT Park) with an emerging private layer of hubs and a few VCs.",
+"106": "Nascent / early-emerging.",
+"107": "Whether Startup Proclamation directives, the Startup Grant Program and the Fund of Funds are operating; current researcher headcount and R&D data; 2024-25 funding totals; B-READY 2026 score; EAII/AI UniPod spin-outs."
+},
+"uganda": {
+"101": "Early-stage but genuinely active. Real institutional scaffolding (STI Secretariat, UNCST, hubs since 2010, a state Deep Tech Centre) and a small credible startup base; funding is small but recovering (~US$22M in 2025, #13 in Africa).",
+"102": "Anchor research university (Makerere: #2 in SSA for university-industry engagement; Mak-AI, UniPod), one of Africa's earliest hub scenes (Hive Colab, Outbox), state-led hardware (Kiira EV plant) and applied AI (Sunbird AI).",
+"103": "Low R&D intensity (0.44% of GDP vs ~2.6% world), 81 researchers per million, tiny patenting (22 resident applications in 2024), weak lab-to-market (13 of 19 funded prototypes abandoned), thin VC, and no enacted startup act.",
+"104": "Agritech/agri-fintech (Emata), fintech & SME lending (Numida, Ensibuuko), digital health (Rocket Health), local-language AI (Sunbird AI) and e-mobility (Kiira Motors).",
+"105": "Donor- and university-anchored, Kampala-centric hub model; government moving from a ministry to a nimble Presidential STI Secretariat, with policy still being drafted.",
+"106": "Nascent-to-emerging.",
+"107": "Status of the Startup Policy and the AI & emerging tech strategy; national STEM/PhD graduate counts; B-READY 2026 score; whether the Deep Tech Centre and Kiira plant produce spin-offs; Startup Uganda's member list."
+},
+"mauritius": {
+"101": "Emerging / early-growth. Small but well-structured, with strong enabling institutions (MRIC, EDB) and an active policy pipeline, but thin deep-tech output.",
+"102": "Top innovation framework in the region (GII 2025: 53rd, 1st in Sub-Saharan Africa), mature ICT/financial-services base (ICT 5.6% of GDP), high internet penetration (79.5%), a Digital Blueprint 2025-29 with an AI strategy, and a Start-Up Act announced.",
+"103": "Very low R&D intensity (0.26% of GDP), tiny patenting (14 applications), tiny domestic venture funding (~$1.7M), no national HPC, and few genuine deep-tech startups; StartupBlink rank volatile (out of top 100 in 2025, 85th in 2026).",
+"104": "FinTech and AI credit (Black Swan), decision-AI (Rwazi), IoT (Naveo), AI telemedicine (TIBOK), ocean science (MOI), and space (joint satellite with ISRO).",
+"105": "State-enabled, services-and-finance-led hub leveraging offshore/African linkages.",
+"106": "Emerging (small, policy-led enabler economy).",
+"107": "Whether the Start-Up Act is enacted; domestic deployment of Mauritius-domiciled VC; PhD/engineer counts; patent activity; whether the AI Tech Park and GPU clusters materialise."
+},
+"tanzania": {
+"101": "Nascent-to-emerging. Growing research output (c. 1,450 articles in 2023) but thin per-capita research capacity and no adopted startup framework.",
+"102": "Startup base of 1,041 mapped ventures (2024) with funding rebounding to US$52M in H1 2026 after US$12M in 2025; scaled fintech/tradetech (NALA, Ramani); strong health and agri research institutes (Ifakara, NIMR, TARI); hubs and incubators (DTBi, Sahara) and World Bank Digital Tanzania support.",
+"103": "Startup policy still in draft in 2026; R&D last measured at 0.51% of GDP (2013) with c. 19 researchers per million; no resident patent filings in 2024; 70% of startups pre-revenue and funding volatile; deep-tech remains shallow versus digital services.",
+"104": "FinTech/payments, AgriTech, off-grid clean energy, digital SaaS, and translation of health/biomedical research.",
+"105": "Donor-supported, hub-and-cluster model centred on Dar es Salaam, with COSTECH coordinating research and MCIT leading digital and startup policy.",
+"106": "Emerging (early-stage, funding momentum but weak institutional and regulatory scaffolding).",
+"107": "Adoption of the National Startup Policy and PE/VC regulations; a fresh R&D survey (GERD, researchers); STEM/PhD graduate counts; share of funding that is genuine deep-tech; local vs foreign investor share; whether Buni Hub is still active."
+},
+"namibia": {
+"101": "Small and recently slipping: #94 globally on StartupBlink 2026 (down from #85) but still 2nd in Southern Africa, and 91st of 139 in GII 2025. Research intensity is thin at 0.65% of GDP (2022) and 225 researchers per million.",
+"102": "World-class natural-resource endowments (3rd-largest uranium producer, 12% of world supply in 2024) and a credible green-hydrogen agenda anchored by the c. $10bn Hyphen project and UNAM's NGHRI pilots, plus genuine international science infrastructure in the H.E.S.S. observatory.",
+"103": "No Startup Act identified, no deep-tech-specific VC (the new US$10M Ndjaba Seed Fund is generalist), no identified national HPC capacity, very few patents (16 by origin, 2022) and a small researcher base. Funding depth and the slow path to Hyphen's FID (now end-2027) are binding constraints.",
+"104": "Green hydrogen and its value chain via UNAM's NGHRI pilots; mining technology; marine and fisheries science via SANUMARC; and fintech/payments, where JABU raised international capital and has since pivoted to cash digitisation.",
+"105": "State-coordinated and donor-supported rather than capital-led: NCRST and NIPDB steer ScaleUp Namibia, Basecamp (a GIZ legacy, now a non-profit) runs incubation, and large-scale energy R&D is pulled in by foreign project finance (EU, AfDB) rather than domestic venture funding.",
+"106": "Nascent-to-emerging. A single headline VC round (JABU's US$15M Series A, 2022), c. 52 tracked startups and a first local seed fund (2026) indicate a pre-scale ecosystem with one strong exemplar, not a self-sustaining pipeline.",
+"107": "Verify annual startup funding totals, STEM/PhD graduate headcounts and BIPA patent filings; establish whether NGHRI research yields commercialisable IP; map whether Hyphen and uranium majors procure locally; check whether NCRST's planned technology stations have been built."
+},
+"zambia": {
+"101": "Zambia's deep-tech ecosystem is nascent and shaped by copper, which earns over 70% of export revenue. GII 2025 ranks it 112th of 139, with knowledge and technology outputs its weakest pillar (125th).",
+"102": "Strengths are recent policy momentum (AI Strategy 2024, STI Policy 2025, Inventors Bill finalised 2025), 14 doctorate-awarding universities led by UNZA and Copperbelt, a large youth population, and active hubs such as BongoHive and the Mukuba UniPod.",
+"103": "R&D data are old and thin (GERD 0.28% of GDP and 42 researchers per million, both 2008), with about 367 articles (2023) and 18 resident patents (2024). Startup funding is small and fintech-led ($44M in 2022, $32M in 2023), with no deep-tech-dedicated investor and no STEM-graduate data.",
+"104": "Mining technology (traceability, AI resource mapping, safety) is the clearest opportunity, backed by the MineTech Hub. AI-enabled agriculture, as AgriPredict shows, and infectious-disease health research are the next strongest areas.",
+"105": "The model is state-led on policy and donor- and corporate-led on infrastructure. MoTS drives the AI Strategy, STI Policy and Innovation and Inventors Bill, while UNDP (UniPod, MineTech Hub), Google (AI CoE at UNZA) and Huawei (AI data centre MoU) supply facilities.",
+"106": "Nascent / early-stage deep-tech ecosystem with policy momentum but weak R&D, talent data and capital.",
+"107": "Check whether the Innovation and Inventors Bill and the venture capital fund are enacted and capitalised. Find current R&D, STEM-graduate and research-centre data, and verify deep-tech startups and investors (e.g. Zambia Flying Labs, ZBAN, Inside Capital)."
+},
+"zimbabwe": {
+"101": "Zimbabwe's DeepTech ecosystem is nascent: a sizeable university system (20 accredited universities), a long-standing state R&D apparatus (SIRDC since 1993, RCZ since 1986, ZCHPC at UZ) and a new National AI Strategy 2026–2030 launched in March 2026. GII 2025 ranks it 129th of 139 and StartupBlink 2026 118th globally.",
+"102": "Education 5.0 innovation hubs at six state universities (from 2018), rising research output (~520 articles in 2023), a high reported share of S&E graduates (30.2%) and ZCHPC as a rare national HPC asset.",
+"103": "No current R&D-spending data and only a 2012 researcher figure (95 per million), few resident patents (26 in 2024), tiny venture funding (~US$2M in 2022), no dedicated IP enforcement law and severe brain drain (35,938 UK work visas in one year).",
+"104": "Applied AI in agriculture, health, mining and public services (the AI strategy's flagship areas), telco-led AI demand (Econet AI, 2026) and climate and energy tech such as NeedEnergy and Mobility for Africa.",
+"105": "State- and donor-led: capital comes from NVCCZ, impact and DFI investors (I&P Digital Energy, PIDG InfraCo, formerly InfraCo Africa), angel syndicates such as Heritage AIN and UNDP-backed challenges, with private international VC largely absent.",
+"106": "Nascent, policy-driven and university-centric ecosystem; early stage.",
+"107": "Track whether the STI Start-Up and Knowledge-Based Economy Promotion Bill is enacted, whether the ZCHPC 300 TF upgrade was delivered, and find current 2024/25 startup funding and R&D-spending figures."
+},
+"botswana": {
+"101": "Botswana's research base is small and poorly measured: GERD was 0.56% of GDP and researchers about 180 per million, both from 2013, and GII 2025 lists both as missing. Output is flat at about 380–390 articles a year, concentrated in BIUST (space, SKA, drones), BITRI (energy, materials, ICT) and BHP (HIV research), with BOTSAT-1 (March 2025) the most visible deeptech milestone.",
+"102": "Strengths are a few capable institutions, a first national satellite, a Tier III national data centre (Dec 2025), majority-female tertiary enrolment (58%) and stable institutions with reasonable regulatory scores (B-READY 66 regulation, 68 efficiency).",
+"103": "Gaps include stale R&D statistics, modest talent output (about 2,800 STEM graduates and 33 PhDs in 2020/21), very weak university–industry collaboration (GII rank 133 of 139), thin risk capital (only $25.7M tracked across 4 rounds), no Startup Act, no diaspora policy and no identified HPC/AI compute.",
+"104": "The most promising areas are space and earth observation (BIUST, BOTSAT-1), biomedical and HIV research (BHP), agritech and AI for local languages (Seipone.ai), and climate tech via the Scalar programme linked to a $150M fund.",
+"105": "State-led model: the Ministry of Communications and Innovation steers BITRI, BDIH and BoFiNet, CEDA and LEA provide debt and SMME support, and new private VC (Botswana Tech Fund), angels (ANB, 40 members) and donors (EU P67.7M, UNDP UniPod, Orange Digital Center) are emerging alongside.",
+"106": "Nascent, early-stage ecosystem: unranked globally in StartupBlink 2026, with manufacturing only about 5.7% of GDP and an economy dependent on diamonds (over 80% of exports).",
+"107": "Investigate current R&D spend and researcher counts, the status of the national AI policy, Botswana Vaccine Institute and other research centres, deeptech startups beyond the few listed, and early results from the Botswana Tech Fund, Botswana Innovation Fund and Scalar programme."
+},
+"cameroon": {
+"101": "Cameroon is a small, early-stage tech ecosystem with almost no deep-tech layer. GII 2025 ranks it 116th of 139, and startups (about 101 in 2021) cluster in fintech and healthtech.",
+"102": "Scientific output is growing, from about 843 S&T articles in 2018 to about 1,547 in 2023, and science and engineering graduates are 31% of all graduates. GII rates university–industry collaboration moderate (rank 63).",
+"103": "R&D spending and researcher counts are not reported, resident patenting is minimal (43 patents by origin, 2023), and funding is thin (US$14M across 3 deals in 2024). Infrastructure is the weakest GII pillar (rank 134), with 46% internet use and no public HPC; about a third of new doctors emigrate.",
+"104": "Medical devices (Himore Medical's Cardiopad), off-grid solar with PAYG technology (upOwa) and biomedical research (Centre Pasteur, CIRCB) are the nearest deep-tech strengths. ENSPY, the University of Buea and AIMS Cameroon could anchor deep-tech programmes.",
+"105": "Policy-led and donor-supported: MINPOSTEL leads digital policy, a national AI strategy was unveiled in July 2025, and startup equipment has been duty-free since January 2026 via a startup registry. Support comes from hubs and corporates (Orange Digital Center, CDIC) and a small local capital base (Cameroon Angels Network, Fako Capital).",
+"106": "Nascent: an emerging digital-startup ecosystem without a dedicated deep-tech pipeline, Startup Act or specialised deep-tech financing.",
+"107": "Research-institute counts and budgets under the research ministry (MINRESI, IRAD), Waspito's status and website, ActivSpaces' current activity, and any deep-tech programmes at ENSPY or Buea."
+},
+"malawi": {
+"101": "Malawi is a very early-stage, agriculture-dominated ecosystem: GII 2025 ranks it 125th, StartupBlink 2026 leaves it unranked, and about 20 startups are tracked. R&D spending was 0.18% of GDP in 2019.",
+"102": "Scientific output is relatively strong for its income level (S&E articles rank 37th in GII per PPP$ GDP), led by biomedical research at MLW and KUHeS. It also has a distinctive drone niche: the Kasungu humanitarian drone corridor (2017), the African Drone and Data Academy (2020) and local builders such as MicroMek.",
+"103": "Researcher density is very low and falling (25 per million in 2019, down from 50 in 2010), patenting is negligible (3 resident applications in 2016) and internet use is 19% (2024). Tertiary enrolment is 2.7% and private credit ranks 135th in GII, with no local VC or angel network found.",
+"104": "Drones/UAV, agri-sensing with AI (Mechro), construction 3D printing (14Trees) and biomedical research are the most promising deeptech areas.",
+"105": "Donor- and grant-led: MICF, the Growth Accelerator and NCST research grants (MK500M in FY2024/25) dominate, while equity is concentrated in a few non-deeptech firms such as Yellow (c. $57M of $67M cumulative).",
+"106": "Nascent, donor-dependent ecosystem with niche strengths in drones and biomedical research; policy is being refreshed (NSTIP 2025–2035 in development, startup bill drafted but not enacted).",
+"107": "Track NSTIP finalisation and the startup bill, the end-2026 national HPC launch at the National Data Center, and research-commercialisation financing, which NCST itself flags as weak. Verify websites for LUANAR, DARS, MICF and the ministries."
+},
+"drc": {
+"101": "The DRC's DeepTech ecosystem is embryonic: R&D spending was last measured at 0.41% of GDP (2015), with about 10 researchers per million and 243 scientific articles (2023). StartupBlink tracks only 12 startups and leaves the country unranked in 2026.",
+"102": "Key strengths are biomedical research at INRB (Ebola, mpox; WHO collaborating centre) and agronomic research at INERA. The DRC produces about 76% of world cobalt (2024, USGS), a strategic battery-minerals angle that local innovation barely uses.",
+"103": "Funding is very thin: AfricArena recorded only US$0.4M of startup funding in 2025, and local capital is limited to small angel groups and the FOGEC guarantee fund. Infrastructure gaps are severe, with 19.7% internet use (2024), about 22% electricity access and only four data centres.",
+"104": "The most promising DeepTech niches are climate and energy tech (off-grid solar such as Nuru and Altech), biomedical research and diagnostics linked to INRB, agritech, and minerals-related engineering.",
+"105": "A donor- and corporate-led model: the World Bank (PADMPME, then the US$45M COPA Digital innovation window), AFD, Rawbank's We Act and Orange programmes drive support, with Silikin Village and CINOLU as main hubs. Policy momentum (Startup Act 2022, Plan National du Numérique 2026–2030) is real but implementation lags.",
+"106": "Nascent / early-stage ecosystem with niche research strengths but weak commercialisation capacity.",
+"107": "Investigate WIPO GII 2025 status, the IP office and OAPI/ARIPO position, STEM and PhD graduate numbers, and whether Startup Act labelling has started. Verify websites for INRB (inrb.cd), INERA, Nuru, FEC and Congo Business Angels."
+},
+"mozambique": {
+"101": "Mozambique is an early-stage innovation system: GII 2025 ranks it 128th of 139, with Knowledge & technology outputs (131st) and Human capital & research (130th) as its weakest pillars. R&D spending was last measured at 0.31% of GDP (2015), with 44 researchers per million.",
+"102": "Research capacity is concentrated in a few public institutions, notably UEM, health research (CISM, INS) and agriculture (IIAM). Output remains small at c. 205 S&T articles (2023) and 10 resident patent applications (2024).",
+"103": "Startup funding is negligible: Mozambique was absent from Disrupt Africa's 19 funded countries in 2025 and StartupBlink leaves it unranked. The main capital sources are donor programmes and Gapi-SI (MSME development finance), not venture capital.",
+"104": "Deep-tech pockets are applied and donor-linked, led by drones and geospatial analytics (Mozambique Flying Labs; the AfDB-managed drone training centre for disaster management). Agricultural and biomedical research (IIAM, CISM) offer further science-based niches.",
+"105": "Policy is in flux: the STI Policy (2024) and ENDE 2025–2044 plan to strengthen the Maluana park and build 4 science parks, while MCTES was abolished in Jan 2025 and digital affairs moved to the Ministry of Communications and Digital Transformation. INTIC is drafting a National AI Strategy and an AI association (AMIA) launched in 2026; no Startup Act was found.",
+"106": "Nascent, donor-driven ecosystem: support infrastructure is thin (Orange Corners Maputo, the UEM incubator under MDITecHub, three AfriLabs hubs), and internet use of only 20.5% (2024) and manufacturing at 6.2% of GDP limit demand.",
+"107": "Investigate whether very high FDI inflows (GII rank 1) and donor digital programmes (World Bank US$200m) can anchor industrial, geospatial and climate deep-tech demand. Also verify INTIC's AI strategy timeline, FNI grant volumes, and data on PhDs, engineers and startup exits."
+},
+"madagascar": {
+"101": "Madagascar has a very early-stage innovation ecosystem with almost no deeptech, ranking 120th of 139 in the GII 2025. R&D spending is about 0.01% of GDP (2017), there are about 33 FTE researchers per million people (2018), and residents file only 2 to 9 patent applications a year.",
+"102": "Strengths lie in natural-science research on health, agriculture and the environment (Institut Pasteur de Madagascar, FOFIFA, CNRE) with French partners such as IRD. Output is about 153 journal articles a year (2023), but university–industry collaboration is very weak (rank 123/139).",
+"103": "Talent is thin: tertiary enrolment is about 6%, although 24% of graduates are in science and engineering. The country has about a third of the 40,000 engineers it needs, and the engineers' order links the shortage to brain drain.",
+"104": "Funding is grant-led: World Bank PIC3 runs Miary Digital ($15k grants; 43 startups in cohort 1, 26 in the next wave) and the EU's IncuBoost is worth €5m. Private risk capital is limited to Miarakap/I&P, MAIC and Orange Ventures, and the largest climate-tech raise is WeLight's €19m for solar mini-grids.",
+"105": "A donor- and telco-led model concentrated in Antananarivo (Habaka, Orange Digital Center/Orange Fab, FabLab at the University of Antananarivo). Internet use is only 18.7% (2024), ICT access ranks 137/139, and no HPC or AI compute was found.",
+"106": "Nascent / pre-emerging. MNDPT runs the PSN 2023–2028, a Startup Act is still being drafted (Dec 2025), and an Indian Ocean applied-AI institute is at the feasibility stage; a new government formed in Oct 2025 and policy stability ranks 124/139.",
+"107": "Investigate startup funding totals, exits and gender data; whether the Startup Act is adopted; the AI institute feasibility study; and deeptech potential in solar mini-grids, agri-data and biomedical research building on Institut Pasteur."
+},
+"benin": {
+"101": "Benin is an early-stage, state-led ecosystem: Sèmè City, the 2023 startup-label decree and the 2023–2027 AI & Big Data strategy all come from government. GII 2025 ranks it 118th of 139, and private deeptech capital and corporate R&D are nearly absent.",
+"102": "Strengths are policy and niche science: B-READY 2025 places Benin 5th in Africa (60.21), and research niches include malaria-vector entomology (CREC with LSHTM), agricultural research (INRAB) and mathematics (IMSP). Science and engineering make up 21.8% of graduates.",
+"103": "There is no GERD or researcher data, output is about 437 articles (2023) and 25 patents by origin (2023), and research–industry co-publications rank last (139/139). Funding is shallow: about $100m in 2025, almost all one Spiro round, and only one angel network (BBAN).",
+"104": "The most promising areas are climate and off-grid energy (MyJouleBox), mobility electrification (Spiro), agritech and agro-processing tech linked to the GDIZ zone, and applied AI via Sèmè City's AI Innovation Lab.",
+"105": "Government-driven hub model centred on Sèmè City and Cotonou, supported by donors (UNDP, AUF VaRRIWA, LuxAid) and a small hub scene (EtriLabs, BloLab, UAC Startup Valley). Only 15 startups held the national label in May 2025.",
+"106": "Nascent / emerging DeepTech ecosystem.",
+"107": "Find national R&D spending and researcher counts, national PhD and STEM graduate totals, corporate R&D and innovation programmes, any public HPC or AI compute, and verify ABeVRIT, INRAB, IMSP and BBAN websites."
+},
+"togo": {
+"101": "Togo's research base is thin and largely public: R&D spending is about 0.22% of GDP (2024), with 58 researchers per million and roughly 136 articles a year (2023). Capacity centres on the Université de Lomé (56 research structures, three African Centres of Excellence) and ITRA for agriculture; GII 2025 ranks Togo 117th of 139.",
+"102": "Strong digital-government leadership (MESPTN, Togo AI Lab with UC Berkeley CEGA) and a top regional business climate (B-READY 2024: 1st in West Africa). Niche research strengths in poultry and agricultural science, plus a state-backed hub (Djanta Tech Hub) and a World Bank-financed data centre.",
+"103": "Early-stage capital is scarce: Gozem's $30M Series B (Feb 2025) accounts for most visible funding and development finance institutions dominate. Internet use is low (39.5%), STEM and PhD graduate data are missing, the startup law (2023) is unratified, and there is no national AI compute or AI strategy.",
+"104": "Government AI and data science (Togo AI Lab), local-language voice AI (Umbaji), agri and poultry science (ITRA, CERSA) and a nascent drone industry (€24M Africa Drone Company deal with Poland, May 2026).",
+"105": "Small, state-led and digital-government-first: ministries and donors (GIZ ProDigiT, World Bank, CEGA) drive infrastructure and programmes, while private deeptech activity is limited to a handful of startups and grassroots spaces such as WoeLab.",
+"106": "Nascent ecosystem (unranked in StartupBlink 2026; 300+ registered startups but few deeptech).",
+"107": "Check ratification of the startup law and the Togo Digital 2025-2030 strategy, find STEM/PhD graduate data, confirm official websites of Djanta Tech Hub, WoeLab, TOGOBAN and Université de Kara, and identify deeptech startups and investors beyond fintech."
+},
+"burkinafaso": {
+"101": "Burkina Faso is a very early-stage deep-tech ecosystem: GII 2025 ranks it 126th of 139 (inputs 130th, outputs 119th), R&D spending fell to about 0.10% of GDP in 2024, and resident patenting is negligible.",
+"102": "Strengths lie in science rather than commercialisation: articles rose from about 314 (2020) to 520 (2023), 25.3% of graduates are in science and engineering (GII rank 42), and CNRST institutes and CRUN Nanoro run solid agricultural and malaria research.",
+"103": "Capital is the binding constraint, with VC deals near zero and falling; talent is thin at the top (232 research PhDs in 2023, 2,218 permanent academic staff, women about 10% of staff), and internet use is only 28%.",
+"104": "Most promising are applied agri, health and energy niches: malaria vaccine trials (CRUN), agricultural research (INERA), IRSAT's energy and AI/IoT work, AI health apps (Emera AI) and drones for mapping and agriculture (Naana, Flying Labs).",
+"105": "State- and donor-led: MESRI, FONRID and ANVAR drive research funding and valorisation, the World Bank's c. $170M PACTDIGITAL-BF funds digital infrastructure, EU/OACPS VaRRIWA backs tech transfer, and Orange, La Fabrique and BeoogoLAB supply incubation.",
+"106": "Nascent / early-stage deep-tech ecosystem with research pockets but very weak capital, patenting and commercialisation.",
+"107": "Track adoption of the draft Startup Act and the AI action plan, find current researcher and diaspora data, and verify further deep-tech startups, investors and the official sites of ANVAR, AFP-PME and the digital ministry."
+},
+"mali": {
+"101": "Mali is an early-stage, state-led ecosystem: it ranks 135th of 139 in GII 2025, spends c. 0.15% of GDP on R&D and has c. 26 researchers per million. Research is concentrated in health/malaria (USTTB) and agriculture (IER).",
+"102": "The main strength is a new state push on AI: CIAR-Mali (public status since 2023) opened its campus in Sept 2026 and had 94 learners in March 2026. RobotsMali's AI4D Lab works on African-language speech and translation, and the 2026 Semaine du numérique had an AI theme.",
+"103": "There is no AI strategy, the 2024–2028 digital economy policy is still being drafted and the 2019 Startup Act shows no sign of enactment. Capital is very thin: c. $60M raised cumulatively, no local deeptech investors found, and tertiary enrolment is only 4.6%.",
+"104": "Most promising are AI applied to health and agriculture (CIAR-Mali, RobotsMali African-language AI) and agri-focused hardware and data, such as Millenium Technologies' Maliba drones and OKO's satellite-based crop insurance.",
+"105": "A state-led model built around CIAR-Mali and the digital economy ministry, with a few general hubs (DoniLab, Impact Hub Bamako, Bamako iHub, Orange Digital Center) and donor support from GIZ and the World Bank; Russia's SPbPU now trains CIAR faculty.",
+"106": "Nascent / early-stage ecosystem.",
+"107": "Confirm CIAR-Mali's compute, staffing and budget; the status of the Startup Act and digital economy policy; S&E and PhD graduate numbers; and any Mali-based investors, grants or exits."
+},
+"niger": {
+"101": "Very early stage: GII 2025 ranks Niger 139th of 139 (inputs 139th, outputs 133rd), and StartupBlink 2026 leaves it unranked with one tracked startup.",
+"102": "Strengths are applied research institutes hosted in Niamey: CERMES (biomedical, Pasteur Network), AGRHYMET and ACMAD (climate services) and INRAN (agronomy), plus UAM and the EMIG engineering school. Output is small (c. 90 S&E articles in 2023) and patenting negligible.",
+"103": "Research is barely measured: no GERD data and the latest researcher count is c. 27 per million (2013). Talent is thin (947 permanent public-university lecturers, 12.3% of graduates in science and engineering, knowledge-intensive jobs 2%), and funding is near-absent with no angel network or tracked VC.",
+"104": "Sahel-specific applied tech: locally built medtech (Likita Care, 70+ monitoring units deployed), AI/solar agri-water tools (IPREN), climate services and mining/energy engineering linked to oil, uranium and gold exports.",
+"105": "Donor- and incubator-led: CIPMEN is the main incubator, UNDP (Accelerator Lab, UniPod) and the EU-funded I&P Accélération au Sahel (via Sinergi Niger) supply most early-stage support, with a new state popular-shareholding agency (Apapec, 2026).",
+"106": "Nascent / pre-emergent DeepTech ecosystem; policy still forming (no Startup Act, draft PNDN 2026–2035 at validation in March 2026).",
+"107": "Check PNDN adoption and Apapec operations, PhD output (MESRI yearbook), any TTO or spin-offs, compute/lab infrastructure, and connectivity (internet use 15.6% in 2024)."
+},
+"caboverde": {
+"101": "Cabo Verde is a small, stable island economy with a strong digital-government track record but a very thin research base. GII 2025 ranks it 95th of 139 (7th of 32 in Sub-Saharan Africa), with Institutions its best pillar (43rd) and knowledge and technology outputs among its weakest (111th).",
+"102": "Strengths are policy and infrastructure: TechPark CV, NOSi's e-government capacity and a government startup programme (Cabo Verde Digital). Research niches are place-based, chiefly marine/ocean science (IMar, OSCM, UTA) and agriculture, plus emerging One Health work at Uni-CV.",
+"103": "R&D is minimal: GERD last measured at 0.07% of GDP (2011), c. 125 researchers per million (2014), about 18 indexed articles and 1-2 resident patents a year, with no PhD graduate output reported. Emigration pressure is strong (64.6% of youth intend to leave) and private VC is negligible, with no exits.",
+"104": "The realistic deep-tech niches are ocean/blue-economy science, island climate and renewables, and agri-drones (e.g. PrimeBotics). Most startups are digital-services firms rather than science-based ventures.",
+"105": "State- and donor-led: Cabo Verde Digital grants (c. 100 startups), Pró-Capital and the AfDB-financed €24M Fundo Morabeza, with TechPark CV (AfDB c. €31.6M plus €14M) and the ZEET 2.5% corporate tax regime as infrastructure. Private capital is thin (Tracxn: c. US$28M cumulative across 20 startups; Dealroom $0 VC).",
+"106": "A digital-services startup ecosystem in early formation, not yet a deep-tech ecosystem. StartupBlink ranks it #74 globally (2026).",
+"107": "Whether the PAICV government in office since 19 June 2026 keeps the earlier AI strategy, AI Centre of Excellence and startup programmes; actual research funding and lab capacity at IMar, UTA and Uni-CV; and whether the planned Web Summit Spotlight draws private investment."
+},
+"seychelles": {
+"101": "Seychelles is a micro-state with a tourism-dominated services economy (manufacturing c. 5% of GDP) and a very thin STI base: R&D 0.20% of GDP (2016, latest), 149 researchers (2015 survey), c. 15 journal articles a year and 1 resident patent filing in 2023.",
+"102": "Research capacity sits in one small university (UniSey, under 500 students, c. 30 active researchers, BERI blue-economy institute) and mission agencies such as the Fisheries Authority and SIF. Research output is concentrated in agricultural, health and environmental sciences.",
+"103": "The STI Policy and Strategy 2016–2025 did not attain its 2% GERD target, the proposed National Research Fund was never set up, and UNCTAD (2024) found no appropriate STI financing instruments. There is no local VC or angel network and most start-ups are stuck at concept stage.",
+"104": "Ocean and blue-economy science (fisheries, aquaculture, marine conservation) and climate adaptation are the most credible deeptech niches, backed by distinctive blue finance (2018 blue bond, SeyCCAT grants, DBS Blue Investment Fund).",
+"105": "A small, state-led model: DSTI's BTI Incubator (2022, one staff member), the revised Seed Capital Grant Scheme (May 2026) and the COMFWB hub due mid-2027, supported by AfDB, UNDP and UNCTAD. Startup rankings for Victoria are inflated by offshore crypto and fintech registrations; Fusepay ($350K pre-seed) is the main local raise found.",
+"106": "Nascent / pre-emergent DeepTech ecosystem; realistic near-term role is as a blue-economy testbed and partner rather than a producer.",
+"107": "Confirm DSTI's 2026 ministry placement and the new ITI portfolio's plans, obtain post-2016 R&D and researcher data, count STEM graduates, and track BTI and COMFWB hub tenants and any local deeptech ventures."
+},
+"libya": {
+"101": "Libya's deep-tech ecosystem is very early-stage and split between the GNU in Tripoli and the eastern authorities. Hydrocarbons make up 65% of GDP and 93% of exports (2024), manufacturing about 3% of GDP, and research output is small (c. 440 articles a year) with no current GERD, researcher or patent data.",
+"102": "Strengths include high internet use (c. 82%), a young and partly returnee founder base, and universities led by the University of Tripoli with AI, Arabic NLP and FPGA groups. Legacy centres cover solar (CSERS), remote sensing and space (LCRSSS) and biotech (BTRC).",
+"103": "Funding is the binding constraint: no institutional VC, no angel network and no exits, with Libya's first $100k+ deal recorded only in July 2025. There is no domestic STEM doctoral provision and no Startup Act.",
+"104": "Most promising are AI (LibiGPT national LLM, HyperVizion satellite oil-leak detection), cloud infrastructure (Libyan Spider) and remote sensing tied to oil and gas demand.",
+"105": "Support is almost entirely donor-funded (EU Libya StartUp! €5.5M, AfDB EEYES, UNDP Deraya and accelerator), delivered by Tatweer Research, Spark/Super Novae, Innovation Garden and Flat6Labs across Tripoli, Benghazi, Al-Bayda and Sebha. GNU policy now centres on the National AI Strategy to 2030, though its reach in the east is uncertain.",
+"106": "Nascent, donor-dependent ecosystem with an emerging AI policy push.",
+"107": "Verify the reported 2025 PM decree on a startup fund, current university and research-centre counts, and implementation of the GNU AI strategy. Map eastern-government programmes and confirm official websites for GIA, MoHESR, BTRC and key startups."
+},
+"sudan": {
+"101": "Low and war-damaged: R&D spending was last measured at 0.23% of GDP (2005), and over 100 universities and research centres have been damaged or looted since April 2023, including the destroyed Mycetoma Research Centre and the looted national genebank.",
+"102": "Research output has held up despite the war (~471 S&T articles in 2023, up from ~237 in 2010), and institutions such as NCR, the University of Khartoum and NUBRI are still active, with strengths in tropical medicine, biotech/genomics and agriculture.",
+"103": "Talent flight is severe (71% of surveyed University of Khartoum staff were outside Sudan in 2026), visible VC is limited to about $11.5M for a single fintech (Elevate), and there is no startup act, AI strategy or HPC capacity.",
+"104": "Agri-food and plant genetic resources (genebank, Gezira institutes), biomedical research and genomics (NUBRI, Mycetoma Centre, NCR biotech) and off-grid solar are the most credible deeptech niches.",
+"105": "A decentralised, donor-supported model: 249Startups, Orange Corners and Savannah now run from Kassala, Port Sudan, Gedaref and Cairo, funded by small grants (OCIF up to €5,000, EU WE-RISE) and the Rhino seed fund.",
+"106": "Fragile/conflict-affected, pre-emergent DeepTech ecosystem.",
+"107": "Confirm current operating status of SUST, ARC and Africa City of Technology, find STEM/PhD graduate and researcher counts, verify diaspora angel networks such as Sudan Angels, and track the MCDT Port Sudan data centre and Baldna rollout."
+},
+"angola": {
+"101": "Angola is an early-stage, oil-dependent ecosystem (oil c. 95% of exports) with almost no measurable R&D base: GERD 0.03% of GDP and 18.9 researchers per million (both 2016), about 50 indexed articles a year and 2 patents by origin (2019). GII 2025 ranks it 138th of 139.",
+"102": "Women are relatively well represented among founders (25%) and founders are young (average 34). The state anchors scientific capacity through CNIC labs, UAN and a national space programme.",
+"103": "Talent and capital are the binding gaps: science and engineering are only 11.2% of graduates (2018), 169 doctoral enrolments (2019) and very few AI professionals; only 2% of 200+ startups have raised VC and FUNDECIT research calls are small and irregular (none in 2023-24).",
+"104": "Startups concentrate in fintech, e-commerce and edtech; genuine deep tech is limited to a few cases such as Power2Build 3D-printed construction and Angola Flying Labs drones, with space and earth-observation data (ANGEO-1) the most promising state-led field.",
+"105": "State- and donor-led: the space programme, CNIC and the AfDB-funded LuandaTec park sit with government, while IFC, UNDP, the EU and Orange Corners (Netherlands) broker most startup support alongside Unitel.",
+"106": "Nascent: the Startup Law (March 2026), a new government data centre (April 2026) and a UNESCO AI-readiness study show policy momentum, but there is no national AI strategy and mandates are split across MESCTI, MINTTICS and Industry and Commerce.",
+"107": "Track Startup Law implementing rules, LuandaTec park tenants and ANGEO-1 data access for agritech, climate and mining uses; obtain current researcher, PhD-graduate and brain-drain data, and confirm FACRA's status and website."
+},
+"gabon": {
+"101": "Gabon's deep-tech ecosystem is embryonic. Research is concentrated in a few public bodies (CENAREST institutes, the biomedical centres CERMEL and CIRMF, and the space agency AGEOS), producing about 90 to 100 scientific articles a year (World Bank, 2021–2023).",
+"102": "Strengths are internationally linked infectious-disease and clinical research (CERMEL, CIRMF) and a national Earth-observation ground station (AGEOS, since 2010) relevant to forest and climate monitoring. Internet use is near 69% (2024) and manufacturing is about 19% of GDP.",
+"103": "R&D spending data are stale (0.58% of GDP in 2009), resident patent statistics are absent (patents go through OAPI) and technology transfer is barely visible. Brain drain is serious enough that scholarships to the US, Canada and France are suspended from 2026.",
+"104": "The most promising niches are biomedical and infectious-disease research, Earth observation for forest and carbon monitoring, and AI/IoT applications for logistics, as shown by Pozi's fleet-telematics platform.",
+"105": "A state-led, donor-supported model: the Ministry of Digital Economy drives a draft startup labelling decree (May 2026) and a national AI strategy with UNDP, while the World Bank's Gabon Digital project focuses on digital government. Private capital is minimal: about USD 1M raised in 2024, the GAIN angel network and FGIS's Okoumé Capital.",
+"106": "Nascent: support infrastructure (Ogooué Labs, SING, Akewa, telco challenges, hackathons and Vivatech Gabon side events) is oriented to digital and social innovation rather than deep tech, and Pozi's 2025 seed was reportedly the first foreign VC deal.",
+"107": "Check Gabon's status in WIPO GII 2025 and StartupBlink, obtain current researcher and graduate data, confirm official websites of AGEOS, CENAREST, USTM and SING, and track adoption of the startup decree and AI strategy."
+},
+"congo": {
+"101": "The Republic of the Congo's deep-tech ecosystem is at a foundational stage: it ranks 137th of 139 in GII 2025 and oil provides about half of GDP and 80% of exports. R&D spending is 0.38% of GDP (2022), within the Sub-Saharan range but far below the world average of about 2.6%.",
+"102": "Strengths include a legal start-up label (Law 71-2022, label commission decree 2025), the ARCAI AI research centre co-founded with UNECA at UDSN Kintélé, a UNDP-backed national AI strategy in preparation (2026), donor-funded digital infrastructure (World Bank US$100m PATN, planned AfDB data centre), and internet use rising to 47% (2024).",
+"103": "Research output is tiny (about 96 articles in 2023, about 127 researchers per million) with only 4 patents by origin in 2023. Regulatory quality is weak (GII rank 134), venture capital is almost absent beyond the €1m BantuHub/L'Archer seed fund, and no reliable annual startup-funding figure exists.",
+"104": "AI (ARCAI plus the national strategy) and agritech/climate tech such as Mvutu's solar IoT cold storage are the most promising areas, with biomedical research (FCRM) as a science-based niche.",
+"105": "A state- and donor-led model centred on Brazzaville: ministries, two public universities, six national research institutes, a few hubs (BantuHub, Yekolab, Akieni Academy) and corporate programmes such as Eni Joule's Yasika.",
+"106": "Nascent / early-stage deep-tech ecosystem.",
+"107": "Investigate how the start-up label and FIGA financing reach tech ventures, ARCAI's funding and compute, research-industry links via the valorisation agency, regional VC interest, and diaspora engagement (c. 231k emigrants)."
+},
+"sierraleone": {
+"101": "Sierra Leone is a very early-stage innovation system: no GERD, researcher or resident-patent data, c. 86 S&E articles a year (2023) and internet use of c. 25% (2024). Research capacity sits mainly in agriculture (SLARI's six centres, Njala) and public health (NPHA).",
+"102": "Policy signalling is strong for the country's size: DSTI (2018), NIDS (2019), MoCTI (2023), a Startup Act whose enactment the minister cited in June 2026, and a World Bank-backed national AI strategy under way. New maker infrastructure (Orange Digital Center FabLab, UNDP UniPod at Fourah Bay College) adds prototyping capacity.",
+"103": "Talent and capital are thin: 53% of tertiary-educated physicians and nurses live abroad, and disclosed startup funding is $73.6M only because $60M went to mining firm Sierra Rutile. The B-READY 2024 public-services score (30.73) signals weak execution.",
+"104": "Applied climate and circular tech (Easy Solar off-grid solar, Freetown Waste Transformers waste-to-energy), agritech via SLARI and Njala, and isolated hardware/robotics prototypes such as Altruistech.",
+"105": "Donor-, DFI- and telco-led: impact investors (Acumen, FMO), GSMA grants, UNDP and the World Bank, Orange and Africell infrastructure, plus the new Redsalt Angel Investment Network (Dec 2025).",
+"106": "Nascent (the ministry's own word) with almost no deeptech base; pre-emergent deeptech ecosystem.",
+"107": "Verify the Startup Act text and incentives, Tech City funding progress, R&D and researcher data via UIS/national surveys, university STEM graduate numbers, and SLIIF fund status."
+},
+"liberia": {
+"101": "Liberia's deeptech ecosystem is pre-emergent: no reported GERD or researcher data, about 32 S&T articles (2023) and 2 resident patent applications (2024). StartupBlink leaves it unranked globally with about 6 tracked startups (StartupList 8), and tracked venture funding is negligible (about US$11k).",
+"102": "Strengths include a whole-of-government National Digital Strategy (2025–2029) planning innovation hubs and R&D grants, an IP Act (2016) with LIPO and a newly validated IP policy and strategy (2026–2031), and growing UNDP-anchored infrastructure (UniPod at UL, iCampus, Orange Digital Center FabLab). Early AI capacity-building is under way, with government AI training (Nov 2025) and a first MSc AI being designed at UL.",
+"103": "Talent is the binding constraint: only 2 of 80 tertiary institutions grant PhDs, physician density was 0.014 per 1,000 (2013) and war-era brain drain was severe. Funding is almost entirely donor- and government-led (UNDP grants over US$2.3m since 2021, the AfDB-financed YEIB, the LIFE fund), with no VC funds, angel networks or deeptech exits on record.",
+"104": "Most plausible near-term deeptech niches are agritech and agro-processing (CARI, J-Palm), health and biomedical research (NPHIL, PREVAIL, Palava), sovereign AI/cloud and fintech infrastructure (Surna, Kollekt), and govtech. Demand is shaped by an extractives-led economy (mining growth 17% in 2025) and a tiny manufacturing base (about 2.3% of GDP, 2011).",
+"105": "A donor- and state-led model: UNDP, AfDB, the EU, Sweden and German cooperation fund most programmes, delivered through MOPT, MOCI, the University of Liberia and hubs such as iCampus and Orange Digital Center. Private corporate innovation is limited mainly to Orange Liberia.",
+"106": "Nascent / pre-emergent (enablers-first). Basic infrastructure is weak, with 32% internet use (2024), an underutilised National Data Center, an IXP not yet fully operational and no HPC or AI compute.",
+"107": "Establish an R&D and researcher statistics baseline, track the UL MSc AI and UniPod prototyping pipeline, and follow whether the digital-strategy innovation hubs and R&D grants are funded. Also assess how YEIB and LIFE can reach tech-enabled ventures and how diaspora and ECOWAS links can add talent and capital."
+},
+"gambia": {
+"101": "The Gambia is a very small, early-stage innovation system: R&D spending was 0.07% of GDP (2018), with about 51 researchers per million and 80 scientific articles a year (2023). Research capacity is concentrated in health (MRC Unit The Gambia at LSHTM) and agriculture (NARI).",
+"102": "Talent is thin but growing: USET graduated the country's first 28 locally trained engineers in 2025, UTG has engineering and ICT schools and hosted IndabaX 2023, and a Dec 2025 MoU with AIMS aims to create a maths/AI satellite centre.",
+"103": "Funding is mainly donor grants (EU/ITC Tekki Fii disbursed over GMD 100m in 2017–22; WARDIP; French Embassy Gambia Tech Project), and the only angel network (GAIN) looks less active since 2024. No VC, deep-tech investor or tracked funding rounds were found, and women made up only 14% of agricultural researchers (2011).",
+"104": "Startups are few and mostly digital services; the clearest deep-tech example is Make3D (3D-printed medical devices, Africa Prize 2021 finalist). Biomedical research at the MRC Unit is the strongest science base for future spin-offs.",
+"105": "A donor- and hub-led model: internet penetration is 45.9% (end-2025), manufacturing is only 1.5% of GDP (2024), and no HPC/AI compute was identified. Support comes from a few hubs (Startup Incubator Gambia, The Disruptive Lab, UNDP Accelerator Lab) and USET's new World Bank-funded engineering labs.",
+"106": "Pre-emergent deep-tech ecosystem: the NRIF, National Research Policy 2024–2029 and Digital Economy Master Plan 2024–2034 are in place, but the 2015–25 STI policy met none of its 12 core objectives. There is no Startup Act and no national AI strategy.",
+"107": "Next: track NRIF disbursements and the NSTIP 2027–2035, the AIMS satellite centre, and USET engineering output. Also look for startup, STEM graduate and patent data, which are largely missing."
+},
+"guinea": {
+"101": "Guinea is an early-stage, mining-driven economy with a nascent deep-tech ecosystem: GII 2025 ranks it 133rd of 139, StartupBlink 2026 leaves it unranked, and no GERD or researcher data are reported.",
+"102": "Strengths include a biomedical research cluster (Institut Pasteur de Guinée, CERFIG, CEA-PCMT at UGANC), mining and geoscience expertise (ISMGB Boké), agricultural research (IRAG) and fast growth (7.3% in 2025, Simandou iron ore).",
+"103": "Gaps: very low R&D output (1.7 articles and 0.02 patents per bn PPP$ GDP), internet use at 33%, no startup act identified, c. $5.5M cumulative disclosed startup funding, women 28.5% of HE students and 9% of professors, and only 7.2% of firms funding R&D.",
+"104": "Most promising areas are mining-linked deep tech (geoscience, remote sensing, automation), diagnostics building on the infectious-disease research base, agritech for a workforce 52% in agriculture, and health hardware such as Tulip Industries' telemedicine terminals.",
+"105": "State-led and donor-supported: the state budget is the main R&D funder and partners the second, while support infrastructure is mostly digital and generalist (ANSUTEN hubs, Orange Digital Center, small maker spaces) with no deep-tech accelerator or tech park.",
+"106": "Nascent / pre-emergent deep-tech ecosystem, with policy momentum (AI strategy in preparation, national Tier III data centre, Transform Africa Summit 2025) not yet matched by funding or R&D capacity.",
+"107": "Investigate mining local-content links to university labs, the status of the I&P Guinea fund, the planned AI strategy and LORI research law, and diaspora (TOKTEN) mentoring for scientists."
+},
+"mauritania": {
+"101": "Mauritania's DeepTech ecosystem is embryonic: R&D spending is about 0.01% of GDP (2018, latest), no researcher-density data exists, and output is about 47 journal articles a year (2023). It ranks 131st of 139 in GII 2025.",
+"102": "A high share of graduates in science and engineering (34.6%, ranked 9th in GII) and resource-based research institutes (IMROP for fisheries, CNRADA for crops, INRSP for health) give a base for applied science in fisheries, agriculture and mining.",
+"103": "Funding is the binding gap: no locally headquartered VC fund, startup investment below USD 5m a year (estimate), grants typically USD 5k-50k and no documented exits. Tertiary enrolment is about 6%, the tertiary gender parity index is 0.57 and skilled developers keep emigrating.",
+"104": "The nearest DeepTech opportunities are AI and Earth observation for agriculture and fisheries (e.g. InsightEx's TechghilAgro pilot) and data-driven tools for mining and offshore gas (GTA), backed by digital infrastructure funded through the World Bank's WARDIP.",
+"105": "State-led and donor-dependent: the ministry for digital transformation, TECHGHIL and ANRSI drive policy, with World Bank and EU/OACPS support, while private capital and support structures (Hadina RIMTIC, an announced private Innovation Hub) remain thin.",
+"106": "Nascent / early-emerging: the Startup Act (January 2024), a draft National AI Strategy 2025-2029 and the Digital Transformation Agenda 2022-2025 are in place, but implementation results are not yet measured.",
+"107": "Check whether the AI strategy has been adopted, Startup Act label and fund uptake, the status of the Innovation Hub and Tier III data centre, researcher headcounts, and verify websites for ANETAT, CNRADA and Hadina RIMTIC."
+},
+"burundi": {
+"101": "Burundi's DeepTech ecosystem is at a very early, pre-formation stage: GII 2025 ranks it 127th of 139 (22nd of 32 in Sub-Saharan Africa), though WIPO notes it performs above expectations for its level of development.",
+"102": "Strengths are narrow: agricultural research (ISABU and university units), public-health labs (INSP) and Université du Burundi, plus recent policy momentum around AI and youth entrepreneurship programmes (PAEEJ, BIJE, BIDF).",
+"103": "The research base is tiny (GERD 0.21% of GDP and 22.5 researchers per million in 2018, c. 36 articles in 2023, 1 resident patent in 2022) and internet use is only 8.6% (2024). There is no formal VC or angel network, no disclosed VC deals, and a 2023 mapping found no proper acceleration programmes.",
+"104": "The most promising areas are agri-food science, health diagnostics and applied AI/software (e.g. ACLIS), building on ISABU, INSP and the National AI Strategy's planned incubators and pilot projects.",
+"105": "Donor- and state-led model: UNDP (Moonshot, AI strategy), the World Bank (US$50M Digital Foundations) and Orange Corners, with a small generalist hub scene (BujaHub, Impact Hub, BBIN, CTJEBU) and debt finance from state youth/women banks.",
+"106": "Nascent / pre-emerging DeepTech ecosystem.",
+"107": "Find national PhD and STEM graduate counts, any startup or deeptech venture count, tech parks or compute capacity, a Startup Act or entrepreneurship strategy, and verify websites for BujaHub, SETIC and the digital economy ministry."
+},
+"djibouti": {
+"101": "Djibouti is a very early-stage, donor-driven innovation ecosystem whose main strength is connectivity: 9 subsea cable systems, Tier III carrier-neutral data centres and 65% internet use (2024). Its scientific base is very thin, with no reported GERD, about 17 journal articles (2023) and 3 resident patent applications (2021).",
+"102": "Research is concentrated in CERD (6 institutes plus the ORREC climate observatory, 116 scientific staff) and the Université de Djibouti (11,000+ students; engineering, science and medicine faculties). Applied earth and climate science (geothermal, solar, water, natural hazards) is the clearest strength.",
+"103": "Talent and funding are the binding gaps: UD had only 60 doctoral candidates (2019), returns from study abroad are not tracked, and there is no valorisation office, local VC or angel network. Startup finance is WB-funded CLE seed grants (about $65k across 20+ startups) and occasional foreign tickets such as ACE Capital's €100k to Medyc.",
+"104": "The most promising areas are digital infrastructure (data centres, cable-hub services, a WB-funded UD compute server), climate and energy science from CERD/ORREC, and healthtech (Medyc).",
+"105": "State- and donor-led: ports, logistics and state-owned Djibouti Telecom dominate the market, private-sector engagement in AI is low, and the World Bank, AUF and French cooperation drive most programmes. Policy momentum is recent: Smart Nation roadmap (2023), Digital Code (June 2025) and a Startup Act passed in Nov 2025.",
+"106": "Pre-emergent DeepTech ecosystem.",
+"107": "Track Startup Act implementing decrees and the fund of funds, delivery of the UD compute server, Djibouti Code Campus outcomes, and whether a national AI strategy or researcher census emerges."
+},
+"comoros": {
+"101": "Comoros is a micro-ecosystem at the earliest stage: one public university (c. 13,500 students, no doctoral school), three public research bodies (UDC, INRAPE, CNDRS) and about 8 indexed S&T articles in 2023. No R&D-spending, researcher-density or resident-patent data exist in World Bank series.",
+"102": "Research niches tied to island assets: agriculture and fisheries (INRAPE), biodiversity (Herbier national) and volcanology (Karthala observatory with IPGP). A national digital strategy (Comores Numérique 2028), an agency (ANADEN) and a Tier-3 government data centre (2025) provide a digital base.",
+"103": "A 2023 evaluation found research is not a public-policy priority, with a national research fund only announced, and labs struggle to work with the private sector. No Startup Act, active investors, tracked funding rounds or deeptech startups were identified; internet use is only 32.5% (2024).",
+"104": "Applied, science-based niches linked to agribusiness, the blue economy and natural-hazard (volcano) monitoring, building on UDC, INRAPE and CNDRS/OVK research capacity.",
+"105": "Donor- and state-led: AfDB's €9.51M digitalisation project, EU-funded youth incubation (Wamanga Wa Komor at Comor Lab), the UNDP–ANADEN strategy diagnostic, and a few Moroni hubs (Innov'Lab by UCCIA, Com'Work).",
+"106": "Nascent / pre-emergent DeepTech ecosystem.",
+"107": "Confirm any active startups and investors, STEM graduate and gender data, ANPI and ANADEN programme details, and whether the announced research fund and a doctoral school materialise; check diaspora (remittances c. 21% of GDP) as a potential investor channel."
+},
+"eritrea": {
+"101": "Eritrea has an embryonic, state-dominated innovation system with no measurable deep-tech startup activity: World Bank series report no R&D spending, researcher or patent data, and output is about 29 scientific articles a year (2023).",
+"102": "Strengths are narrow: six public colleges replaced the single University of Asmara and graduated about 600 engineering and science students in 2026 (49% women in science, 25% in engineering); agricultural research (NARI, Hamelmalo) is the only documented research base.",
+"103": "Funding is effectively absent: no angels, VCs or recorded startup deals were found; the only identified financing is interest-free loans for NUEYS innovation competition winners and occasional corporate challenges (TotalEnergies Startupper). Infrastructure is weak too: internet use was about 14% (2020) and telecoms are an EriTel state monopoly closed to foreign investors.",
+"104": "The most plausible near-term areas are agriculture and food systems, mining-related engineering (mining is 60% of merchandise exports) and small-scale clean energy, as hinted by the biochar briquette project that won a TotalEnergies Startupper category.",
+"105": "A state-led, public-college model: no dedicated science/technology ministry, startup act or national innovation strategy was identified, manufacturing was about 5.5% of GDP (2009) and the business climate ranked 189/190 (DB2020).",
+"106": "Nascent / pre-emergent ecosystem; deep-tech engagement would need to start from capacity building rather than venture investment.",
+"107": "Investigate development-partner programmes (UNDP, AfDB, Italy/AICS), youth STEM initiatives such as the Innovation Hub, PhD/researcher data, diaspora engagement and brain-drain figures, and verified official websites for ministries and colleges."
+},
+"southsudan": {
+"101": "South Sudan's innovation ecosystem is pre-nascent: the World Bank has no GERD, researcher or resident patent data, and output is about 17 S&T articles a year (2023).",
+"102": "The University of Juba (engineering, CS/IT, medicine) anchors a thin talent base; public universities rose to eight under a July 2026 decree, but only 86 academics held PhDs in 2012.",
+"103": "No tracked VC rounds, local investors or IP law exist, the country is not a WIPO member, and Doing Business 2020 ranked it 185 of 190; internet use was 6.7% in 2019.",
+"104": "No deeptech startups were identified; the nearest opportunities are digital public infrastructure, agri-food tech and maker-lab hardware around the University of Juba UNIPOD.",
+"105": "A donor-led model: UNDP, the Netherlands, AfDB and World Bank/IDA fund hubs (UNIPOD, Juba iHub) and the broadband backbone, alongside small youth hubs like Koneta and JHub.",
+"106": "Pre-nascent / donor-dependent ecosystem, with deeptech not yet a realistic segment.",
+"107": "Track the national data centre, ICT Authority, Data Protection Act and ARIPO accession, and verify sites and activity of newer universities, JHub and the National Public Health Laboratory."
+},
+"chad": {
+"101": "Chad is a very early-stage, pre-deep-tech ecosystem: R&D spending was c. 0.23% of GDP (2016, latest), with about 57 researchers per million people and only 52 indexed S&T articles in 2023.",
+"102": "Research capacity is thin but anchored in public universities (10 public, 53 private HEIs) and agricultural/livestock research (ITRAD, IRED); ENASTIC and the WenakLabs fablab provide the main digital and maker base.",
+"103": "Key gaps: only two doctoral schools, very low female presence in academic staff, near-absent research valorisation (c. 4% of outputs), no national research fund, no Startup Act, and no data on STEM graduates, startup funding or investors.",
+"104": "Most promising areas are applied health-tech for remote populations (e.g. Telemedan's solar telemedicine kiosks), agri-food and livestock research, and digital/IoT skills through hub programmes such as Makers Tchad.",
+"105": "Donor- and state-led: the World Bank ($92.2M digital transformation and $100M MSME projects), UNDP and OIF finance most ecosystem activity, while hubs (WenakLabs, Chad Innovation Hub) carry entrepreneurship support with little private capital.",
+"106": "Nascent / pre-emergent deep-tech ecosystem, with weak business climate (Doing Business 2020 rank 182/190), 12.6% Internet use (2024) and manufacturing at c. 6.3% of GDP.",
+"107": "Track the 2026–2031 National Digital Transformation & AI Strategy (UNDP-supported) and the $1.5bn Tchad Connexion 2030 plan, and source data on STEM graduates, active startups, investors, compute capacity and key industries."
+},
+"car": {
+"101": "CAR has one of Africa's thinnest innovation ecosystems: about 26 scientific articles a year (2023), no reported R&D spending, researcher or resident-patent data, and only 13.8% internet use (2024).",
+"102": "Research capacity is concentrated in a few public bodies: the Université de Bangui (sole public university), Institut Pasteur de Bangui (infectious disease) and ICRA (agronomy), with biomedical research the only internationally networked strength.",
+"103": "Talent is constrained by a single public university and long-standing brain drain via training abroad; funding is essentially absent, with trackers listing 1–2 startups and no investors.",
+"104": "Near-term opportunities lie in health research (IPB), agri/forestry applications and digital infrastructure rather than true deeptech.",
+"105": "Donor- and state-led, digital-infrastructure first: Ministry of Digital Economy, a 2016 digital inclusion strategy, World Bank CARDIP and an EU/AfDB-funded university incubator (2024); no Startup Act or AI strategy, and the 2022 bitcoin legal-tender law was repealed in 2023.",
+"106": "Pre-emergent deeptech ecosystem.",
+"107": "Verify official websites (Université de Bangui, IPB, ministry), find STEM graduate and R&D spending data, map private hubs and any startup funding, and track CARDIP implementation."
+},
+"equatorialguinea": {
+"101": "Equatorial Guinea has essentially no measurable deep-tech ecosystem: R&D spending, researcher counts and resident patents are all unreported in World Bank data, and output was only about 3.4 scientific articles in 2023.",
+"102": "The main assets are hydrocarbon-linked: UNGE engineering programmes tied to oil and gas, and oil-company co-funding of malaria vaccine R&D with the government; digital infrastructure (GITGE fibre, GETESA network upgrade) is the most active area, with internet use around 63% (2024).",
+"103": "Talent and funding are the critical gaps: only two universities (UNGE, AAUCA), no STEM/PhD or researcher data, no investors identified (AU Startups lists 0 startups and 0 investors), and a weak business environment (Doing Business 2020 rank 178/190).",
+"104": "Digital infrastructure (submarine cable and a planned commercial data centre under a Feb 2026 BCN deal) and health/biotech research partnerships around malaria are the most promising areas.",
+"105": "State- and donor-led: government telecom bodies (ministry, GITGE, GETESA) and partners such as UNDP (GUINEA·ON) and AfDB (PARED digital study) drive activity, with hydrocarbons still 39% of GDP.",
+"106": "Pre-nascent deep-tech ecosystem.",
+"107": "Verify whether the PARED study and the new Secretary of State for Telecom & AI Systems lead to a digital/AI strategy; obtain CICTE and university research data; check data-centre progress and whether any startups or hubs beyond AfriLabs members exist."
+},
+"saotome": {
+"101": "São Tomé and Príncipe has an essentially pre-emergent deeptech ecosystem: no R&D expenditure, researcher or resident-patent data are reported to the World Bank, and scientific output is about five articles a year (4.71 in 2023).",
+"102": "Research capacity is concentrated in the sole public university (USTP) and the agronomic institute CIAT-STP; only 37 of 158 higher-education teachers held a doctorate in 2023. Science activity is largely partner-driven (University of California malaria lab, IITA crop-biotech training, INTERREG MAC projects with Universidad de La Laguna).",
+"103": "Talent, funding and industry are thin: no VC or startup-funding data could be found, manufacturing is about 0.6% of GDP, and support is grant-based via UNDP (c. US$3.8m since 2019; 137 small projects over US$1.5m). Internet use reached 59% in 2024, but the World Bank's US$21m Digital STP project targets connectivity and data governance rather than entrepreneurship.",
+"104": "Realistic near-term niches are applied science tied to the economy: agri-biotech for cocoa and palm oil (CIAT-STP), malaria molecular biology and diagnostics (USTP lab), and blue-economy applications.",
+"105": "A donor- and government-led model: INIC drives digital government, UNDP backs the REINA incubator/accelerator network and private-sector programme, and the AfriLabs-listed SOW Hub plus youth programmes (YouthConnekt 2022, UNDP PALOPs E-voluir 2021) provide general entrepreneurship support.",
+"106": "Pre-emergent: basic policy instruments exist (Digital Government Strategy 2020, IP Code 2016 and IP Strategy 2023-27, Investment Code 2016) but no startup act, AI or deeptech strategy, startups or investors were identified.",
+"107": "Confirm whether USTP now runs doctoral programmes, identify any tech startups or investors via local sources (INIC, REINA, Chamber of Commerce), and obtain official websites for CIAT-STP, SENAPIQ and REINA."
+},
+"guineabissau": {
+"101": "Embryonic: no GERD or researcher data are reported, scientific output is about 14 articles a year (2023) and no resident patents are recorded.",
+"102": "A niche strength in health research through the Bandim Health Project (surveillance since 1978, Danish-partnered), plus public institutes for public health (INASA), biodiversity (IBAP) and fisheries (CIPA).",
+"103": "Funding is near-absent with no verified investors, only small donor grants (EU IDEA FIN up to €5,000) and contest prizes; higher education is small (UAC plus private universities such as Lusófona) and the business climate weak (DB2020 rank 174/190).",
+"104": "Health and biomedical research leveraging Bandim, agritech around cashew and mango value chains, and fintech/mobile money; no deep-tech startups identified yet.",
+"105": "Donor- and telco-driven: UNDP-originated Kau Criar (Impact Hub Bissau), InnovaLab GW (since 2016) and Orange Digital Center (2024), with World Bank WARDIP and EU WACOMP support.",
+"106": "Nascent / pre-emerging ecosystem.",
+"107": "Implementation of ENTD.GW 2025–2030 under the transitional government formed after the 26 Nov 2025 military takeover; UAC and INEP research capacity; any GII or UIS data; status of startups and investors."
+},
+"eswatini": {
+"101": "Eswatini is a micro-ecosystem with very little deeptech activity: R&D spending was 0.28% of GDP (2015, latest), there were about 138 researchers per million (2015), output was 31 S&T articles in 2023, and the national IP office received zero patent applications in 2019.",
+"102": "Its strengths are a large manufacturing base (about 28% of GDP, led by sugar and agro-processing), 63% internet use (2024), high mobile-money-driven financial inclusion, and an active central bank with a FinTech Unit since 2018, a sandbox and a National FinTech Strategy launched in December 2025.",
+"103": "Risk capital is the binding constraint. The only large disclosed deal is consumer app Swoop's $7.3M seed round (2026). Other finance is small UNDP/RSTP seed grants and DFI or youth-fund loans (FINCORP, YERF), and no equity investor, startup act or STI strategy was found.",
+"104": "The nearest deeptech niches are agritech and food processing around the sugar sector, fintech infrastructure, and bio-related R&D at RSTP's Biotechnology Research Unit.",
+"105": "The ecosystem is state-centred around the Royal Science and Technology Park (incubator, National Data Centre, SEZ), complemented by regulator-funded rural iHubs, UNDP seed funding and one corporate programme (Oracle Innovate Lab).",
+"106": "Nascent: digital-first policy (Ministry of ICT digital plan, AI legislation only planned) with no identifiable deeptech ventures.",
+"107": "Next, investigate STEM and PhD graduate counts, RSTP incubatee outcomes, the status of the National Research Council Bill, and whether Eswatini appears in GII or StartupBlink rankings."
+},
+"lesotho": {
+"101": "Lesotho is one of Africa's weakest innovation systems: GII 2025 rank 132/139 and last (139th) on innovation outputs. R&D spend is 0.09% of GDP (2023), with about 32 researchers per million people and around 60 indexed articles a year.",
+"102": "Strengths are narrow and concentrated at NUL (Energy Research Centre on solar, wind, hydro and bio-energy; nanomaterials work showcased by the NUL Innovation Hub). Public education spending is high (6.6% of GDP, GII rank 10).",
+"103": "Talent and capital are thin: science and engineering are 15.4% of graduates and resident patent filings are near zero (1 in 2019). About 11% of the population lives abroad, mostly in South Africa, and of the $52.2M StartupList Africa tracks across 6 startups, about $51M is OnePower alone; no angel network, VC or exits were found.",
+"104": "The most credible deep-tech niche is climate/energy hardware (solar mini-grids, clean cookstoves), backed by energy-access funds (EDFI ElectriFI, UK REPP). Agritech and healthtech hubs are planned next.",
+"105": "Support is mainly donor-financed: the World Bank CAFI project has incubated 150 firms, given 138 matching grants and capacitated 27 support organisations, while UNDP backs the UniPod at Lerotholi Polytechnic (2025). Vodacom's Software Factory is the main corporate accelerator.",
+"106": "Early-stage, donor-led ecosystem with a recent policy framework: R&I Policy (2021), National Digital Transformation Strategy (2024, R&D target of at least 1% of GDP), National IP Policy (2025) and a proposed AI policy (2025); no Startup Act was found.",
+"107": "Investigate STEM and PhD graduate counts, the status of the Research and Innovation Fund and the planned Royal Science and Technology Park, and whether NUL runs a technology transfer office; diaspora links with South Africa are a further lever."
+}
+}

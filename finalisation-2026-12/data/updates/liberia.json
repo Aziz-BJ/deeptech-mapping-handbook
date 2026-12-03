@@ -1,0 +1,165 @@
+{
+ "slug": "liberia",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/LBR/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no LBR record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/LBR/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no LBR record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "35": {
+   "row": 35,
+   "status": "VERIFIED",
+   "finding": "Manufacturing 5.3% of GDP (2024)",
+   "note": "UNIDO SDG 9.2.1, constant 2020 US$; WB 2.3% (2011)",
+   "source": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=NV_IND_MANF&areaCode=430&pageSize=500",
+   "year": 2024,
+   "value": 5.32,
+   "unit": "% of GDP (constant 2020 US$)",
+   "basis": "phase1",
+   "quote": "Liberia|2024.0|5.32|PERCENT|CA"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.87 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/LBR/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.8653224,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "LBR|2025|-0.8653224; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "4 agencies conduct agricultural R&D, incl. CARI (2011)",
+   "note": "Partial: agriculture only; ASTI 2014 factsheet; latest available; health research institutes uncounted",
+   "source": "https://www.asti.cgiar.org/pdf/factsheets/Liberia-Factsheet.pdf",
+   "year": 2011,
+   "value": 4,
+   "unit": "agencies conducting agricultural R&D (1 government, 2 higher education, 1 nonprofit)",
+   "basis": "phase2",
+   "quote": "ASTI Agricultural R&D Indicators Factsheet | June 2014: \"Four agencies conduct agricultural R&D in Liberia.\" CARI \"employing 32 FTE researchers in 2011\"; UL College of Agriculture and Forestry (11 FTEs); Cuttington College of Agriculture and Sustainable Development (2 FTEs); LEAD (0.1 FTE). Total FTEs 18.9 (2009), 45.1 (2011)."
+  },
+  "12": {
+   "row": 12,
+   "status": "VERIFIED",
+   "finding": "Weak linkage between CARI research and extension providers, farmers (2023)",
+   "note": "Latest available; CARI commercialisation only planned; WIPO TISC network since 2021; no spin-offs found",
+   "source": "https://moa.gov.lr/sites/default/files/documents/CARI%20STRATEGIC%20PLAN%20UPDATED-Final%201_1.pdf",
+   "year": 2023,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "CARI Strategic Plan 2023-2030 (cover: JUNE 2023), s.3.4 Linkages with Extension, Farmers/Value Chain Operators (Challenges Faced by CARI), p.28: \"There are weak linkage among CARI, MOA, the private sector extension providers, farmers and other stakeholders.\" p.18: \"CARI retains the national mandate for agricultural research.\" p.47 (planned): \"Develop a strategy for private sector participation and commercialization of CARI's research products.\" Note: WIPO TISCs Report 2023: \"Since the establishment of a national TISC network in Liberia in 2021\"; LIPO \"has signed agreements with six institutions\"."
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: latest UIS STEM share value 2000; none since; engineering/geology/maths/physics 2.2% (NCHE, 2015)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=LBR&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS (re-fetched 2 Dec 2026): LBR 2000 = 32.31447, only record (pre-2006, unusable). Note: The New Dawn, 11 Nov 2015, Commissioner on Higher Education Dr Michael Slewion: \"just 2.2 percent graduates from 'engineering, Geology, Mathematics [and] physics' combined\"; \"Our statistics show that from 2009 to 2013\"."
+  },
+  "14": {
+   "row": 14,
+   "status": "ABSENT",
+   "finding": "None (2022)",
+   "note": "MoE plan; Cuttington's first doctoral class due 2027; UL PhD cohorts since 2024",
+   "source": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/liberia_esp_2022.pdf",
+   "year": 2022,
+   "value": 0,
+   "unit": "domestic doctoral graduates",
+   "basis": "phase2",
+   "quote": "MoE Education Sector Plan 2022/23-2026/27 (Final, 17 Aug 2022), p.52: the higher education system in Liberia offers associate's, bachelor's and master's degrees, and \"doctoral degrees are not currently offered.\" Note: allAfrica 29 Jun 2026 (Gbarnga): \"Cuttington University has announced that it will graduate its first-ever doctoral class in 2027.\" Executive Mansion 23 Oct 2024: \"President Boakai Launches Liberia's First Doctoral Programs at the University of Liberia\"; \"the first cohort of doctoral students\"."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Liberia Business Angel Network (2025)",
+   "note": "Monrovia-based; name via ABAN API; activity level undocumented",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 1,
+   "unit": "angel networks (ABAN member directory)",
+   "basis": "phase2",
+   "quote": "Directory: \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; filters Liberia 1, Monrovia 1. ABAN API (network_directory?search=liberia): id 560, title \"Liberia Business Angel Network\", date 2025-07-11, country liberia, city monrovia, content empty."
+  },
+  "26": {
+   "row": 26,
+   "status": "VERIFIED",
+   "finding": "1 acquisition found: LIB Solar (PAYG solar) bought by BNE Development (2026)",
+   "note": "PAYG solar distributor; restructuring sale after operational challenges; terms undisclosed",
+   "source": "https://frontpageafricaonline.com/liberia-lib-solar-announces-new-ownership-and-management-under-bne-development-corporation/",
+   "year": 2026,
+   "value": 1,
+   "unit": "exits (acquisitions)",
+   "basis": "phase2",
+   "quote": "FrontPage Africa, 17 Feb 2026: LIB Solar was \"formally acquired by BNE Development Corporation\"; \"However, persistent operational challenges made clear the need for a strengthened and restructured approach\"; Lidow: \"The transfer of ownership to BNE Development Corporation reflects a responsible decision to ensure customers,\" \"assets, and the company's long-term viability are prioritized.\" Same release, Verity Online News (dateline 12 Feb 2026). PAYG: AECF REACT SSA showcase, \"Scaling up the PAYGO model in Liberia\"; \"LIB Solar installs, finances, and maintains solar systems\"."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Only a small percentage of businesses successfully integrated digital financial tools (2025)",
+   "note": "National Digital Strategy; firms' process innovation 14.2% (WBES 2025); no advanced-tech demand found",
+   "source": "https://mopt.gov.lr/wp-content/uploads/2025/09/Liberia-National-Digital-Strategy.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (business digital adoption)",
+   "basis": "phase2",
+   "quote": "\"Whole of Government\" National Digital Strategy 2025-2029 (MOPT), s.3.1.3 As-Is: Digital Empowerment of Citizens and Businesses, p.23: \"The uptake of digital financial tools remains constrained by low digital literacy and limited access to capital, restricting the broader use of digital platforms for business growth. Only a small percentage of businesses have successfully integrated digital financial tools, hindering their ability to scale and innovate.\" Note: WB Data Blog 12 May 2026: \"Process innovation followed the same trajectory, declining from 30.8% to 14.2%.\""
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "MSME Growth Accelerator mentorship via BDS providers incl. GrowthAfrica (2025)",
+   "note": "Programme mentoring; Startup Grind Monrovia lists 1,022 members, events undated (2026)",
+   "source": "https://www.undp.org/liberia/press-releases/liberia-strengthens-entrepreneur-support-5th-accelerator-cohort",
+   "year": 2025,
+   "value": null,
+   "unit": "mentoring programme (qualitative)",
+   "basis": "phase2",
+   "quote": "UNDP Liberia, 23 Jul 2025: \"Partnering with respected Business Development Service Providers including AgroTech Liberia,\" \"Business Startup Center Monrovia, GrowthAfrica, and the East Africa Market Development Associates\" \"the initiative offers mentorship, training, and financial support to Liberian entrepreneurs.\" UNDP 29 Aug 2025: \"These ventures underwent mentorship, due diligence, and business planning before presenting their growth strategies.\" Startup Grind Monrovia: \"1022 members\"; past events undated."
+  }
+ },
+ "t3": {
+  "103": "Talent is the binding constraint: only 2 of 80 tertiary institutions offer doctorates (none did in 2022, and Cuttington's first doctoral class is due in 2027), physician density was 0.014 per 1,000 (2013) and war-era brain drain was severe. Funding is almost entirely donor- and government-led (UNDP grants over US$2.3m since 2021, the AfDB-financed YEIB, the LIFE fund), with no VC funds on record, one ABAN-listed angel network (activity undocumented) and one exit, the restructuring sale of PAYG-solar firm LIB Solar (2026).",
+  "104": "Most plausible near-term deeptech niches are agritech and agro-processing (CARI, J-Palm), health and biomedical research (NPHIL, PREVAIL, Palava), sovereign AI/cloud and fintech infrastructure (Surna, Kollekt), and govtech. Demand is shaped by an extractives-led economy (mining growth 17% in 2025) and a small manufacturing base (about 5.3% of GDP, 2024)."
+ }
+}
