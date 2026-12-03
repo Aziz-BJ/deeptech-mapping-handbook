@@ -1,0 +1,98 @@
+{
+ "zambia": {
+  "tab": "Zambia",
+  "iso3": "ZMB",
+  "A": [
+   8,
+   14
+  ],
+  "B": [
+   25,
+   44,
+   51
+  ]
+ },
+ "benin": {
+  "tab": "Benin",
+  "iso3": "BEN",
+  "A": [
+   8,
+   14,
+   34
+  ],
+  "B": [
+   25,
+   44
+  ]
+ },
+ "libya": {
+  "tab": "Libya",
+  "iso3": "LBY",
+  "A": [
+   13,
+   14,
+   16
+  ],
+  "B": [
+   25
+  ]
+ },
+ "drc": {
+  "tab": "Democratic Republic of the Cong",
+  "iso3": "COD",
+  "A": [
+   14,
+   18
+  ],
+  "B": [
+   26,
+   51
+  ]
+ },
+ "botswana": {
+  "tab": "Botswana",
+  "iso3": "BWA",
+  "A": [
+   8
+  ],
+  "B": [
+   26,
+   38,
+   46
+  ]
+ },
+ "angola": {
+  "tab": "Angola",
+  "iso3": "AGO",
+  "A": [
+   14,
+   20
+  ],
+  "B": [
+   26,
+   46
+  ]
+ },
+ "mauritius": {
+  "tab": "Mauritius",
+  "iso3": "MUS",
+  "A": [
+   14,
+   18
+  ],
+  "B": [
+   26
+  ]
+ },
+ "ethiopia": {
+  "tab": "Ethiopia",
+  "iso3": "ETH",
+  "A": [
+   8,
+   14
+  ],
+  "B": [
+   25
+  ]
+ }
+}

@@ -1,0 +1,758 @@
+{
+ "MAR": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MAR/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MAR/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 38430770,
+  "population_year": 2025,
+  "gdp_ppp_usd": 433708561693.044,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "ZAF": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/ZAF/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/ZAF/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 64747319,
+  "population_year": 2025,
+  "gdp_ppp_usd": 1029850100740.7,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "EGY": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/EGY/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/EGY/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 118365995,
+  "population_year": 2025,
+  "gdp_ppp_usd": 2391468107658.04,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "KEN": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/KEN/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/KEN/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 57532493,
+  "population_year": 2025,
+  "gdp_ppp_usd": 403644276634.412,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "NGA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/NGA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 237527782,
+  "population_year": 2025,
+  "gdp_ppp_usd": 2264022356237.62,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "SEN": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 18931966,
+  "population_year": 2025,
+  "gdp_ppp_usd": 103429462833.809,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "CIV": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/CIV/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/CIV/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 32711547,
+  "population_year": 2025,
+  "gdp_ppp_usd": 268526112106.074,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "GHA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/GHA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/GHA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 35064272,
+  "population_year": 2025,
+  "gdp_ppp_usd": 301913189126.834,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "TUN": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 12348573,
+  "population_year": 2025,
+  "gdp_ppp_usd": 188111845827.052,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "DZA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/DZA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/DZA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 47435312,
+  "population_year": 2025,
+  "gdp_ppp_usd": 881645077497.479,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "SOM": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SOM/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SOM/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 19654739,
+  "population_year": 2025,
+  "gdp_ppp_usd": 32288221931.2232,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "RWA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/RWA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/RWA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 14569341,
+  "population_year": 2025,
+  "gdp_ppp_usd": 60673096982.9139,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "ETH": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/ETH/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/ETH/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 135472051,
+  "population_year": 2025,
+  "gdp_ppp_usd": 490635723503.939,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "UGA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/UGA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/UGA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 51384894,
+  "population_year": 2025,
+  "gdp_ppp_usd": 179214990762.33,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "MUS": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MUS/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MUS/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 1243741,
+  "population_year": 2025,
+  "gdp_ppp_usd": 41872584926.5152,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": true
+ },
+ "TZA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/TZA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/TZA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 70545865,
+  "population_year": 2025,
+  "gdp_ppp_usd": 305597202859.277,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "NAM": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/NAM/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/NAM/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 3092816,
+  "population_year": 2025,
+  "gdp_ppp_usd": 37069626686.0809,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "ZMB": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/ZMB/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/ZMB/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 21913874,
+  "population_year": 2025,
+  "gdp_ppp_usd": 95966580563.3056,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "ZWE": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/ZWE/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/ZWE/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 16950795,
+  "population_year": 2025,
+  "gdp_ppp_usd": 109678697422.277,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "BWA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/BWA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/BWA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 2562122,
+  "population_year": 2025,
+  "gdp_ppp_usd": 53030571759.4552,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "CMR": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/CMR/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/CMR/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 29879337,
+  "population_year": 2025,
+  "gdp_ppp_usd": 172937252205.464,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "MWI": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MWI/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MWI/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 22216120,
+  "population_year": 2025,
+  "gdp_ppp_usd": 42194891550.8885,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "COD": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/COD/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 112832473,
+  "population_year": 2025,
+  "gdp_ppp_usd": 216618320622.345,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "MOZ": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MOZ/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MOZ/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 35631653,
+  "population_year": 2025,
+  "gdp_ppp_usd": 60500447853.8037,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "MDG": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MDG/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MDG/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 32740678,
+  "population_year": 2025,
+  "gdp_ppp_usd": 63925658752.4976,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "BEN": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/BEN/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/BEN/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 14814460,
+  "population_year": 2025,
+  "gdp_ppp_usd": 71359402707.7169,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "TGO": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/TGO/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/TGO/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 8591626,
+  "population_year": 2025,
+  "gdp_ppp_usd": 35048367802.874,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "BFA": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/BFA/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/BFA/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 24074580,
+  "population_year": 2025,
+  "gdp_ppp_usd": 73948093046.1302,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "MLI": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MLI/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MLI/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 25198821,
+  "population_year": 2025,
+  "gdp_ppp_usd": 88265455597.0502,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "NER": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/NER/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/NER/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 27917831,
+  "population_year": 2025,
+  "gdp_ppp_usd": 60784101569.7092,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "CPV": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/CPV/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/CPV/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 527326,
+  "population_year": 2025,
+  "gdp_ppp_usd": 6415078425.42562,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": true
+ },
+ "SYC": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SYC/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SYC/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 122730,
+  "population_year": 2025,
+  "gdp_ppp_usd": 4400364876.26173,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": true
+ },
+ "LBY": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/LBY/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/LBY/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 7458555,
+  "population_year": 2025,
+  "gdp_ppp_usd": 123225769199.284,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "SDN": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SDN/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SDN/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 51662147,
+  "population_year": 2025,
+  "gdp_ppp_usd": 113257494657.248,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "AGO": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/AGO/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/AGO/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 39040039,
+  "population_year": 2025,
+  "gdp_ppp_usd": 400212936179.0,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "GAB": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/GAB/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/GAB/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 2593130,
+  "population_year": 2025,
+  "gdp_ppp_usd": 57615046774.8167,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "COG": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/COG/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/COG/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 6484437,
+  "population_year": 2025,
+  "gdp_ppp_usd": 47002080999.5466,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "SLE": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SLE/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SLE/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 8819794,
+  "population_year": 2025,
+  "gdp_ppp_usd": 32782240324.3707,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "LBR": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/LBR/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/LBR/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 5731206,
+  "population_year": 2025,
+  "gdp_ppp_usd": 11354062595.8765,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "GMB": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/GMB/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/GMB/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 2822093,
+  "population_year": 2025,
+  "gdp_ppp_usd": 10457665898.2604,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "GIN": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/GIN/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/GIN/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 15099727,
+  "population_year": 2025,
+  "gdp_ppp_usd": 74511886860.1443,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "MRT": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/MRT/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/MRT/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 5315065,
+  "population_year": 2025,
+  "gdp_ppp_usd": 40795887531.1942,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "BDI": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/BDI/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/BDI/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 14390003,
+  "population_year": 2025,
+  "gdp_ppp_usd": 17959504405.3275,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "DJI": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/DJI/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/DJI/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 1184076,
+  "population_year": 2025,
+  "gdp_ppp_usd": 10007772913.2465,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "COM": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/COM/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/COM/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 882847,
+  "population_year": 2025,
+  "gdp_ppp_usd": 3741736304.01896,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": true
+ },
+ "ERI": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/ERI/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/ERI/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 3607003,
+  "population_year": 2025,
+  "gdp_ppp_usd": 5224331270.24732,
+  "gdp_ppp_year": 2011,
+  "fcs": true,
+  "sids": false
+ },
+ "SSD": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SSD/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SSD/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 12188788,
+  "population_year": 2025,
+  "gdp_ppp_usd": 12827976279.3273,
+  "gdp_ppp_year": 2015,
+  "fcs": true,
+  "sids": false
+ },
+ "TCD": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/TCD/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/TCD/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 21003705,
+  "population_year": 2025,
+  "gdp_ppp_usd": 60968307584.9057,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "CAF": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/CAF/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/CAF/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 5513282,
+  "population_year": 2025,
+  "gdp_ppp_usd": 7243772032.86453,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": false
+ },
+ "GNQ": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/GNQ/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/GNQ/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 1938431,
+  "population_year": 2025,
+  "gdp_ppp_usd": 31272912049.0597,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "STP": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/STP/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/STP/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 240254,
+  "population_year": 2025,
+  "gdp_ppp_usd": 1534857246.05052,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": true
+ },
+ "GNB": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/GNB/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/GNB/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 2249515,
+  "population_year": 2025,
+  "gdp_ppp_usd": 7407867324.83194,
+  "gdp_ppp_year": 2025,
+  "fcs": true,
+  "sids": true
+ },
+ "SWZ": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/SWZ/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/SWZ/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 1256174,
+  "population_year": 2025,
+  "gdp_ppp_usd": 15738955351.2953,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ },
+ "LSO": {
+  "sources": {
+   "population": "https://api.worldbank.org/v2/country/LSO/indicator/SP.POP.TOTL?format=json&mrv=15",
+   "gdp_ppp_usd": "https://api.worldbank.org/v2/country/LSO/indicator/NY.GDP.MKTP.PP.CD?format=json&mrv=15",
+   "fcs": "https://thedocs.worldbank.org/en/doc/5c7e4e268baaafa6ef38d924be9279be-0090082025/original/FCSListFY26.pdf",
+   "sids": "https://www.un.org/ohrlls/content/list-sids"
+  },
+  "population": 2363325,
+  "population_year": 2025,
+  "gdp_ppp_usd": 7525103904.45785,
+  "gdp_ppp_year": 2025,
+  "fcs": false,
+  "sids": false
+ }
+}

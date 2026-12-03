@@ -1,0 +1,118 @@
+{
+ "slug": "mauritius",
+ "rows": {
+  "7": {
+   "row": 7,
+   "status": "VERIFIED",
+   "finding": "~205 S&E journal articles (2023)",
+   "note": "World Bank fractional count; ~248 in 2022",
+   "source": "https://api.worldbank.org/v2/country/MUS/indicator/IP.JRN.ARTC.SC?format=json&mrv=15",
+   "year": 2023,
+   "value": 205.31,
+   "unit": "S&E journal articles (fractional count)",
+   "basis": "phase1",
+   "quote": "MUS|2023|205.31; MUS|2022|247.88"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "7 resident patent applications (2024)",
+   "note": "Applications, not grants; 3 in 2023, 15 in 2025 (WIPO)",
+   "source": "https://api.worldbank.org/v2/country/MUS/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": 2024,
+   "value": 7,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "MUS|2024|7; MUS|2023|3; rule 7 confirmed by following year: WIPO 2025 profile mu.pdf 'Resident applications 15 ↑114.3%'"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 73.3% of population (2024)",
+   "note": "ITU via World Bank; 79.5% in 2023",
+   "source": "https://api.worldbank.org/v2/country/MUS/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 73.30793533,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "MUS|2024|73.30793533"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 19.2% of tertiary graduates (2025)",
+   "note": "Share; GII 2025 gives 19.24% labelled 2024",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=MUS&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 19.20347,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "MUS|2025|19.20347"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score 0.93 (2025)",
+   "note": "B-READY 2025: regulatory framework 64.7, public services 59.5, operational efficiency 65.4",
+   "source": "https://api.worldbank.org/v2/country/MUS/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": 0.9321285,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "MUS|2025|0.9321285; IC.BRE.P1.RF 2025|64.6892927734743; IC.BRE.P2.PS 2025|59.4756411335578; IC.BRE.P3.OE 2025|65.4399283548268"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$0.1M–1M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; minimal deal activity",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 0.1M–1M",
+   "basis": "phase2",
+   "quote": "Map legend '$100k to $1m'; text: 'another 6 saw some minimal deal activity'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "22 PhDs conferred by University of Mauritius (2025)",
+   "note": "Flagship only; computed from UoM awardees list; 24 in 2024",
+   "source": "https://www.uom.ac.mu/index.php/uom-highlights/awardees",
+   "year": 2025,
+   "value": 22,
+   "unit": "PhD degrees conferred, University of Mauritius only (count of 2025 awardees-list entries)",
+   "basis": "phase2",
+   "quote": "UoM Awardees page (re-fetched 3 Dec 2026): \"The University awarded Degrees of Doctor/ Master of Philosophy in different fields.\" Under 2025, 28 entries: 22 \"Doctor of Philosophy\" (entries 2-8, 10-19, 22, 24-27), e.g. \"Mr Kelvin Nigel Shinday Heeroo be conferred the Degree of Doctor of Philosophy in the field of \"Artificial Intelligence\".\"; 5 MPhil lines (4 unique), 1 MSc by Applied Research. 2024: 24 PhD, 3 MPhil, 1 MSc (by Research). Flagship: ARUA/HSRC Mauritius Report (Nov 2022) \"the UoM, which is the flagship institution of the country\"; \"The UoM, the oldest and largest institution, enrols close to 40% (8 583) of all the students at public institutions.\""
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "GDG on Campus University of Mauritius: 828 members, workshops (2026)",
+   "note": "IEEE branches UoM, UTM, Middlesex (2020–2022, latest available); FIRST Global team 2025",
+   "source": "https://gdg.community.dev/gdg-on-campus-university-of-mauritius-reduit-mauritius",
+   "year": 2026,
+   "value": 828,
+   "unit": "group members, GDG on Campus University of Mauritius chapter (live count, 3 Dec 2026)",
+   "basis": "phase2",
+   "quote": "\"GDG on Campus University of Mauritius - Réduit, Mauritius\"; \"828 Group members\"; \"So far we have organized many workshops involving AI, Flutter, RPA and more.\"; past events \"HackoberFest 2026 : Open Source Workshop\" (31 Oct 2026), \"Genesis Workshop -BTrust x GDG On Campus UoM\" (25 Jul 2026), \"Club Fair UOM\" (31 Mar 2026). Note: r8.ieee.org/mauritius/stb-uom \"The current officers were elected in January 2020\"; r8.ieee.org/mauritius/stb-utm \"The current officers were elected in January 2021\"; edu.ieee.org/mu-mum/events/category/competition \"IEEE Middlesex University Mauritius Student Branch\", \"CODE HUNT 2022\"; first.global/2025-nations/mauritius-2025/ (30 Jul 2025) \"Our team comprises five outstanding students\", \"supported and sponsored by YUVA Mauritius\"."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "n/a. Checker's own checks (3 Dec 2026): Big Deal 2025ir2 (13 Jan 2026) has no Mauritius mention and no exit/M&A/IPO text; StartupBlink Mauritius page client_error; EN press search (Mauritian startup acquired 2025-2026) found only Mauritius-as-buyer and services deals; FR search resolved DiliTrust-PROmeeting (product line of a 20-year-old IT firm, 2022). No page states zero exits for Mauritius, so not ABSENT."
+  }
+ },
+ "t3": {
+  "102": "Top innovation framework in the region (GII 2025: 53rd, 1st in Sub-Saharan Africa), mature ICT/financial-services base (ICT 5.6% of GDP), high internet penetration (73.3%, 2024), a Digital Blueprint 2025-29 with an AI strategy, and a Start-Up Act announced.",
+  "103": "Very low R&D intensity (0.26% of GDP), tiny patenting (7 resident applications, 2024), tiny startup funding (US$0.1M–1M raised in 2025, Big Deal band), no national HPC, and few genuine deep-tech startups; StartupBlink rank volatile (out of top 100 in 2025, 85th in 2026).",
+  "107": "Whether the Start-Up Act is enacted; domestic deployment of Mauritius-domiciled VC; national PhD/engineer counts (University of Mauritius conferred 22 PhDs in 2025); patent activity; whether the AI Tech Park and GPU clusters materialise."
+ }
+}

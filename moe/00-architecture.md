@@ -82,6 +82,15 @@ are entered only after correction (or dropped to a blank, per the blanks-over-
 guesses rule); `FAIL` and unverifiable-critical rows never enter. The cross-check
 is a **gate**, not a suggestion.
 
+**Re-check stage (added Dec 2026).** When the cross-checker closes a cell, or
+adds a note fact, using a source the researcher never cited, nobody independent
+has checked that new source. In the finalisation pass, a third agent with no part
+in the research or the cross-check re-fetched each such source and returned
+`CONFIRM`, `CORRECT` or `REJECT`. Across the 7 waves it checked 42 items: 34
+confirmed, 8 corrected (wording or a figure), 0 rejected. Lead rulings
+(`finalisation-2026-12/prompts/phase2-lead-rulings.md`) record each recurring
+judgement call once, so every country gets the same answer.
+
 ---
 
 ## Routing logic (what the orchestrator decides)

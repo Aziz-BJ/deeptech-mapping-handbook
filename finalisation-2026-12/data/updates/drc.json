@@ -1,0 +1,116 @@
+{
+ "slug": "drc",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.41% of GDP (2015, latest available)",
+   "note": "Up from 0.08% (2009); no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/COD/indicator/GB.XPD.RSDV.GD.ZS?format=json",
+   "year": 2015,
+   "value": 0.40638,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "COD|2015|0.40638; 2009|0.07822 (>2x across 6-year gap: flagged); UIS 2016+: none; COD not in GII 2025 ranking"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "10 researchers per million (2015)",
+   "note": "Latest available; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2015,
+   "value": 10.10515,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "COD|2015|10.10515; UIS 2016+: none; COD not in GII 2025 ranking (139)"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 15.5% of tertiary graduates (2016)",
+   "note": "Share, not headcount; only UIS year; no GII profile",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=COD&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2016,
+   "value": 15.46235,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "COD|2016|15.46235"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.31 (2025)",
+   "note": "B-READY 2025: regulatory framework 63.6, public services 26.6, operational efficiency 47.0",
+   "source": "https://api.worldbank.org/v2/country/COD/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.3099085,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "COD|2025|-1.3099085; IC.BRE.P1.RF 2025|63.6062216378749; IC.BRE.P2.PS 2025|26.5617845117845; IC.BRE.P3.OE 2025|46.9703865921689"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$0.1M–1M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; minimal deal activity",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 0.1M–1M",
+   "basis": "phase2",
+   "quote": "Map legend '$100k to $1m'; text: 'another 6 saw some minimal deal activity'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "82 doctorates (docteurs à thèse) proclaimed at UNIKIN, one session (2025)",
+   "note": "Flagship only; one session; lower bound; all fields, not STEM-only",
+   "source": "https://acp.cd/nation/rdc-2-708-laureats-proclames-a-luniversite-de-kinshasa/",
+   "year": 2025,
+   "value": 82,
+   "unit": "doctoral graduates (Docteurs à thèse, all fields), UNIKIN second-session proclamation, AY 2024-25 (lower bound)",
+   "basis": "phase2",
+   "quote": "ACP, 'Kinshasa, 6 septembre 2025 (ACP).-': '2 708 lauréats finalistes de la deuxième session ont été proclamés samedi à l'Université de Kinshasa (UNIKIN)'; '2 708 diplômés dont 2 493 Licenciés, 132 DES/DEA et 82 Docteurs à thèse dans différents domaines'; 'l'année académique 2024-2025'; figures given by 'professeur Charles Odiko', secrétaire général académique. (Components sum to 2,707, not the stated 2,708; 82 taken as printed.)"
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "GDG on Campus chapters at UCB Bukavu (1,150 members), ESIS Lubumbashi (2026)",
+   "note": "ESIS 263 members; IndabaX lists DRC (2026); FIRST Global team (2025)",
+   "source": "https://gdg.community.dev/gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo/",
+   "year": 2026,
+   "value": 2,
+   "unit": "GDG on Campus chapters found (lower bound: site search Dec 2026 returned no others; directory not machine-readable)",
+   "basis": "phase2",
+   "quote": "UCB page (read 3 Dec 2026): 'GDG on Campus Université Catholique de Bukavu - Bukavu, Democratic Republic of the Congo'; '1150 Group members'; past events 'Open Payments Campus Lab UCB - Officiel Launch & Haki Code' (21 nov 2026), 'GDG on Campus UCB : Info Session' (7 nov 2026); 'Organizer GDG on Campus UCB' (Merlin Lubambo). ESIS page https://gdg.community.dev/gdg-on-campus-ecole-superieur-dinformatique-salama-democratic-republic-of-the-congo/ : 'GDG on Campus École Supérieur d'Informatique - Salama, Democratic Republic of the Congo'; 263 members. ESIS event 'SoftDay: Code for Change Finale', 'Saturday, July 5, 2025', 'Ecole superieure d'informatique salama, Avenue du Cadastre, Lubumbashi'. IndabaX 2026 participating countries: 'Democratic Republic of Congo (DRC)'. FIRST Global: 'Team Democratic Republic of the Congo 2025' (3 Jun 2025)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Orange Corners DRC: personalised support from mentors and experts, 10-month programme (2025)",
+   "note": "Programme mentoring; no standing mentor network; open call recruits outside mentors (2025)",
+   "source": "https://vc4a.com/oc-drc/",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (programme mentoring)",
+   "basis": "phase2",
+   "quote": "VC4A 'Orange Corners Democratic Republic of Congo – VC4A' (Kinshasa): 'Orange Corners DRC is a 10-month coaching program that aims to support project leaders and startup founders'; 'Personalised support from mentors and experts who will help you develop your project and overcome obstacles;'; 'The program is deployed by Ingenious City'; update 10 May 2025: 'la liste des 38 entrepreneur·es retenu·es pour intégrer sa Cohorte 2025'. Note fact, Orange Corners RDC brochure (Jan 2025) https://orangecorners.com/app/uploads/2025/01/Brochure-Orange-Corners-RDC-24.pdf : 'Mentoring et coaching'; 'leur partager votre expertise/ expérience en devenant mentor du programme'; 'Les personnes interessées à mentorer peuvent remplir le formulaire via ce lien'. No standing network: Endeavor 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'; Startup Grind Goma '151 members', no chapter mentoring."
+  }
+ },
+ "t3": {
+  "107": "Investigate the IP office and OAPI/ARIPO position (the DRC has no GII 2025 profile), a current STEM graduate share (latest 15.5%, 2016) and a national PhD count (UNIKIN proclaimed 82 doctorates in one 2025 session), and whether Startup Act labelling has started. Verify websites for INRB (inrb.cd), INERA, Nuru, FEC and Congo Business Angels."
+ }
+}

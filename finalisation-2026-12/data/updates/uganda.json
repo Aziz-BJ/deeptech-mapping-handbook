@@ -1,0 +1,126 @@
+{
+ "slug": "uganda",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.44% of GDP (2023)",
+   "note": "Up from 0.14% (2014); GII 2025 had 0.31% (2023)",
+   "source": "https://api.worldbank.org/v2/country/UGA/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=15",
+   "year": 2023,
+   "value": 0.4383,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "UGA|2023|0.4383; 2014|0.14265 (>2x across 9-year gap: flagged); UIS EXPGDP.TOT 2023|0.4383; GII 2025 2.3.2 0.31 (2023) r75 (older UIS vintage)"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "81 researchers per million (2023)",
+   "note": "FTE; up from 29 (2014); GII 2025 had 12 (2023)",
+   "source": "https://api.worldbank.org/v2/country/UGA/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2023,
+   "value": 81.30601,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "UGA|2023|81.30601; 2014|28.67676; UIS RESDEN.INHAB.TFTE 2023|81.30601; GII 2025 2.3.1 12.44 (2023) r108 (older UIS vintage)"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 8.9% of population (2024)",
+   "note": "ITU via World Bank; DataReportal 22.0% (Digital 2026)",
+   "source": "https://api.worldbank.org/v2/country/UGA/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 8.949831061,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "UGA|2024|8.949831061"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.59 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/UGA/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.5934528,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "UGA|2025|-0.5934528; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "16 public agricultural research institutes under NARO (2026)",
+   "note": "Partial, NARO only; excludes UVRI, UIRI and university centres",
+   "source": "https://naro.go.ug/about-us/naro-about-us/",
+   "year": 2026,
+   "value": 16,
+   "unit": "public agricultural research institutes (NARO)",
+   "basis": "phase2",
+   "quote": "NARO About Us (Entebbe, Uganda; undated, footer '2023 ©' plus '2026', fetched 2 Dec 2026): \"comprises a Governing Council, a Secretariat and 16 Public Agricultural Research Institutes (PARIs)\"; \"Seven (7) of these are known as National Agricultural Research Institutes (NARIs)\"; \"nine(9) of these are Zonal Agricultural Research and Development Institutes (ZARDIs)\"; \"Established as a body corporate by the National Agricultural Research Act of 2005\". NARIs: NaCRRI, NaCORI, NaSARRI, NaFIRRI, NaFORRI, NaRL, NaLIRRI; ZARDIs: Abi, Bulindi, Buginyanya, Ngetta, Mbarara, Nabuin, Kachwekano, Mukono, Rwebitaba. No national all-sector count found (UNCST site unreadable, JS shell, re-tried 2 Dec 2026)."
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: latest UIS STEM share value 2004; none since",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=UGA&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API (re-fetched 2 Dec 2026): only 3 records, 'UGA 1999 17.03761', 'UGA 2000 14.4146', 'UGA 2004 11.07541'; nothing after 2004 (pre-2006, unusable, protocol rule 5). GII 2025 S&E graduates n/a (Phase 1). National checks: NCHE State of Higher Education 2018/19 (78,300 graduates, no field split) and 2020/21 (enrolment by discipline only); no newer NCHE report found; UBOS National Human Resource Survey 2023/24 (Apr 2026) gives graduates by ownership and institution type only."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "213 PhD graduates at Makerere's 76th graduation (Feb 2026)",
+   "note": "Flagship only; 143 in Jan 2025; national 1,197 cumulative 1970–2020",
+   "source": "https://news.mak.ac.ug/2026/02/over-9200-to-graduate-at-makerere-universitys-76th-graduation",
+   "year": 2026,
+   "value": 213,
+   "unit": "PhD graduates (Makerere University, 76th graduation)",
+   "basis": "phase2",
+   "quote": "Makerere news (URL /2026/02/; 'Published on' fields blank; caption '24th February 202[6]', Freedom Square): \"will confer degrees and award diplomas to 9,295 graduands\"; \"Among the graduates, 213 will receive Doctor of Philosophy (PhD) degrees\". VC speech, 75th graduation, 13 Jan 2025 (https://cocis.mak.ac.ug/wp-content/uploads/2025/01/VC-Speech-75th-Grad-13th-Jan-2025.pdf): \"a total of 143 graduands will graduate with PhDs\" (+49%, under 2x). CEPIDE 'State of Doctoral Education and Training in Uganda' (Makerere, Mar 2021, https://rif.mak.ac.ug/wp-content/uploads/2021/04/CEPIDE-FINAL-REPORT.pdf): \"Only about 1,197 PhDs have been awarded in Ugandan universities/institutions between 1970-2020.\" (cumulative)"
+  },
+  "36": {
+   "row": 36,
+   "status": "VERIFIED",
+   "finding": "EGDI 0.45, rank 150 of 193 (2024); BoU fintech sandbox since 2021",
+   "note": "GAIRI 2025 rank 113 of 195 (mirror copy)",
+   "source": "https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/179-Uganda",
+   "year": 2024,
+   "value": 0.44636,
+   "unit": "UN EGDI (0-1)",
+   "basis": "phase2",
+   "quote": "egovkb Uganda (Eastern Africa): 2024 Rank \"150\", Value \"0.44636\"; 2022 \"144\", \"0.44240\"; 2020 \"137\", \"0.44990\". Sandbox: 93.3 KFM (metadata 2021-06-15) https://kfm.co.ug/bou-launches-regulatory-sandbox-framework \"the Bank of Uganda has launched a Regulatory Sandbox Framework\"; framework \"will promote financial services innovation, attract capital and funding for fintech firms\"; Wave Transfer Ltd \"has received approval to test Quick Response technology\". GAIRI 2025 (Jan 2026 ed., mirror copy nsp.nanet.go.kr): \"Uganda 113 12.00 33.92 45.75 70.84 20.91 33.65\"; \"we assess the AI readiness of 195 countries\""
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Ministry of Health launches 10 AI-powered X-ray machines for private facilities (2026)",
+   "note": "US-funded; ITU survey, mostly public bodies: 'low intake of AI solutions' (2024)",
+   "source": "https://www.monitor.co.ug/uganda/news/national/shs3-8b-ai-x-ray-project-set-to-drive-tb-diagnosis-in-private-health-facilities-5653172",
+   "year": 2026,
+   "value": 10,
+   "unit": "AI-powered portable X-ray machines launched for private health facilities",
+   "basis": "phase2",
+   "quote": "Daily Monitor, 'Shs3.8b AI X-ray project set to drive TB diagnosis in private health facilities' (no byline date; launch photo caption dated October 30, 2026): \"The Ministry of Health has launched 10 portable, artificial intelligence-powered digital X-ray machines\"; US$1 million initiative \"supported by the United States Department of State\"; made \"by US-based MinXray Inc.\", AI software from Qure.ai; for private not-for-profit and private-for-profit health centres; 14 similar machines already in the public sector. ITU 'Uganda national AI landscape assessment' (© ITU 2025; 'Project research, 2024'; baseline survey 10 MDAs and 2 private organisations, p.12) https://www.itu.int/dms_pub/itu-d/opb/uga/D-UGA-NAAILA-2025-PDF-E.pdf p.16: \"This implies a low intake of AI solutions now.\""
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "UJ-Connect brings experienced Ugandan and international mentors to ICT startups (2025)",
+   "note": "Programme mentoring; no standing mentor network; MoICT–JICA; Batch Four 83 participants (2026)",
+   "source": "https://www.bukedde.co.ug/business/NV_216606/www.newvision.co.ug",
+   "year": 2025,
+   "value": null,
+   "unit": "programme mentoring (qualitative)",
+   "basis": "phase2",
+   "quote": "New Vision, John Masaba ('Journalists @New Vision'; article id NV_216606, served on Vision Group's Luganda site bukedde.co.ug), 'Mentorship drive aims to turn Ugandan startups into global players', launch \"Friday, August 15, 2025\": \"The Japan International Cooperation Agency (JICA), in partnership with Uganda's Ministry of ICT and National Guidance\"; \"output four is mentorship for Ugandan ICT-enabled startups\"; \"Batch three will bring in experienced Ugandan and international mentors\". Delivery: New Vision 3 Mar 2026 (newvision.co.ug, NV_229083) Batch 3 Demo Day \"capped four months of rigorous mentorship under the UJ-Connect partnership\" (15 joined, 11 completed). MoICT 22 Jul 2026 https://ict.go.ug/media/news/83-young-innovators-begin-their-entrepreneurship-journey: ETM Programme \"Batch Four\", 83 participants, \"The programme is implemented under UJ-Connect\", \"learn from experienced mentors\"."
+  }
+ },
+ "t3": {}
+}

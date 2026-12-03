@@ -1,0 +1,189 @@
+{
+ "slug": "namibia",
+ "rows": {
+  "7": {
+   "row": 7,
+   "status": "VERIFIED",
+   "finding": "~231 S&E journal articles (2023)",
+   "note": "World Bank fractional count; ~214 in 2022",
+   "source": "https://api.worldbank.org/v2/country/NAM/indicator/IP.JRN.ARTC.SC?format=json&mrv=15",
+   "year": 2023,
+   "value": 231.33,
+   "unit": "S&E journal articles (fractional count)",
+   "basis": "phase1",
+   "quote": "NAM|2023|231.33; NAM|2022|213.89"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "1 resident patent application (2024)",
+   "note": "6 in 2023; small counts vary year to year",
+   "source": "https://api.worldbank.org/v2/country/NAM/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": 2024,
+   "value": 1,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "NAM|2024|1; NAM|2023|6 (lead decision: counts under 50 exempt from rule 7)"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 64.9% of population (2024)",
+   "note": "Up from 57.9% (2020); ITU via World Bank",
+   "source": "https://api.worldbank.org/v2/country/NAM/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 64.87460327,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "NAM|2024|64.87460327"
+  },
+  "35": {
+   "row": 35,
+   "status": "VERIFIED",
+   "finding": "Manufacturing 10.0% of GDP (2025)",
+   "note": "Down from 10.8% (2021); World Bank WDI",
+   "source": "https://api.worldbank.org/v2/country/NAM/indicator/NV.IND.MANF.ZS?format=json&mrv=15",
+   "year": 2025,
+   "value": 10.016326829864,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "NAM|2025|10.016326829864"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 11.3% of tertiary graduates (2024)",
+   "note": "Share, not headcount; GII 2025: 10.3% (2022)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=NAM&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2024,
+   "value": 11.30613029,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "NAM|2024|11.30613029"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score 0.07 (2025)",
+   "note": "B-READY 2025: regulatory framework 64.2, public services 44.6, operational efficiency 48.9",
+   "source": "https://api.worldbank.org/v2/country/NAM/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": 0.0723,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "NAM|2025|0.0723; IC.BRE.P1.RF 2025|64.2069244412994; IC.BRE.P2.PS 2025|44.5705061527978; IC.BRE.P3.OE 2025|48.8951460647626"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "Over 70 research institutions registered with NCRST (2026)",
+   "note": "NCRST CEO-authored ISC paper; registration count, no list",
+   "source": "https://council.science/wp-content/uploads/2026/02/Namibia-AI.pdf",
+   "year": 2026,
+   "value": 70,
+   "unit": "research institutions registered with NCRST (lower bound: 'more than 70')",
+   "basis": "phase2",
+   "quote": "ISC country paper 'Namibia: Building artificial intelligence readiness through coordination and collaboration' (A. Peters, CEO NCRST; S. Hamukoshi; S. Van Rooyen, all NCRST; 'Prepared in 2026'; URL path 2026/02): \"The NCRST has registered more than 70 research institutions in Namibia.\" Next sentences: \"Academic institutions form the core of research capacity,\" ... \"Additionally, specialized research institutions, such as the Gobabeb Namib Research Institute\" ... \"and the proposed national AI institute, address national priorities in specific sectors.\" Replaces the researcher's NCRST R&D survey frame (125 'potential R&D performers', 21 government), judged a sampling frame, not a count of research centres."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "15 doctorate degrees awarded at UNAM's April 2026 graduations",
+   "note": "Flagship only; April round, lower bound; booklets: 15 PhD, 11 professional doctorates",
+   "source": "https://zone.my.na/my-zone/unam-concludes-first-round-of-2026-graduations-nmh010359-1013-12321",
+   "year": 2026,
+   "value": 15,
+   "unit": "doctorate degrees (UNAM first graduation round 2026; equals the PhD count in the Windhoek booklets)",
+   "basis": "phase2",
+   "quote": "My Zone (NMH), 'Unam concludes first round of 2026 graduations', Marina Antonio, 7 May 2026: \"Spanning from early April to the final ceremonies in Windhoek last week\"; \"This year, the university awarded 63 master's degrees and 15 doctorate degrees\". Checker's count of the UNAM Windhoek graduation booklets (28 Apr S1 and S2, 29 Apr S1 and S2): Doctor of Philosophy 4 + 4 + 2 + 5 = 15; Doctor of Nursing Science 1; Doctor of Business Administration 10. Northern Campuses booklet (22 Apr 2026): no doctorates. One honorary doctorate (Nahas Angula, 29 Apr 2026, UNAM Forum 30 Apr 2026) is listed only in the order of proceedings and is not among the 15."
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "IndabaX Namibia, NUST-hosted AI event, 100 attendees (2025)",
+   "note": "University-hosted event, not a club; NUST mining engineering, geomatics societies (undated)",
+   "source": "https://deeplearningindaba.com/2025/indabax/namibia/",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Deep Learning Indaba page 'IndabaX: Namibia': organiser \"Nashandi Ndinelago\" (nnashandi@nust.na); host \"Namibia University of Science and Technology\"; \"30 Jul - 01 Aug 2025\"; \"Number of Attendees: 100\"; event site www.dlindabaxnamibia.nust.na; no student club named. Note: NUST societies page https://www.nust.na/societies/nust-et lists \"Mining and Process Engineering Student Society\", \"Geomatics Society\", \"Geo-Information Student Society\" (footer without year)."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Draft National Policy on the Namibian Diaspora; foreign-ministry technical committee (2023)",
+   "note": "Latest available; Cabinet directive 2021; remittances 0.71% of GDP (2024)",
+   "source": "https://economist.com.na/?p=79096",
+   "year": 2023,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Namibia Economist, 'Engaging Namibians abroad through national diaspora policy', Adolf Kaure, 10 May 2023: \"In early 2021, Cabinet directed the start of the process to develop a Namibia Diaspora Policy.\"; \"A technical committee was established in the Ministry of International Relations and Cooperation\"; three-day Swakopmund workshop on an implementation plan for the \"draft National Policy on the Namibian Diaspora\". No adoption stated. Note: WB BX.TRF.PWKR.DT.GD.ZS NAM 2024 0.707386765887929 (lastupdated 2026-11-11), https://api.worldbank.org/v2/country/NAM/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&mrv=5"
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "PARAM !Arub HPC at NUST: 17.7 teraflops, 5,320 cores (2021)",
+   "note": "Latest available; India-donated; offered as a service (INCEIT); national data centre planned",
+   "source": "https://neweralive.na/?p=322337",
+   "year": 2021,
+   "value": 17.7,
+   "unit": "teraflops (as stated by New Era, 2021)",
+   "basis": "phase2",
+   "quote": "New Era, 'NUST houses N$3m supercomputer…invites government and industries to use the 'Ultimate Cheetah'', Staff Reporter, 16 Jul 2021: \"The machine is currently operating on 17.7 TF (trillion floating-point operations per second)\"; \"one master node and four parallel computing nodes comprised of 5 320 cores\"; \"480 GB of memory and 154 terabytes of storage space.\"; \"students and researchers at NUST are using the HPC\"; \"the HPC was donated by the Indian government to the Namibian government under a bilateral agreement\". Note: NUST 6 Jul 2023 \"the PARAM !ARUB, a High-Performance Computing (HPC) system\", \"The HPC has seen the installation of numerous application software to ensure its optimum usage.\"; INCEIT slides (undated): \"We offers HPC as a Service (HPCaaS) to various industries, research institutions, and government bodies\"; The Brief 5 Aug 2026: MICT \"identified the establishment of a National Data Centre as one of its flagship projects for the 2026/27 financial year\"."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Old Mutual Technovation Hackathon: self-service solutions for its customers, N$100,000 prizes (2025)",
+   "note": "SanlamAllianz Bridge seed grants (2025); GII university–industry collaboration rank 38/139",
+   "source": "https://www.oldmutual.com.na/about-old-mutual/news/old-mutual-foundation-presents-technovation-hackathon/",
+   "year": 2025,
+   "value": 100000,
+   "unit": "NAD total prize money (Old Mutual Technovation Hackathon)",
+   "basis": "phase2",
+   "quote": "Old Mutual Namibia, 'Old Mutual Foundation presents technovation hackathon', 3 Nov 2025 (Patricia Olivier, Chairperson of the Old Mutual Foundation and MD Corporate Segment): aim to \"reimagine seamless, human-centred self-service solutions for Old Mutual customers and advisers\"; N$100 000 total in Unit Trust investment accounts (N$50 000 / 30 000 / 20 000); \"ideation workshops, mentorship sessions, and pitch presentations\"; \"simple, working prototypes\"; solutions \"could integrate into the company's service delivery systems\"; \"The initiative is hosted under the Old Mutual Foundation.\" Winners page 27 Mar 2026: \"The Old Mutual Foundation has officially concluded its Technovation Hackathon\"; \"In partnership with Basecamp Namibia\". Note: TechAfrica News 13 Aug 2025: \"a collaboration between SanlamAllianz Namibia and the Namibia Investment Promotion and Development Board\", \"N$50,000 each in seed funding\", five winners, \"now in its third year\"; GII 2025 na.pdf: \"5.2.2 University–industry R&D collaboration† 49 38 ⬥\"."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "DBN National Mentoring and Coaching Programme: 13 providers mentored 130 SMEs (2023)",
+   "note": "Latest available; programme mentoring; no standing mentor network (proposed 2026)",
+   "source": "https://neweralive.na/dbn-empowers-smes-through-mentorship-2",
+   "year": 2023,
+   "value": 13,
+   "unit": "mentoring service providers (DBN NMCP, first phase)",
+   "basis": "phase2",
+   "quote": "New Era, 'DBN empowers SMEs through mentorship', Staff Reporter, 27 Sep 2023: \"Launched in July of this year, the NMCP is meticulously crafted to equip SMEs with crucial entrepreneurial skills\"; \"The maiden phase of the NMCP boasts participation from 130 SMEs\"; \"Each of these SMEs benefits from the mentorship and guidance provided by 13 seasoned service providers.\"; \"Prof. Dr R. Trede from Development Consultancy for Southern Africa (DECOSA), who assumes the role of head mentor\"; \"delivered over six months\". Note: The Brief, 18 Mar 2026, Hasekiel Johannes (NIPDB consultant): \"To change that, we propose the formation of a Namibian Mentors Network, backed by both public and private sector partners.\"; \"national database of accredited mentors\"."
+  }
+ },
+ "t3": {
+  "103": "No Startup Act identified, no deep-tech-specific VC (the new US$10M Ndjaba Seed Fund is generalist), only one identified HPC system (the India-donated PARAM !Arub at NUST, 17.7 TF, 2021), very few patents (1 resident application in 2024) and a small researcher base. Funding depth and the slow path to Hyphen's FID (now end-2027) are binding constraints.",
+  "107": "Verify small startup deals (Big Deal recorded none of US$100k or more in 2025), STEM graduate headcounts (the share is 11.3%, 2024), a national PhD count (UNAM awarded 15 doctorates in its April 2026 graduations) and BIPA patent filings; establish whether NGHRI research yields commercialisable IP; map whether Hyphen and uranium majors procure locally; check whether NCRST's planned technology stations have been built."
+ }
+}

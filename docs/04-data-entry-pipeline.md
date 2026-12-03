@@ -84,3 +84,51 @@ go stale.
   fills the merged C:E block.
 - **PDFs / dynamic pages** don't matter for data entry (you're typing the URL as
   text), only for the optional highlight step in doc 07.
+
+## Bulk entry by script (used for the Dec 2026 finalisation pass)
+
+For large updates (the Dec 2026 pass wrote 783 Table 1 cells and 114 Table 3
+lines across 54 tabs), typing is too slow. The same Name-box idea works from a
+script run in the page (Claude in Chrome `javascript_tool`):
+
+1. **Navigate:** focus `#t-name-box`, set its value to `'Tab name'!D13`, dispatch
+   a `keydown` Enter. The active element becomes the cell editor
+   (`div.cell-input`). After switching tabs, jump to `A1` first and wait ~2.5 s.
+2. **Paste:** dispatch a synthetic `paste` event whose `clipboardData` holds the
+   block as TSV (Finding ⇥ Note ⇥ Source, one line per row). One paste fills the
+   whole contiguous block, and an empty field clears its cell.
+3. **Check:** jump back to the start cell and compare `#t-formula-bar-input` with
+   the first field.
+
+Only changed rows are pasted, as contiguous blocks
+(`finalisation-2026-12/tools/patch.py`). Run the loop in the background in the
+page and poll its progress. One block takes about 2.2 s.
+
+**Getting the data into the page without retyping it:**
+1. Upload the paste plan to Drive as a CSV of base64 chunks. This converts to a
+   Google Sheet; prefix each chunk with a letter so a leading `+` or `=` isn't
+   read as a formula.
+2. Read it from the mapping sheet's own origin with
+   `fetch('https://docs.google.com/spreadsheets/d/<id>/gviz/tq?tqx=out:csv&headers=0')`.
+3. Decode it, and check its SHA-256 against the local file before pasting.
+
+A Google Doc's `/export` does **not** work for this: it redirects to another
+origin and the fetch fails. Trash the temporary file afterwards.
+
+**Gotchas found in the run:**
+- **Merged Table 3 cells:** the Name box reports `C102:E102`, so accept
+  `cell` or `cell:…` as a successful jump.
+- **Long tab names:** an `.xlsx` export cuts tab names to 31 characters, for
+  example "Democratic Republic of the Cong". Always take tab names from the live
+  page (`.docs-sheet-tab-name`), not from an export.
+- **Error dialogs steal focus:** an unknown sheet name opens an "Invalid range"
+  dialog, and every later paste silently goes to `<body>`. Check for a visible
+  `[role=dialog]` and confirm the active element is `.cell-input` before each
+  paste.
+- **Odd Name-box labels:** some tabs (Tunisia) show labels like `D9B40` after a
+  correct jump. Accept the label when it starts with the target cell and the
+  next character is not a digit.
+- **Verify by export, not screenshots:** after entry, export the workbook
+  (Drive connector, `.xlsx`) and diff it against the stored updates
+  (`tools/readback.py`). Also diff the whole workbook against the pre-entry
+  export to prove nothing else changed.

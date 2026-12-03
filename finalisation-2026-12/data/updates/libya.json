@@ -1,0 +1,129 @@
+{
+ "slug": "libya",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/LBY/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no LBY record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/LBY/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no LBY record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "11": {
+   "row": 11,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: latest IP.PAT.RESD value 1996; none since",
+   "source": "https://api.worldbank.org/v2/country/LBY/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": null,
+   "value": null,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "LBY|1996|12; all 1997-2025 null (date=1980:2025); WIPO 2025 profile 'Resident applications ⁕'"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$0.2M raised in 2025 (27th in Africa, Partech)",
+   "note": "Partech via Le Matin; Big Deal: first-ever Libyan $100k+ deal (Jul 2025)",
+   "source": "https://lematin.ma/economie/tech-africaine-le-maroc-7e-en-levees-de-fonds-en-2025/326269",
+   "year": 2025,
+   "value": 200000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "selon un nouveau Rapport de Partech ... la Libye (0,2 million de dollars ; 27e)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.66 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/LBY/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.6636464,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "LBY|2025|-1.6636464; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: UIS STEM share empty for all years",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=LBY&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API re-fetched 3 Dec 2026, pinned (version=20261110-392b682a) and unpinned: {\"hints\":[],\"records\":[],\"indicatorMetadata\":[]}. Control TUN pinned: 10 records 2012-2025, 2025 = 40.68721. No GII 2025 LBY profile. National check: BSC Statistical Book 2024 (2023/24) HE chapter pp.50-57 has no graduates by field (re-fetched 3 Dec 2026)."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "No STEM doctoral provision; doctorates only in humanities, social studies (2017)",
+   "note": "Latest available; UoT 2020–22 doctoral graduates only in Arts, Languages, Arts-and-Media faculties",
+   "source": "https://www.nokut.no/contentassets/d010f457128c419b8270d3629ed04169/libya_refugees-country-briefing.pdf",
+   "year": 2017,
+   "value": null,
+   "unit": "qualitative (no national PhD-graduate count; STEM doctorates absent)",
+   "basis": "phase2",
+   "quote": "NOKUT/Erasmus+ 'Refugees and Recognition - Toolkit', Libya country briefing (last updated 2017), re-fetched 3 Dec 2026: 'PhDs are offered in certain subjects such as Arabic, Social Studies and Humanities.'; 'There is currently no provision for doctoral students wishing to study science, technology or engineering' 'and as a result many Libyan students pursue doctoral studies outside of Libya.' Note fact: University of Tripoli graduates list 2020/2022 (https://uot.edu.ly/showfile.php?filename=/hst/local/files/documents/1684060709_doc.pdf), re-fetched 3 Dec 2026: Science, Engineering, Agriculture, Pharmacy and Veterinary sections list only 'مرحلة الإجازة العالیة الماجستیر'; Medicine heading 'لمرحلة الإجازة العالیة' (list flagged 'قائمة غیر صحیحة لأنھا أسماء خریجي كلیة الطب البیطري ولیس الطب البشري!!'); doctoral headings 'مرحلة الإجازة الدقیقة الدكتوراه' (or 'الدكتوراة') appear only under كلیة الآداب (sociology, social service, Islamic studies, history and archaeology, geography and GIS, education and psychology, philosophy, Arabic), كلیة اللغات (Arabic) and كلیة الفنون و الاعلام (media; fine and applied arts)."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 Development & Diffusion pillar 18.88/100; overall rank 134/195",
+   "note": "GAIRI 2025 (mirror copy); not on IndabaX 2026 list; 10,000-trainee target (2030)",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 18.88,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "basis": "phase2",
+   "quote": "Oxford Insights Government AI Readiness Index 2025 (mirror copy, Korean National Assembly Library), re-fetched 3 Dec 2026: headers 'Country Rank', 'Policy Capacity', 'AI Infrastructure', 'Governance', 'Public Sector Adoption', 'Development & Diffusion', 'Resilience'; row 'Libya 134 39.00 43.80 24.88 2.09 18.88 47.61'; 'This report was produced by Oxford Insights.'; 'we assess the AI readiness of 195 countries.'; 'This version was published in January 2026.' Note facts: IndabaX 2026 'Participating Countries' (https://deeplearningindaba.com/2026/indabax/): 48 countries, Libya not listed. Ecofin, 04 June 2026 (https://www.ecofinagency.com/news-digital/0406-56162-libya-targets-100-ai-startups-and-10-000-trained-specialists-by-2030): 'train 10,000 professionals and support the creation of 100 AI startups by 2030' (National AI Strategy 2026-2030)."
+  },
+  "25": {
+   "row": 25,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No corporate funding, pilot or contract for Libyan startups found. Tadawul Financial Group's 5M-dinar VC fund was only being set up (TechCabal, 22 Feb 2023: 'Almissalati said her firm is setting up a 5 million Dinar (~$1 million) VC fund to invest in Libyan startups.'); no later evidence of launch or investment (Libya Herald 20 Jun 2023 Innovation Garden launch: EU-funded Libya Startup project, no fund). UoT exhibition seed funding (30 Apr 2025, 5 of 24 projects): funder not named."
+  },
+  "26": {
+   "row": 26,
+   "status": "VERIFIED",
+   "finding": "1 exit: Labeb AI acquired by UAE's 9Yards X (2026)",
+   "note": "Arabic NLP and generative AI startup; deal terms undisclosed",
+   "source": "https://menastartupdigest.com/uaes-9yards-x-acquires-libyan-labeb-ai-to-bolster-regional-arabic-ai-solutions/",
+   "year": 2026,
+   "value": 1,
+   "unit": "DeepTech exits (acquisitions) found, lower bound",
+   "basis": "phase2",
+   "quote": "menastartupdigest, July 19, 2026 (credits MEA TechWatch, 14 Jul 2026), re-fetched 3 Dec 2026: 'UAE-based AI company 9Yards X has acquired Libyan artificial intelligence startup Labeb AI'; 'Labeb AI’s specialized expertise in Arabic natural language processing (NLP) and generative AI'; 'Labeb AI’s team, intellectual property, and technologies will be integrated into 9Yards X'; no terms. Second outlet: GDN Online, Mon, 13 Jul 2026 (https://www.gdnonline.com/Details/1400540/9Yards-X-announces-acquisition-of-Libyan-tech-firm-Labeb-AI/): '9Yards X announces acquisition of Libyan tech firm Labeb AI'; 'A Libyan tech startup founded in 2022'."
+  }
+ },
+ "t3": {
+  "103": "Funding is the binding constraint: no institutional VC, no angel network and only one known exit (Labeb AI, an AI startup acquired by UAE-based 9Yards X in 2026), with Libya's first $100k+ deal recorded only in July 2025. There is no domestic STEM doctoral provision and no Startup Act.",
+  "107": "Obtain readable copies of PM Decrees 23 and 81 of 2025 on a fund to support and guarantee startup financing (only their titles were found); find corporate funding or contracts for startups (none found; Tadawul's VC fund, planned in 2023, has no confirmed launch) and a national PhD-graduate count; and verify current university and research-centre counts and implementation of the GNU AI strategy. Map eastern-government programmes and confirm official websites for GIA, MoHESR, BTRC and key startups."
+ }
+}

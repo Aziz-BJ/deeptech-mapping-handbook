@@ -1,0 +1,128 @@
+{
+ "slug": "djibouti",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/DJI/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no DJI record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/DJI/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no DJI record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.87 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/DJI/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.8711622,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "DJI|2025|-0.8711622; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 46.5% of tertiary graduates (2009)",
+   "note": "Latest available; science 20.4%, engineering 18.7%, ICT 7.4%",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=DJI&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2009,
+   "value": 46.46782,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API, release 20261110-392b682a, re-fetched 2 Dec 2026: FOSGP.5T8.F500600700 DJI 1999 = 0 (magnitude NA, not used); 2009 = 46.46782. Components, same release, one call each: F500 2009 = 20.40816; F600 2009 = 7.37834; F700 2009 = 18.68132 (F700 2011 = 0 NIL, no total that year). 20.40816 + 7.37834 + 18.68132 = 46.46782 exactly, so ruling 15 does not apply (Eswatini precedent). No usable earlier point (rule 7); 2009 >= 2006 and before 2016, so 'latest available'. No GII 2025 profile."
+  },
+  "14": {
+   "row": 14,
+   "status": "ABSENT",
+   "finding": "None (2019)",
+   "note": "Latest available; sole university cannot award doctorates; PhDs earned abroad",
+   "source": "https://www.hceres.fr/sites/default/files/media/downloads/E2020-EV-0990029E-DEI-ETAB200018818-RD.pdf",
+   "year": 2019,
+   "value": 0,
+   "unit": "domestic PhD graduates",
+   "basis": "phase2",
+   "quote": "HCERES, 'Évaluation et accréditation internationales', Université de Djibouti ('MAI 2019'; visit 28-30 Jan 2019), re-fetched: p.15 \"l'UD n'est pas, à l'heure actuelle, en mesure de délivrer le diplôme de doctorat.\"; p.19 \"l'ED n'est pas habilitée à délivrer des diplômes de doctorat.\"; p.4 \"L'Université de Djibouti est l'unique université de la République de Djibouti.\"; \"L'établissement compte actuellement 60 doctorants et 85 docteurs, tous formés à l'étranger.\" Newer statements consistent, none restating or contradicting absence: HCERES CERD (published 27/05/2024): \"16 doctorants, ayant le statut de chercheur assistant, sont inscrits en codirection dans des universités étrangères\"; recommends their cotutelle registration in UD's école doctorale for its training; RESEN (GPE, Aug 2021; 2018-19 data) \"formations doctorales, est encore limité\" (training, not awards). Doctorat en médecine (practice degree) excluded."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "First national forum of Djiboutians abroad held (Dec 2025)",
+   "note": "MAECI lead agency (EUDiF 2026); remittances 1.35% of GDP (2024)",
+   "source": "https://africa24tv.com/?p=180405",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "Africa24 TV, 'Djibouti : la diaspora au cœur du développement national' (22 décembre 2025), re-fetched: \"Tenue du 18 au 21 décembre, la première édition du Forum national des Djiboutiens de l'étranger\"; \"Cet événement, tenu sept mois après un atelier fondateur\"; the diaspora \"joue un rôle clé dans le transfert de compétences et de capitaux\"; minister Abdoulkader Houssein Omar (MAECI). No spam links on the page. Note: EUDiF Djibouti factsheet FR ('Révision et mise à jour : EUDiF (2026)') https://diasporafordevelopment.eu/wp-content/uploads/2020/11/CF_Djibouti_FR-v.1-1.pdf \"Le Ministère des Affaires Etrangères et de la Coopération Internationale est l'agence principale\" [pour l'engagement de la diaspora]; same in EN v.3 ('Updated August 2025'). WB BX.TRF.PWKR.DT.GD.ZS DJI 2024 = 1.3486328033841 (lastupdated 2026-11-11). Diaspora strategy left out: EUDiF says launched 25 Feb 2021 and also 'yet to develop policy frameworks'."
+  },
+  "21": {
+   "row": 21,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Checker's checks (2 Dec 2026): (1) ABAN directory re-fetched, '75 member networks spanning 37 African countries and the diaspora', Djibouti absent from country filter and page; REST API search=djibouti returns []. (5) FR search (investisseurs providentiels / business angels / capital-risque Djibouti): no network, no absence statement (africarrieres hits banned, not opened); IFC Country Private Sector Diagnostic Djibouti (Sept 2026) read in full: no angel, VC, seed or startup text. (3) StartupBlink Djibouti: client_error. Researcher also ran VC4A, AfricArena, Briter, StartupList, Dealroom, tech press, AR search. No page states absence, so not ABSENT."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Checker's checks (2 Dec 2026): (1) Big Deal 2025ir2 re-fetched: Djibouti not named; no exits, M&A or IPO text. (3) EN press search 'Djibouti startup acquired OR acquisition ... 2024 2025 2026': only Egyptian deals (Edafa/Cyclex, Duaya/Exmgo), Djibouti Telecom privatisation, Limo launch, Dealroom page; no Djiboutian startup exit. (4) StartupBlink: client_error. Researcher also ran Partech (M&A excluded), AVCA 2025, Briter, TechCabal 2025 M&A list, Disrupt Africa, FR and AR searches. Dealroom's empty exits widget is not an absence statement, so not ABSENT."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Government leads most innovative projects; little private-sector engagement (c. 2025)",
+   "note": "Undated, post-Nov 2024; C STAR run with China Merchants foundation (2026)",
+   "source": "https://www.tresor.economie.gouv.fr/PagesInternationales/Pages/0f39f73e-5050-4335-abba-112c8823fe7d/files/7eec865a-efa2-431e-af9e-961511113d91",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "DG Trésor note on AI in Djibouti (pp.16-17; no title or date on the page), re-fetched: \"A ce jour, c'est le gouvernement qui porte la majorité des projets innovants, avec un certain soutien des bailleurs mais peu d'engagement du secteur privé.\"; \"Le secteur privé contribue timidement au développement de l'IA à Djibouti\"; \"Une seule entreprise propose aujourd'hui l'intégration de solution d'IA à Djibouti, 4C Solutions.\" Dating: latest dated event \"en novembre 2024\"; cites GAIRI 2024 rank; cables \"devraient être ajoutés en 2025\" (future), so written c. late 2024-2025. Note: Dawan Africa, 25 Aug 2026 https://www.dawan.africa/news/djibouti-hosts-4th-edition-of-china-backed-youth-entrepreneurship-program: \"Launched in 2022, C STAR is a pan-African program\" \"run with the China Merchants Charity Foundation, UNDP and the Centre for Leadership and Entrepreneurship\"; launch \"at the Djibouti International Exhibition Centre\"; participants \"including Djibouti\". DPCR CorridorVision AI (RapidCanvas release, 13 Jan 2025) ruled technology adoption (R46), not R44."
+  }
+ },
+ "t3": {
+  "103": "Talent and funding are the binding gaps: UD had only 60 doctoral candidates and could not award doctorates (2019, latest available), returns from study abroad are not tracked, there is no valorisation office or local VC, and no angel network was found. Startup finance is WB-funded CLE seed grants (about $65k across 20+ startups) and occasional foreign tickets such as ACE Capital's €100k to Medyc."
+ }
+}

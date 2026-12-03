@@ -1,0 +1,118 @@
+{
+ "slug": "ethiopia",
+ "rows": {
+  "7": {
+   "row": 7,
+   "status": "VERIFIED",
+   "finding": "~6,728 S&E journal articles (2023)",
+   "note": "World Bank fractional count; ~7,018 in 2022",
+   "source": "https://api.worldbank.org/v2/country/ETH/indicator/IP.JRN.ARTC.SC?format=json&mrv=15",
+   "year": 2023,
+   "value": 6727.91,
+   "unit": "S&E journal articles (fractional count)",
+   "basis": "phase1",
+   "quote": "ETH|2023|6727.91; ETH|2022|7017.98"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 21.9% of population (2024)",
+   "note": "Up from 16.1% (2020); ITU via World Bank",
+   "source": "https://api.worldbank.org/v2/country/ETH/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 21.94129944,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "ETH|2024|21.94129944"
+  },
+  "35": {
+   "row": 35,
+   "status": "VERIFIED",
+   "finding": "Manufacturing 4.2% of GDP (2025)",
+   "note": "Down from 4.6% (2021); World Bank WDI",
+   "source": "https://api.worldbank.org/v2/country/ETH/indicator/NV.IND.MANF.ZS?format=json&mrv=15",
+   "year": 2025,
+   "value": 4.20246448198783,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "ETH|2025|4.20246448198783"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 11.2% of tertiary graduates (2008)",
+   "note": "Latest available; share, not headcount; GII 2025 n/a",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=ETH&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2008,
+   "value": 11.21717,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "ETH|2008|11.21717"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.73 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/ETH/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.7298898,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "ETH|2025|-0.7298898; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$1M–10M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; amount not itemised",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 1M–10M",
+   "basis": "phase2",
+   "quote": "Map legend '$1m to $10m'; text: 'An additional 8 markets attracted between $1m and $10m in funding'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "EIAR operates ~17 agricultural research centres (press count, 2024)",
+   "note": "Partial: EIAR only; 8+ regional institutes uncounted; ASTI 16 agencies (2011)",
+   "source": "https://capitalethiopia.com/2024/05/20/eiar-condemns-forceful-takeover-of-research-centers-by-regional-officials/",
+   "year": 2024,
+   "value": 17,
+   "unit": "EIAR research centres (approximate; reporter's narration, no source named)",
+   "basis": "phase2",
+   "quote": "Capital (Addis Ababa), Eyasu Zekarias, 20 May 2024, \"EIAR condemns forceful takeover of research centers by regional officials\" (re-fetched 3 Dec 2026): \"Currently, EIAR operates approximately 17 research centers, including those in Ambo, Debre Zeit, Assosa...\" (reporter's narration; article reports EIAR DG Feto Esimo's account to the Agricultural Affairs Standing Committee). Note facts: ASTI Agricultural R&D Indicators Factsheet, February 2014 (2011 data) https://www.asti.cgiar.org/pdf/factsheets/Ethiopia-Factsheet.pdf : \"Sixteen public agencies conduct agricultural R&D in Ethiopia.\"; EIAR \"operates 13 research centers across the country.\"; \"The eight RARIs are administered by regional state governments\". EthioSeed (moa.gov.et domain) https://ethioseed.moa.gov.et/producer-by-type/Research : 8 regional agricultural research institutes plus EIAR typed \"National Agricultural Research Systems - NARS\"; \"Data is for current budget year ( 2018 E.C.)\" (seed-producer directory; Somali and Benishangul-Gumuz not listed). MoE HETRIIL EIAR profile: \"nationwide network of federal research centers\", no count."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "263 PhD graduates from government institutions (MoE, 2015/16)",
+   "note": "Dated, latest usable; 2,806 (2016/17) unconfirmed; flagship AAU 304 (2025); AAU-hosted copy",
+   "source": "https://ecde.aau.edu.et/hub/bitstream/123456789/272/1/MoE%2014%20ESAA%202009%20E.C.%20%282016-2017%29G.C.pdf",
+   "year": 2016,
+   "value": 263,
+   "unit": "PhD graduates, government higher-education institutions (2008 E.C. = 2015/16; non-government rows Masters only)",
+   "basis": "phase2",
+   "quote": "MoE Education Statistics Annual Abstract 2009 E.C. (2016/17), EMIS and ICT Directorate, Yekatit 2010 E.C. (Feb 2018); copy on AAU ECDE hub (re-fetched 3 Dec 2026). Table 11.14 \"Trends in Number of Postgraduate Graduates in Government and Non-government Institutions\", columns 2005 E.C. (2012/13) to 2009 E.C. (2016/17): Government PhD Male 64 67 424 239 2446; Female 70 13 61 24 360; Total 134 80 485 263 2806; Non-Government Masters only; Grand Total 6,487 8,021 12,165 10,468 18,016. Recomputed: 8,588 + 263 + 1,617 = 10,468; 13,670 + 2,806 + 1,540 = 18,016. s.11.4: \"In addition, 15.6% of the total postgraduate graduates are from PhD program, which is around seven times higher than the previous year's number (it was 2.5%).\" Table 11.7 government PhD enrolment: 2,725 (2015/16), 3,369 (2016/17). Rule 7: 2,806 is 10.7x 263, unconfirmed (ESAA 2017/18 unreadable; no second source) and implausible against 3,369 enrolled, so 263 used; 263 vs 485 passes. Note fact: ENA 28 Jun 2025 https://www.ena.et/web/eng/w/eng_6847214 : AAU \"graduation of 6,849 students\"; \"3,334 undergraduates, 2,859 Masters degree recipients, 304 PhD graduates,\" \"and 352 individuals who earned specialty and sub-specialty qualifications\" (sums to 6,849)."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "M-Pesa Ethiopia partners Ethiopian AI platform Gebeya on subscription bundle (2026)",
+   "note": "No amount disclosed; Ethiotel startup programme (2023); GII 2025 university–industry rank 100/139",
+   "source": "https://fr.allafrica.com/stories/202603050780.html",
+   "year": 2026,
+   "value": null,
+   "unit": "corporate partnership / commercial contract (qualitative)",
+   "basis": "phase2",
+   "quote": "AllAfrica (Daba Finance, Abidjan), 5 Mar 2026, \"Ethiopie: Gebeya s'associe à M-Pesa Ethiopia pour lancer l'abonnement aux outils d'IA\" (re-fetched 3 Dec 2026): \"La plateforme éthiopienne d'intelligence artificielle Gebeya s'est associée à M-Pesa Ethiopia\"; \"Le produit, appelé Dala AI Bundle, permet aux Éthiopiens de s'abonner à des outils d'intelligence artificielle\"; \"Les paiements sont effectués par l'intermédiaire de la plateforme M-Pesa.\"; \"M-Pesa Ethiopia a déclaré que le partenariat reflète sa stratégie d'expansion au-delà des paiements\". No amount or terms. Second outlet: ITWeb Africa, 25 Feb 2026 https://itweb.africa/article/m-pesa-gebeya-launch-dala-ai-bundle/Olx4zMkajenv56km : M-PESA Ethiopia and Gebeya launched the Dala AI Bundle, \"a new subscription product\"; Gebeya Inc. \"an artificial intelligence (AI)-powered creator platform\". Note facts: Shega, 7 Feb 2023: Ethio Telecom \"officially launched its Ethiotel Innovation Program\" for tech startups (no terms stated); GII 2025 https://www.wipo.int/edocs/gii-ranking/2025/et.pdf : \"5.2.2 University–industry R&D collaboration† 24.4 100\" (139 economies)."
+  }
+ },
+ "t3": {
+  "102": "Huge market, strong state ambition in AI (EAII, AI UniPod) and space (SSGI), an enacted 2025 Startup Proclamation, strong regional publication output (about 6,728 S&E journal articles in 2023), and growing fintech/e-mobility traction (Dodai, Chapa, Kifiya).",
+  "103": "Very low and dated R&D intensity (~0.27% of GDP, 2017), ~89 researchers per million, very thin VC (US$1M–10M raised in 2025, Big Deal band), low internet penetration (~22%), and heavy Addis Ababa concentration.",
+  "107": "Whether Startup Proclamation directives, the Startup Grant Program and the Fund of Funds are operating; current researcher headcount and R&D data; a 2024 funding total and an itemised 2025 total (Big Deal gives only a US$1M–10M band); B-READY 2026 score; EAII/AI UniPod spin-outs."
+ }
+}

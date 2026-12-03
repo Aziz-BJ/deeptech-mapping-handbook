@@ -1,0 +1,190 @@
+{
+ "slug": "rwanda",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.78% of GDP (2023)",
+   "note": "Up from 0.76% (2019); GII 2025 shows 0.79%",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=15",
+   "year": 2023,
+   "value": 0.78149,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "RWA|2023|0.78149; 2019|0.75853; GII 2025 2.3.2 0.79 (2023) r47"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "133 researchers per million (2023)",
+   "note": "Up from 59 (2019) and 14 (2016)",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2023,
+   "value": 133.11989,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "RWA|2023|133.11989; 2019|58.74162; 2016|13.73163; GII 2025 2.3.1 133.12 (2023) r89"
+  },
+  "7": {
+   "row": 7,
+   "status": "VERIFIED",
+   "finding": "~434 S&E journal articles (2023)",
+   "note": "World Bank fractional count; ~361 in 2022",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/IP.JRN.ARTC.SC?format=json&mrv=15",
+   "year": 2023,
+   "value": 433.51,
+   "unit": "S&E journal articles (fractional count)",
+   "basis": "phase1",
+   "quote": "RWA|2023|433.51; RWA|2022|360.56"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "8 resident patent applications (2024)",
+   "note": "Applications, not grants; 12 in 2023",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": 2024,
+   "value": 8,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "RWA|2024|8; RWA|2023|12"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 31.7% of population (2024)",
+   "note": "Up from 23.8% (2020); ITU via World Bank",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 31.70330048,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "RWA|2024|31.70330048"
+  },
+  "35": {
+   "row": 35,
+   "status": "VERIFIED",
+   "finding": "Manufacturing 8.3% of GDP (2025)",
+   "note": "Down from 8.9% (2021); World Bank WDI",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/NV.IND.MANF.ZS?format=json&mrv=15",
+   "year": 2025,
+   "value": 8.31617557383322,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "RWA|2025|8.31617557383322"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 27.0% of tertiary graduates (2025)",
+   "note": "Share, not headcount; GII 2025: 28.8% (2023)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=RWA&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 26.99834,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "RWA|2025|26.99834"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$25M raised in 2025 (#12 in Africa)",
+   "note": "Africa: The Big Deal, deals ≥$100k",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 25000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "Rwanda (#12, $25m) & Uganda (#13, $22m)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score 0.25 (2025)",
+   "note": "B-READY 2025: regulatory framework 72.5, public services 59.8, operational efficiency 71.5",
+   "source": "https://api.worldbank.org/v2/country/RWA/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": 0.2546363,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "RWA|2025|0.2546363; IC.BRE.P1.RF 2025|72.538761030691; IC.BRE.P2.PS 2025|59.8121314333814; IC.BRE.P3.OE 2025|71.4656923439935"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "38 PhD graduates nationally (2021/22)",
+   "note": "Latest usable; 2022/23 value 127 unconfirmed; UR flagship 49 (2026)",
+   "source": "https://statistics.gov.rw/sites/default/files/documents/2026-01/RWANDA_STATISTICAL_YEARBOOK_2025.pdf",
+   "year": 2022,
+   "value": 38,
+   "unit": "PhD graduates, all higher education institutions (academic year 2021/22)",
+   "basis": "phase2",
+   "quote": "NISR Rwanda Statistical Yearbook 2025, Table 4.46 'Higher education graduates by exit award' (p.59; 'Source: School census, Ministry of Education 2024'), columns 2020/21, 2021/22, 2022/23 (Male Female Total): \"PhD 19 6 25 25 13 38 67 60 127\"; \"Total 12,897 10,458 23,355 13,382 10,754 24,136 14,520 11,654 26,174\" (re-fetched 2 Dec 2026). 2022/23 value 127 is 3.3x the previous point, with no following year and no independent second source (HEC slides, Nov 2025, cite 'MINEDUC & NISR Statistical Yearbooks'), so the previous point is used (protocol rule 7). UR flagship PhDs: 9th graduation, 17 Nov 2023: 'honored 38 students with Doctor of Philosophy (PhD) degrees' and 'awarding of degrees to 127 international students' (MINEDUC); 10th, 25 Oct 2024: '53 students receiving doctorates' (inyarwanda.com); 12th, 23 Oct 2026: '49 earned PhDs', 'PhD graduates increased by 40 per cent, from 35 in 2025 to 49 this year' (New Times, 24 Oct 2026)."
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Diaspora General Directorate in MINAFFET (2008); Rwanda Diaspora Policy 2009",
+   "note": "IOM paired business-idea winners with diaspora professionals (2019–22); remittances 3.4% GDP (2024)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2020/11/CF_Rwanda-v.1.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "EUDiF Rwanda factsheet ('Original research: AFFORD (2020)'; 'Editing & update: EUDiF (2026)'), re-fetched 2 Dec 2026: \"In 2008, the Diaspora Desk was formalised into the Diaspora General Directorate (DGD).\"; \"Rwanda Diaspora Policy 2009. The Rwandan diaspora policy is the guiding framework for the Government of Rwanda\"; \"MINAFFET is responsible for Rwanda's foreign affairs and is the lead ministry for diaspora engagement in Rwanda.\"; IOM project \"Engagement of Rwandan diaspora residing in Europe to support the TVET and health sector 2019-2022\": \"Additionally, it involved pairing winners with qualified diaspora professionals to implement business ideas in Rwanda.\" Note: World Bank BX.TRF.PWKR.DT.GD.ZS RWA 2024 3.42162469319446 (https://api.worldbank.org/v2/country/RWA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&mrv=15)."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "2 ABAN members: Rwanda Business Angel Network, Innovate Africa Fund (2026)",
+   "note": "Innovate Africa an angel fund; angel investing 'yet to take off' (2024)",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2026,
+   "value": 2,
+   "unit": "ABAN-listed angel networks/funds in Rwanda (member directory)",
+   "basis": "phase2",
+   "quote": "ABAN directory (re-fetched 2 Dec 2026): \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; country filter \"Rwanda 2\"; city filter \"Kigali 2\". ABAN API https://abanangels.org/wp-json/wp/v2/network_directory?network_country=38&per_page=50 : id 516 \"Innovate Africa Fund\" and id 515 \"Rwanda Business Angel Network\", both type network_directory, network_country-rwanda, network_city-kigali, no description, no network-type field. Innovate Africa: \"an angel investment fund dedicated to supporting early-stage founders\", $2.5 million initial rollout (Techpoint Africa, 10 Jul 2024, https://techpoint.africa/2024/07/10/innovate-africa-launches-angel-fund-startups/). Note: \"Angel investing in countries like Rwanda is yet to take off.\"; \"Business Angels Rwanda (BAR), a network of angel investors in Rwanda, has invested once in 2020\" (The New Times, 26 Jun 2024, https://www.newtimes.co.rw/article/17952/news/business/can-angel-investing-fix-african-startup-funding-woes/amp)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Checker's checks (2 Dec 2026): (3) EN search for Rwandan/Kigali-based startup acquisitions 2025-2026 on TechCabal/Disrupt Africa: no Rwandan target; TechCabal '60 major M&A deals in Africa's tech ecosystem in 2025' (https://techcabal.com/?p=177643), 15 deals rendered, none Rwandan, no mention of Rwanda or Kigali. (4) StartupBlink Rwanda (https://www.startupblink.com/startup-ecosystem/rwanda): no exits, acquisitions or IPOs; successes CarIsoko, Zipline, Awesomity Lab, IsokoNow, Yapili, none acquired. Researcher checks (1) StartupList acquisitions/Rwanda and (2) AVCA 2025: no Rwandan exit. Off-target: Ignite Power-ENGIE Energy Access (New Times, 21 Mar 2025): seller ENGIE, 'a French energy company'; 'subject to regulatory approval', approvals 'being completed in different countries including Rwanda' - corporate divestment, not a startup exit."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "BK Urumuri accelerator (8th edition): 25 women entrepreneurs, 0% BK loans (2024)",
+   "note": "With Inkomoko; MTN Level Up incubation (2023); GII UI-collaboration rank 50",
+   "source": "https://www.newtimes.co.rw/article/15214/news/featured/bk-foundation-inkomoko-empower-women-entrepreneurs-in-8th-edition-of-bk-urumuri-initiative/amp",
+   "year": 2024,
+   "value": 25,
+   "unit": "women entrepreneurs in cohort (Bank of Kigali Foundation accelerator, 8th edition)",
+   "basis": "phase2",
+   "quote": "The New Times, 'Tuesday, March 12, 2024' (dateline 8 Mar 2024), re-fetched 2 Dec 2026: \"8th edition of the BK Urumuri Initiative\"; a \"six-month business accelerator programme\" run by Inkomoko for BK Foundation (training, one-on-one coaching, investment readiness); to \"support 25 visionary women entrepreneurs in Rwanda\"; \"interest-free loan (0%) from the Bank of Kigali\"; applicants must be \"innovative and aim to solve a pressing issue in society.\" Note: MTN Rwanda, dated \"29/11/23\" (https://www.mtn.co.rw/?p=54707): \"MTN Rwanda in partnership with Inkomoko announced the six finalists to undergo incubation\"; \"six finalists who will undergo a three-month incubation period\"; annual \"Level Up Your Biz\" initiative. GII 2025 (https://www.wipo.int/edocs/gii-ranking/2025/rw.pdf): \"5.2.2 University–industry R&D collaboration† 41.4 50\"."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Westerwelle Startup Haus Kigali RISE: 48 mentors trained, 19 Rwandan (2025)",
+   "note": "Programme mentoring; no standing mentor network; Startup Grind Kigali 688 members",
+   "source": "https://westerwelle-foundation.com/de/wp-content/uploads/sites/2/2025/06/RISE-Playbook.pdf",
+   "year": 2025,
+   "value": 48,
+   "unit": "mentors trained (19 from Rwanda), RISE Program",
+   "basis": "phase2",
+   "quote": "RISE Playbook (2025), re-fetched 2 Dec 2026: \"The RISE Program—which stands for Readiness, Innovation, Sustainability, and Evaluation—is an initiative by the Westerwelle Startup Haus Kigali (WSHK), supported by the Rwanda Information Society Authority (RISA).\"; \"In the scope of RISE, we launched an open call for mentors in Rwanda and across East Africa.\"; \"All selected mentors joined a six-week online course by The Human Edge on mentoring mindset, active listening, feedback, and relationship-building.\"; \"In total, 48 mentors were trained, including 19 from Rwanda.\"; \"we now collaborate with 10 of them in the EP Catalyst Cohort\" (WSHK's new accelerator for founders). Note: Startup Grind Kigali (https://www.startupgrind.com/kigali/): \"688 members\", no mentor programme named; Endeavor local offices: Africa \"Kenya, Morocco, Nigeria, South Africa, and Tunisia\" (no Rwanda)."
+  }
+ },
+ "t3": {
+  "101": "Among Africa's most deliberately built ecosystems, with strong state leadership, R&D at 0.78% of GDP (2023), top graduate institutions (CMU-Africa, AIMS) and anchors such as Zipline and Ampersand. Scale is still small: about 133 researchers per million, 8 resident patent applications (2024; 11 in total), GII 2025 rank 104th and StartupBlink 2026 rank #100.",
+  "103": "Small domestic market; thin local capital (about US$25M raised in 2025, 12th in Africa per Big Deal); a small AI talent pool and limited local GPU/HPC capacity; reliance on DFIs and foreign institutions; Startup Act still only proposed; research commercialisation just starting.",
+  "107": "Track KIC build-out and tenants; follow the Startup Act; map UR, ACEIoT and CMU-Africa spin-offs and patents (RDB: 35 filings in 2025); quantify Rwanda Innovation Fund and Hanga deal flow; confirm recent PhD output (38 national graduates in 2021/22; NISR's 127 for 2022/23 is unconfirmed); measure gender balance and talent retention."
+ }
+}

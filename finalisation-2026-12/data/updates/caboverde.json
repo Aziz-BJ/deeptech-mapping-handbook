@@ -1,0 +1,69 @@
+{
+ "slug": "caboverde",
+ "rows": {
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "125 researchers per million (2014)",
+   "note": "Latest available; 49 in 2011; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/CPV/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2014,
+   "value": 124.92558,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "CPV|2014|124.92558; 2011|48.91143; UIS 2016+: none; GII 2025 2.3.1 n/a"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 16.1% of tertiary graduates (2018)",
+   "note": "Share, not headcount; matches GII 2025 (16.1%, 2018)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=CPV&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2018,
+   "value": 16.12676,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "CPV|2018|16.12676"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score 0.01 (2025)",
+   "note": "B-READY 2025: regulatory framework 63.7, public services 34.5, operational efficiency 56.6",
+   "source": "https://api.worldbank.org/v2/country/CPV/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": 0.0080803,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "CPV|2025|0.0080803; IC.BRE.P1.RF 2025|63.7101899450858; IC.BRE.P2.PS 2025|34.5439321789322; IC.BRE.P3.OE 2025|56.5516311132933"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "11 doctoral graduates nationally (2021/22)",
+   "note": "Latest available; all fields; doctoral cycles listed only in non-STEM areas",
+   "source": "https://esct.cplp.org/media/5ojlpoqe/estudo-final-ares_cplp-24-10-2024-1.pdf",
+   "year": 2022,
+   "value": 11,
+   "unit": "doctoral graduates (diplomados, Doutoramento), all HEIs, academic year 2021-22",
+   "basis": "phase2",
+   "quote": "CPLP final study (executing entity ARES Cabo Verde; file dated 24-10-2024), section C. Cabo-Verde, Tabela 47 \"Número de diplomados\" (pp.93–94), 2021/22 column: \"1. Total nacional … 1.146\"; Licenciaturas 1.037; Mestrados 80; Mestrados Integrados 18; \"Doutoramento S/I S/I S/I S/I S/I S/I S/I S/I S/I S/I 11\"; \"Fonte: Dados recolhidos pelo ponto focal de Cabo Verde.\" Check: 1,037 + 80 + 18 + 11 = 1,146. Tabela 44: doctoral cycles only in Ciências Sociais, Jornalismo e Informação (2), Gestão, Administração e Direito (2), Serviços (2); all other areas 0. Tabela 46: 36 doctoral students enrolled (2021/22)."
+  }
+ },
+ "t3": {
+  "103": "R&D is minimal: GERD last measured at 0.07% of GDP (2011), c. 125 researchers per million (2014), about 18 indexed articles and 1-2 resident patents a year, and 11 doctoral graduates nationally (2021/22, all fields). Emigration pressure is strong (64.6% of youth intend to leave) and private VC is negligible, with no exits.",
+  "105": "State- and donor-led: Cabo Verde Digital grants (c. 100 startups), Pró-Capital and the AfDB-financed €24M Fundo Morabeza, with TechPark CV (AfDB c. €31.6M plus €14M) and the ZEET 2.5% corporate tax regime as infrastructure. Private capital is thin (no 2025 deal of US$100k or more per Big Deal; Dealroom $0 VC)."
+ }
+}

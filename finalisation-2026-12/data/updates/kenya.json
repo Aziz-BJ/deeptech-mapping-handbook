@@ -1,0 +1,188 @@
+{
+ "slug": "kenya",
+ "rows": {
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 20.1% of tertiary graduates (2024)",
+   "note": "CUE count: 26,669 STEM graduates (2024)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=KEN&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2024,
+   "value": 20.1082967,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "KEN|2024|20.1082967"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "852 PhD graduates in 2025, down from 1,022 in 2024",
+   "note": "16.6% fall; CUE data via Business Daily",
+   "source": "https://www.businessdailyafrica.com/bd/corporate/education/funding-crunch-cuts-phd-graduates-17pc-5629552",
+   "year": 2025,
+   "value": 852,
+   "unit": "PhD graduates (count)",
+   "basis": "phase1",
+   "quote": "PhD graduates fell to 852 down from 1,022 in 2024"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$984M raised in 2025 (75 ventures raised ≥$100k)",
+   "note": "Africa: The Big Deal via Capital FM; 60% debt; Partech US$1.04B",
+   "source": "https://www.capitalfm.co.ke/business/2026/01/kenyan-startups-raise-sh126bn-in-2025-outpace-egypt-and-nigeria/",
+   "year": 2025,
+   "value": 984000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "Kenyan startups raised Sh126 billion ($984 million) in 2025; Data compiled by Africa: The Big Deal"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.37 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/KEN/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.3732571,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "KEN|2025|-0.3732571; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "46 research institutions registered with NACOSTI (2025)",
+   "note": "Partial register: incl. 4 hospitals, no universities; 23 by 2022",
+   "source": "https://www.nacosti.go.ke/registration-of-research-institutions-in-kenya/",
+   "year": 2025,
+   "value": 46,
+   "unit": "research institutions registered by NACOSTI (STI Act 2013)",
+   "basis": "phase2",
+   "quote": "\"NACOSTI has registered forty six (46) research institutions in Kenya.\" Linked list (Registered Research Institutions.pdf): 46 numbered rows, registration years 2016-2025, last row \"46 Sabatia Eye Hospital 2025 Vihiga\". NACOSTI Strategic Plan 2023-2027, Table 6 Key Achievements (2018-2022 plan): \"Increased number of Research institutions registered to 23. Six (6) others were recommended.\""
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "AI Strategy: huge shortage of advanced-level AI experts (2025)",
+   "note": "Strategy's own assessment; interviewees cite 40,000+ people AI-trained",
+   "source": "https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Kenya AI Strategy 2025-2030 (March 2025), s.3.8 Table 3.5 'AI skills gap': \"Kenya faces a huge shortage of advanced-level AI experts with the skills to design and train contextually relevant AI models.\" s.3.6.1 Key Informant Interviews (p.45): \"Over 40,000 people have received AI training, entrenching Kenya as a hub of youthful talent\""
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "Enactus Kenya: 22 active teams, 665 students (2026)",
+   "note": "GDG on Campus chapters at 17+ universities; IndabaX Kenya listed",
+   "source": "https://enactus.org/network/",
+   "year": 2026,
+   "value": 22,
+   "unit": "active Enactus teams (Enactus network page)",
+   "basis": "phase2",
+   "quote": "Enactus network, Kenya: \"Founded: 2003\" / \"Active Teams: 22\" / \"Students: 665\" (undated page, fetched 1 Dec 2026). \"GDG on Campus Kenyatta University - Nairobi, Kenya\" / \"1171 Group members\" (last event 5 Nov 2026); 18 Kenyan GDG on Campus chapter pages across two searches. deeplearningindaba.com/2026/indabax: Kenya under \"IndabaX Participating Countries\"."
+  },
+  "24": {
+   "row": 24,
+   "status": "VERIFIED",
+   "finding": "develoPPP Ventures: €100k non-dilutive funding, Kenya cohort 11 (2026)",
+   "note": "KeNIA Presidential awards up to KSh 5M (2024–25); NRF in SGCI",
+   "source": "https://vc4a.com/blog/2026/05/19/developpp-ventures-launches-cohort-11-in-kenya/",
+   "year": 2026,
+   "value": 100000,
+   "unit": "EUR non-dilutive funding per startup (develoPPP Ventures)",
+   "basis": "phase2",
+   "quote": "VC4A, May 19, 2026: \"develoPPP Ventures launches Cohort 11: EUR 100K non-dilutive funding opportunity for high-impact Kenyan startups\"; \"open from May 15 to June 30, 2026\"; BMZ-funded, implemented by DEG Impulse and GIZ. pia.kenia.go.ke (PIA 2024-2025): \"Cash Award of (Kes 5,000,000)\". SGCI: \"National Research Fund (Kenya)\" listed; \"The initiative comprises 20 public science funding agencies\"."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Corporate VC limited to a handful: Safaricom Spark Fund, Chandaria Capital (2025)",
+   "note": "Spark Fund II US$6M (2020); 'little was heard of it' (2024)",
+   "source": "https://allafrica.com/stories/202509250039.html",
+   "year": 2025,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "AllAfrica, 24 Sep 2025, on the 'State of Play in Kenya' CVC report (ViKtoria Ventures, UK-Kenya Tech Hub): \"In Kenya, activity remains limited to a handful of players such as Safaricom's Spark Fund and Chandaria Capital.\" Disrupt Africa 1 Sep 2020: \"Kenyan MNO Safaricom launches 2nd edition of Spark Venture Fund, ups size to $6m\". Disrupt Africa 19 Jan 2024 on the 2020 fund: \"little was heard of it thereafter\"."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "~1,742 tracked startups (StartupList Africa, 2026)",
+   "note": "All sectors; 31 AI startups (TechCabal Insights, 2025)",
+   "source": "https://www.startuplist.africa/countries/kenya",
+   "year": 2026,
+   "value": 1742,
+   "unit": "tracked startups (StartupList Africa, all tech sectors)",
+   "basis": "phase2",
+   "quote": "\"StartupList Africa tracks 1,742 Kenyan startups, which have raised $9.8B across 1,339 rounds.\" (\"updated 1 Dec 2026\"; no sector counts). TechCabal Insights, 1 Apr 2026, \"Africa's AI Builders: 207 Startups and One Continent's Bet\": Kenya 31 AI startups (2025), up 15 since 2022; chart source \"Okolo, C.T. (2022). AI Startups in Africa. Harvard Dataverse.\""
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Safaricom, M-PESA Africa, Sumitomo Spark Accelerator: 3-month programme (2024)",
+   "note": "iHub-run; GII university–industry collaboration 83rd; Microsoft closing part of Nairobi ADC",
+   "source": "https://old.disruptafrica.com/2024/01/19/safaricom-m-pesa-sumitomo-launch-spark-accelerator-for-kenyan-startups/",
+   "year": 2024,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Disrupt Africa, 19 Jan 2024, \"Safaricom, M-Pesa, Sumitomo launch Spark Accelerator for Kenyan startups\": \"three-month accelerator programme\", \"a blend of training, mentorship, funding and go-to-market support\"; iHub \"will be the implementing partner of the Spark Accelerator\". GII 2025 ke.pdf: \"5.2.2 University–industry R&D collaboration† 29.5 83\". AllAfrica 13 Oct 2026: \"Microsoft plans to close part of its Africa Development Centre (ADC) in Nairobi\"."
+  },
+  "45": {
+   "row": 45,
+   "status": "VERIFIED",
+   "finding": "Technopolis Development Authority–AWS agreement: hybrid cloud, skills, startup centre (Aug 2026)",
+   "note": "Konza cloud PPP in preparation (Oct 2026); Microsoft–G42 US$1B status disputed",
+   "source": "https://www.standardmedia.co.ke/business/article/2001555288/konza-amazon-partner-to-drive-kenyas-digital-transformation",
+   "year": 2026,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "The Standard, Aug. 13, 2026, \"Konza, Amazon Partner to drive Kenya's digital transformation\": the Technopolis Development Authority and AWS formalised a \"Collaboration Agreement\" at Konza Technopolis (AWS Outpost, skills, Startup and Innovation Centre of Excellence with \"cloud credits\"). ITWeb Africa 18 Aug 2026, \"AWS, Konza team up on hybrid cloud infrastructure\" (\"collaboration agreement\"). TechAfrica News 23 Oct 2026: \"Konza Cloud Expansion and Smart City Facilities Project\" prepared \"under Kenya's public-private partnership (PPP) framework\". Citizen Digital 23 May 2026: \"Kenya's $1B Microsoft data centre project in limbo over power concerns\"; envoy: \"His point has not been that the project was suspended\"."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Robots used by under 3.4% of firms, big data 1.8% (2020)",
+   "note": "WB FAT survey, latest available; cloud 47.3%; M2M subscriptions 2.22M (2026)",
+   "source": "https://documents1.worldbank.org/curated/en/099240206302210426/pdf/P1707640534c2f0e90b5530dfa1c38ba5b8.pdf",
+   "year": 2020,
+   "value": 3.4,
+   "unit": "% of firms using robots (upper bound, FAT survey 2020)",
+   "basis": "phase2",
+   "quote": "World Bank, \"Firm-level Adoption of Technologies in Kenya\" (5 Apr 2022), p.6: \"Cloud computing is the most adopted technology, with 47.3%.\" \"In contrast, less than 3.4% make use of robots, and only 1.8% use big data analytic.\" Microdata catalog 8231: \"The Firm Adoption of Technology (FAT) Survey, 2020\" (Kenya, collected 2020). CA Sector Statistics Q4 2025/26 p.3: \"Machine-to-Machine (M2M) subscriptions increased by 24.1 per cent to 2.22 million as at the end of review period\" (30 Jun 2026)."
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "Kenya Space Agency hosts ABIL: Earth-observation start-up support, Explore and Invest (2026)",
+   "note": "EU-funded (AESPP); launched Mar 2026; Villgro medtech immersion (2025)",
+   "source": "https://abil.ksa.go.ke/",
+   "year": 2026,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "abil.ksa.go.ke: \"supports the development of space-based innovation and entrepreneurship by helping start-ups, SMEs, companies\"; \"ABIL focuses on Earth Observation applications\"; \"Explore focuses on early-stage research, experimentation, and feasibility assessment.\"; \"Invest focuses on business development and commercial readiness.\"; \"The cut-off date for submissions for the 2026 evaluation round has been extended to 23 September 2026\"; \"AESPP is funded by the European Commission through DG INTPA\". ksa.go.ke/abil-open-call.html: KSA \"has been selected under the Africa-EU Space Partnership Program AESPP to host the 'African Business Innovation Lab' (ABIL) in Kenya\". Space in Africa 11 Mar 2026: launch on 9 Mar 2026."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Endeavor Kenya lists 46 mentors: CEOs, investors, academics (2026)",
+   "note": "Page calls list a snapshot (lower bound); Startup Grind Nairobi 3,883 members",
+   "source": "https://kenya.endeavor.org/community/mentors/",
+   "year": 2026,
+   "value": 46,
+   "unit": "mentors listed (Endeavor Kenya mentors page; snapshot, lower bound)",
+   "basis": "phase2",
+   "quote": "\"Mentors - Endeavor Kenya\"; \"Our mentors are world-class CEOs, business leaders, investors, academics, and entrepreneurs\"; \"See a snapshot of Endeavor Kenya mentors below.\"; 46 named mentors (Kitili Mbathi ... Timothy Thairu); © 2026. startupgrind.com/nairobi: \"3883 members\"."
+  }
+ },
+ "t3": {
+  "101": "Emerging, capital-rich but research-thin. Kenya led Africa in startup capital in 2025 (about US$984M, 60% debt, per Big Deal; Partech counts US$1.04B) and ranks 2nd in Africa on StartupBlink 2026 (61st globally), but sits 102nd of 139 on the Global Innovation Index 2025, with outputs (85th) ahead of inputs (116th)."
+ }
+}

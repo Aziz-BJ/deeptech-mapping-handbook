@@ -1,0 +1,117 @@
+{
+ "slug": "zambia",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.28% of GDP (2008)",
+   "note": "Latest available; 0.02% in 2005",
+   "source": "https://api.worldbank.org/v2/country/ZMB/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrnev=3",
+   "year": 2008,
+   "value": 0.27819,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "ZMB|2008|0.27819; 2005|0.02493 (>2x across 3-year gap: flagged); UIS 2016+: none; GII 2025 2.3.2 n/a"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 9.2% of tertiary graduates (2024)",
+   "note": "Share, not headcount; 14.3% in 2019-2020",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=ZMB&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2024,
+   "value": 9.22413,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "ZMB|2024|9.22413"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.45 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/ZMB/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.4536446,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "ZMB|2025|-0.4536446; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$0.1M–1M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; minimal deal activity",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 0.1M–1M",
+   "basis": "phase2",
+   "quote": "Map legend '$100k to $1m'; text: 'another 6 saw some minimal deal activity'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "14 agricultural R&D agencies: 7 government, 5 higher education, 2 nonprofit (2014)",
+   "note": "Partial: agriculture only; ASTI/ZARI via UNCTAD 2022; latest available",
+   "source": "https://unctad.org/node/37129",
+   "year": 2014,
+   "value": 14,
+   "unit": "agencies conducting agricultural R&D (ASTI/ZARI; government, higher education, nonprofit)",
+   "basis": "phase2",
+   "quote": "UNCTAD, Science, Technology and Innovation Policy Review of Zambia (2022), s.9.4.2 'Agricultural R&D and food production', 'Figure 15: Agricultural researchers in Zambia', table: 'Agencies (2014)' / 'Governement 7' / 'Higher education 5' / 'Nonprofit 2' / 'Total 14'; 'Source: ASTI and ZARI, 2017'. (7+5+2 = 14.)"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "150 PhD graduates at UNZA's 55th graduation (2026)",
+   "note": "Flagship only; one session; lower bound; all fields",
+   "source": "https://agric.unza.zm/node/7269",
+   "year": 2026,
+   "value": 150,
+   "unit": "PhD graduates (all fields), University of Zambia 55th graduation ceremony (lower bound)",
+   "basis": "phase2",
+   "quote": "'UNZA Holds the 55th Graduation Ceremony' (posted Thu, 06/18/2026): degrees conferred 'upon 6,480 graduands'; 'Class of 2026 Breakdown' / 'Qualification Type' / 'Number of Graduates': 'PhDs 150'; 'Master's Degrees 1,585'; 'Undergraduate Degrees 4,136'. (Table rows sum to 6,478, not the stated 6,480; 150 taken as printed.)"
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Very limited involvement of corporations as clients, distributors or investors (2024)",
+   "note": "UNDP startup map; First Capital Bank fintech pitch: potential US$20k–50k equity (2026)",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2024-08/meet_the_toshikas_-_startup_ecosystem_map_zambia.pdf",
+   "year": 2024,
+   "value": null,
+   "unit": "corporate funding (qualitative)",
+   "basis": "phase2",
+   "quote": "UNDP, Meet the Toshikas – Startup Ecosystem Map Zambia, p.85: 'Lastly there has been very limited involvement of corporations as clients, distributors or investors.'; p.80: 'Lukewarm participation by large local corporations in startup investment.'; p.95: 'Copyright © UNDP 2024 All rights reserved.' Note: BongoHive, 6 Mar 2026: finalists 'pitched their solutions for potential equity investment ranging from $20,000 to $50,000'."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "First Capital Bank fintech pitch day: potential equity, strategic partnerships (2026)",
+   "note": "Barrick Lumwana SME supplier accelerator (2026); Standard Chartered-funded Women in Tech (2025)",
+   "source": "https://bongohive.co.zm/first-capital-bank-fintech-finalists-pitch-innovative-solutions-at-bongohive-pitch-day/",
+   "year": 2026,
+   "value": null,
+   "unit": "corporate innovation programme (qualitative)",
+   "basis": "phase2",
+   "quote": "BongoHive, 'First Capital Bank Fintech Finalists Pitch Innovative Solutions at BongoHive Pitch Day' (March 6, 2026; Lusaka; 'Andre Potgieter, CEO – Zambia'): finalists 'pitched their solutions for potential equity investment ranging from $20,000 to $50,000' and 'the opportunity to explore strategic partnerships with the bank'. Note: Barrick Lumwana 'Business Accelerator Programme' (30 Nov 2026) prepared '150 citizen-owned SMEs' for 'the mining supply chain'; BongoHive: 'Women in Tech Zambia Accelerator' 'Funded by Standard Chartered Futuremakers'; VC4A 'Women in Tech Zambia': 'from 23 June – 9 October 2025'."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "MentorPitch Zambia: 12-week mentoring by angel investors; BongoHive, ZBAN (2024)",
+   "note": "Programme mentoring; no standing mentor network; no Endeavor affiliate",
+   "source": "https://vc4a.com/bongohive/mentorpitch-zambia-cohort-2/",
+   "year": 2024,
+   "value": null,
+   "unit": "programme mentoring (qualitative)",
+   "basis": "phase2",
+   "quote": "VC4A 'MentorPitch Zambia Cohort 2' (organiser BongoHive Innovation & Technology Hub; Sep 4, 2024 – Nov 29; deadline August 16, 2024): 'The programme is being implemented by BongoHive and the Zambia Business Angels Network (ZBAN), and TVC Labs.'; '12 weeks mentoring program for startup founders based on the POEM Framework®'; 'funding from Angel Investors who Mentor them'; 'the Mentors as Angels will decide on which of the startups to fund'; 'Startup operations must be in Zambia.' Endeavor: 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'"
+  }
+ },
+ "t3": {
+  "103": "R&D data are old and thin (GERD 0.28% of GDP and 42 researchers per million, both 2008), with about 367 articles (2023) and 18 resident patents (2024). Startup funding is small and fintech-led (US$0.1M–1M raised in 2025, Big Deal band; UNDP/Briter counted $44M in 2022 and $32M in 2023), with no deep-tech-dedicated investor, and STEM is only 9.2% of tertiary graduates (2024).",
+  "107": "Check whether the Innovation and Inventors Bill and the venture capital fund are enacted and capitalised. Find current R&D data and all-sector research-centre data (only a 2014 count of 14 agricultural R&D agencies exists), and verify deep-tech startups and investors (e.g. Zambia Flying Labs, ZBAN, Inside Capital)."
+ }
+}

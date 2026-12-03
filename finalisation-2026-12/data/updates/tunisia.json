@@ -1,0 +1,114 @@
+{
+ "slug": "tunisia",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.75% of GDP (2019)",
+   "note": "No newer WB/UIS value",
+   "source": "https://api.worldbank.org/v2/country/TUN/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=15",
+   "year": 2019,
+   "value": 0.74658,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "TUN|2019|0.74658; 2018|0.71645; GII 2025 2.3.2 0.75 (2019) r49"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "1,668 researchers per million (2024)",
+   "note": "Down from 1,704 (2022); peak 1,969 (2016)",
+   "source": "https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2024,
+   "value": 1667.61164,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "TUN|2024|1667.61164; 2022|1703.91532; 2016|1969.10018; GII 2025 2.3.1 1,703.9 (2022)"
+  },
+  "7": {
+   "row": 7,
+   "status": "VERIFIED",
+   "finding": "5,493 scientific and technical journal articles (2023, annual)",
+   "note": "World Bank/NSF fractional count; SCImago 157,648 is cumulative, not annual",
+   "source": "https://api.worldbank.org/v2/country/TUN/indicator/IP.JRN.ARTC.SC?format=json&mrv=15",
+   "year": 2023,
+   "value": 5492.92,
+   "unit": "S&E journal articles (fractional count)",
+   "basis": "phase1",
+   "quote": "TUN|2023|5492.92; TUN|2022|5501.68"
+  },
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "225 resident patent applications (2024); 156 in 2023, 200 in 2022",
+   "note": "Filings, not grants; small noisy series (-22% 2023, +44% 2024)",
+   "source": "https://api.worldbank.org/v2/country/TUN/indicator/IP.PAT.RESD?format=json&mrv=15",
+   "year": 2024,
+   "value": 225,
+   "unit": "resident patent applications",
+   "basis": "phase1",
+   "quote": "TUN|2024|225; TUN|2023|156; TUN|2022|200"
+  },
+  "35": {
+   "row": 35,
+   "status": "VERIFIED",
+   "finding": "Manufacturing 14.8% of GDP (2024)",
+   "note": "Up from 13.7% (2020); World Bank WDI",
+   "source": "https://api.worldbank.org/v2/country/TUN/indicator/NV.IND.MANF.ZS?format=json&mrv=15",
+   "year": 2024,
+   "value": 14.7948868494485,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "TUN|2024|14.7948868494485"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 40.7% of tertiary graduates (2025)",
+   "note": "Share, not headcount; GII 2025: 37.9% (2023), rank 2",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=TUN&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2025,
+   "value": 40.68721,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "TUN|2025|40.68721"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "1,501 doctoral graduates (2024-25)",
+   "note": "MESRS; excludes 1,397 medicine/pharmacy doctorates; 47 more in co-tutelle",
+   "source": "https://africanmanager.com/le-ministere-de-lenseignement-superieur-et-de-la-recherche-scientifique-publie-les-indicateurs-de-lannee-universitaire-2024-2025/",
+   "year": 2025,
+   "value": 1501,
+   "unit": "doctoral graduates (count)",
+   "basis": "phase1",
+   "quote": "1 501 en doctorat ... et 47 en doctorat"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$37M raised in 2025 (#9 in Africa)",
+   "note": "Africa: The Big Deal; Partech US$42M (8th)",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 37000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "Morocco (#7, $58m) & Tunisia (#9, $37m)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.52 (2025)",
+   "note": "B-READY 2025: regulatory framework 62.6, public services 43.0, operational efficiency 52.5",
+   "source": "https://api.worldbank.org/v2/country/TUN/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.5249698,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "TUN|2025|-0.5249698; IC.BRE.P1.RF 2025|62.5640740152202; IC.BRE.P2.PS 2025|43.0184738255572; IC.BRE.P3.OE 2025|52.4551869291952"
+  }
+ },
+ "t3": {}
+}

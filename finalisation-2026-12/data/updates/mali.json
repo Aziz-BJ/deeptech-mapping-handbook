@@ -1,0 +1,141 @@
+{
+ "slug": "mali",
+ "rows": {
+  "11": {
+   "row": 11,
+   "status": "VERIFIED",
+   "finding": "12 resident patent applications via OAPI (2025)",
+   "note": "WIPO profile; residents file via OAPI; up 300% on 2024",
+   "source": "https://www.wipo.int/edocs/statistics-country-profile/en/ml.pdf",
+   "year": 2025,
+   "value": 12,
+   "unit": "resident patent applications (via OAPI)",
+   "basis": "phase1",
+   "quote": "Edition 2025 (11/2026): 'Resident applications 12 ↑300%' (lead decision: counts under 50 exempt from rule 7)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$18M raised in 2025 (#14 in Africa)",
+   "note": "Africa: The Big Deal, deals ≥$100k",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 18000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "Togo (#10, $31m), CIV (#11, $28m) & Mali (#14, $18m)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.81 (2025)",
+   "note": "B-READY 2025: regulatory framework 66.0, public services 35.4, operational efficiency 47.5",
+   "source": "https://api.worldbank.org/v2/country/MLI/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.8082627,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "MLI|2025|-0.8082627; IC.BRE.P1.RF 2025|65.9917123740375; IC.BRE.P2.PS 2025|35.4009113957031; IC.BRE.P3.OE 2025|47.5134878847566"
+  },
+  "13": {
+   "row": 13,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: UIS STEM share empty for all years",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=MLI&indicatorMetadata=false&version=20261110-392b682a",
+   "year": null,
+   "value": null,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase2",
+   "quote": "UIS API (release 20261110-392b682a), re-fetched 2 Dec 2026: {\"hints\":[],\"records\":[],\"indicatorMetadata\":[]} (0 records); control GHA same release: 10 records, 2024 = 18.71125. GII 2025 ml.pdf re-fetched: '2.2.2 Graduates in science and engineering, % n/a n/a'. Not a STEM figure, so kept out of the note: GDN 'Doing Research au Mali' (2026) p.34, citing DGESRS (2023): '39785 étudiants diplômés' (2018-19 to 2021-22); 'les domaines des sciences sociales dans le sens de cette étude constituent 67,87 %' (social sciences per GDN include economics, law, management, education, linguistics etc.; the remainder mixes STEM, health and agriculture)."
+  },
+  "14": {
+   "row": 14,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No PhD-graduate count found. USTTB council article (Bamako, 30 Jan 2026) re-fetched: '433 thèses soutenues' (activity report 2024-2025), no split by degree type, faculty or doctoral school. Bibliosante FMOS 'Thèses d'exercice de médecine générale' filtered to 2025: 'Voici les éléments 1-10 de 389', so MD exercise theses dominate the 433; USTTB doctoral school 'Thèses de sciences' collection holds 1 item (2020). USTTB WP search 'doctorale': []. FR searches (Malian doctoral-defence counts; national HE yearbook): one OHADA single-defence notice (Bamako, 11 Apr 2026) and other countries' yearbooks only. GDN 2026 country report: no doctoral-graduate or theses-defended counts."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Mali Angels (MABAN), Bamako (2025)",
+   "note": "Launched 2019 (Suguba, REAO-Mali); activity undocumented beyond a 2020 cohort call",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 1,
+   "unit": "angel networks (ABAN member directory)",
+   "basis": "phase2",
+   "quote": "ABAN directory re-fetched: 'ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.'; filters 'Mali 1', 'Bamako 1'. ABAN REST API https://abanangels.org/wp-json/wp/v2/network_directory?search=mali&per_page=50 : id 561 'Mali Angels', date 2025-07-11, country mali, city bamako. Disrupt Africa (9 May 2019): 'the Mali Business Angel Network (MABAN) will receive technical assistance from the World Bank'; 'Founded by Suguba'; with REAO-Mali; 'Mali Angels will focus 100 per cent on turning local promising startups into \"Made in Mali\" national champions' (Suguba co-founder), so MABAN and Mali Angels are one network. VC4A https://vc4a.com/mali-angels : 'a network of private investors created by the Business Networks in West Africa (REAO)'; programme 'Première Cohorte Mali Angels' (Past Program, Jul 31, 2020); no members or investments listed."
+  },
+  "24": {
+   "row": 24,
+   "status": "VERIFIED",
+   "finding": "FCRIT competitive research fund; first edition funded 47 projects (2017)",
+   "note": "Latest available; fund presented Jan 2026; UNDP UniPod prizes 6M FCFA (2024)",
+   "source": "https://www.gdn.int/sites/default/files/Doing%20Research%20in%20Mali%20-%20Country%20Report%20%28French%29.pdf",
+   "year": 2017,
+   "value": 47,
+   "unit": "research projects funded (FCRIT first edition)",
+   "basis": "phase2",
+   "quote": "GDN 'Doing Research au Mali' (Global Development Network, 2026) p.34: 'Pour la première édition en 2017, sur 47 projets sélectionnés et financés par le FCRIT, seulement cinq relevaient du domaine des sciences sociales'; 'accessoirement via de faibles dotations annuelles de l'Etat (44,7%)'; p.18 'Fonds compétitif pour la recherche et l'innovation technologique'. CAMES Journal n°2 (2 Feb 2026) https://www.lecames.org/wp-content/uploads/2026/02/Journal-2.pdf : 'Le 22 janvier 2026, une table ronde sur le financement de la Recherche scientifique s'est tenue'; '(i) du Fonds Compétitif pour la Recherche et l'Innovation Technologique (FCRTI) du Mali'. UNDP Mali (4 Nov 2024) https://www.undp.org/fr/node/491746 : 'Le PNUD Récompense l'Innovation Énergétique au Mali : 6 Millions de FCFA pour Chaque Lauréat' (first UNIPOD Mali renewable-energy innovation challenge, 29 Oct 2024)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No exit of a Mali-based startup found. Big Deal 2025ir2 re-fetched: Mali only as 'Mali (#14, $18m)'; no exits section. Condia 'Top 10 acquisitions in 2025' (15 Dec 2025): no Mali. TechCabal 'The 60 major M&A deals in Africa's tech ecosystem in 2025' (techcabal.com/?p=177643): no Mali in the 15 visible deals (rest paywalled). EN search (Malian startup acquired): only Sama Money's purchase of microfinance institution PAMF (Malian fintech as buyer; off-target, ruling 13). Partech 2025 excludes M&A. No page states zero exits for Mali, so not ABSENT."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Orange Mali innovation centre (ODC): Orange Fab accelerator, FabLab, Orange Ventures (2021)",
+   "note": "Latest available; opened July 2021 with GIZ; GII university–industry rank 87 (2025)",
+   "source": "https://www.developingtelecoms.com/telecom-business/humanitarian-communications/11588-latest-orange-digital-centre-opens-in-mali.html",
+   "year": 2021,
+   "value": null,
+   "unit": "qualitative (corporate innovation centre)",
+   "basis": "phase2",
+   "quote": "Developing Telecoms, 'Latest Orange Digital Centre opens in Mali', 27 July 2021: 'Orange and Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH have inaugurated' 'a new Orange Digital Centre in Bamako.'; 'brings together the four strategic programmes of the Orange group: a coding school (Orange Digital Kalanso)'; 'a FabLab Solidaire (one of the Orange Foundation's digital manufacturing workshops); an Orange Fab start-up accelerator;' 'and Orange Ventures Africa (the Orange Group investment fund).' GII 2025 ml.pdf: '5.2.2 University–industry R&D collaboration† 29.2 87'. No later Mali-specific ODC/Orange Fab activity found (OSVP 2026 release names no countries)."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Malian firms lag in adopting new technologies (World Bank, 2023)",
+   "note": "DE4A diagnostic; GII 2025 high-tech imports 7.5% of trade (rank 82)",
+   "source": "https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Mali-Country-Diagnostic.pdf",
+   "year": 2023,
+   "value": null,
+   "unit": "qualitative (industry demand)",
+   "basis": "phase2",
+   "quote": "World Bank Group, Digital Economy for Mali Country Diagnostic Report ('© 2023 The World Bank Group'). s.4.2.5 p.106: 'Malian firms lag in adopting new technologies as part of their business processes'; p.105: 'Adoption of digital technologies among businesses remains comparatively low'; 'the average growth rate of adopting new technologies by businesses in Mali decreased by 0.41 percent between 2013 and 2016'; p.15: 'primarily in traditional sectors where digital uptake is in its infancy'. GII 2025 ml.pdf: '5.3.2 High-tech imports, % total trade 7.5 82'."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Orange Corners Mali: each of 21 entrepreneurs paired with a mentor (2024)",
+   "note": "Programme mentoring; no standing mentor network; cohort 4 called Nov 2025",
+   "source": "https://www.orangecorners.com/country/mali/",
+   "year": 2024,
+   "value": 21,
+   "unit": "entrepreneurs per cohort, each paired with a mentor",
+   "basis": "phase2",
+   "quote": "Orange Corners Mali page re-fetched: entrepreneurs join a 'programme de mentorat' and each is 'associé à un mentor'; 'Le mentor est un expert en entrepreneuriat'; 'Les 42 demi-finalistes seront invités à participer au comité de sélection final.'; '21 entrepreneurs seront sélectionnés pour participer au programme d'accélération'; 'financé par l'Ambassade des Pays Bas au Mali'; 'exécuté par Donilab'; 'Vous pouvez postuler du 02 février au 24 Février 2024'; 'Le programme débutera en Avril 2024'; 'Le programme dure 06 mois'. Cohort 4 call (fundsforngos, 28 Nov 2025; deadline 4 Dec 2025): 'will select 21 entrepreneurs, with seven participants from each target region'; 'connects participants to a broader network of mentors, investors, and peers'. Endeavor offices: Kenya, Morocco, Nigeria, South Africa, Tunisia (no Mali)."
+  }
+ },
+ "t3": {
+  "103": "There is no AI strategy, the 2024–2028 digital economy policy is still being drafted and the 2019 Startup Act shows no sign of enactment. Capital is very thin: about US$18M raised in 2025 (Big Deal, 14th in Africa), no local deeptech investors found, and tertiary enrolment is only 4.6%.",
+  "107": "Confirm CIAR-Mali's compute, staffing and budget; the status of the Startup Act and digital economy policy; S&E and PhD graduate numbers (no UIS STEM series and no PhD count found in Dec 2026); current FCRIT grant volumes (47 projects funded in its 2017 first edition); whether Mali Angels, the one ABAN-listed angel network, is active; and any Mali-based deeptech investors or exits (none found)."
+ }
+}

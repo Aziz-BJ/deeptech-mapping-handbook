@@ -1,0 +1,142 @@
+{
+ "slug": "zimbabwe",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: GB.XPD.RSDV.GD.ZS empty for all years; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/ZWE/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no ZWE record (control returned data); GII 2025: 2.3.2 n/a"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "95 researchers per million (2012)",
+   "note": "Latest available; GII 2025 n/a",
+   "source": "https://api.worldbank.org/v2/country/ZWE/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2012,
+   "value": 95.1253,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "ZWE|2012|95.1253; UIS 2016+: none; GII 2025 2.3.1 n/a"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 23.8% of tertiary graduates (2024)",
+   "note": "Share; 2018 value 10.0% looks anomalous; GII 30.2% (2015)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=ZWE&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2024,
+   "value": 23.79207028,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "ZWE|2024|23.79207028"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.28 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/ZWE/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.2751403,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "ZWE|2025|-1.2751403; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "US$1M–10M raised in 2025 (Big Deal band)",
+   "note": "Big Deal 2025 map band; amount not itemised",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": null,
+   "unit": "US$ band 1M–10M",
+   "basis": "phase2",
+   "quote": "Map legend '$1m to $10m'; text: 'An additional 8 markets attracted between $1m and $10m in funding'"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "19 agricultural R&D agencies: 6 government, 9 higher education, 4 nonprofit (2016)",
+   "note": "Partial: agriculture only; private firms excluded; ASTI 2019; latest available",
+   "source": "https://www.asti.cgiar.org/sites/default/files/pdf/Zimbabwe-Factsheet-2019.pdf",
+   "year": 2016,
+   "value": 19,
+   "unit": "agencies conducting agricultural R&D (ASTI)",
+   "basis": "phase2",
+   "quote": "ASTI/IFPRI 'Agricultural R&D Indicators Factsheet Update | April 2019', ZIMBABWE (re-fetched 2 Dec 2026): \"19 AGENCIES, 2016 Government 6 Higher education 9 Nonprofit 4\"; \"Notes: Data in the table above are for 2016.\"; \"Research conducted by the private for-profit sector is excluded from this factsheet due to lack of available data.\"; DR&SS 75 FTEs in 2016. Earlier point: ASTI factsheet June 2014 \"Sixteen agencies conduct agricultural R&D in Zimbabwe\" (2011 data). No newer ASTI round found (search 2 Dec 2026). No all-sector national count (RCZ National Research Database unreadable)."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "28 PhD graduates in STEM, health, agriculture, law; 12 state universities (2023)",
+   "note": "Partial national count; 51 in 2022; UZ alone 29, all fields (2025)",
+   "source": "https://zimche.ac.zw/wp-content/uploads/zimche-reports/Annual%20Reports%202023/ZIMCHE-2023-Annual-Report-Fv_DC.pdf",
+   "year": 2023,
+   "value": 28,
+   "unit": "doctoral graduates, six critical-skills areas, 12 state universities (ZIMCHE)",
+   "basis": "phase2",
+   "quote": "ZIMCHE 2023 Annual Report (re-fetched 2 Dec 2026): \"The number of doctoral students who graduated in the six critical skills areas across 12 state universities was 28\" \"against 51 in the year 2022, a decline of 23 graduates.\"; areas: \"Engineering and Technology, Natural and Applied Sciences, Medicine, Health Sciences, Agriculture, and Law\"; \"Figure 6: Postgraduate (PhD) Critical Skills Graduation Statistics for 2023 Across 12 State Universities.\" ZIMCHE 2022 Annual Report p.31: \"In 2022, a total of 51 students earned their doctorates in six critical skills areas across 12 state universities.\" Flagship (all fields): Herald (Debra Matabvu) https://www.heraldonline.co.zw/president-caps-6-918-uz-graduates/ \"Those that graduated with a Doctor of Philosophy degree were 29, including 12 women.\"; date from Bulawayo24 copy (Source - The Herald), 16 Aug 2025."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "Domestic talent shortage; skilled tech, data, science professionals live abroad (2026)",
+   "note": "Strategy SWOT (OECD.AI copy); GAIRI 2025 D&D 23.00 (mirror copy); IndabaX 2026",
+   "source": "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobii557-Zimbabwe%20National%20Artificial%20Intelligence%20Strategy.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "'Zimbabwe National Artificial Intelligence (AI) Strategy 2026 – 2030' (MICTPCS; 'DISTRIBUTED BY VERITAS'; OECD.AI copy, re-fetched 2 Dec 2026), p.12 SWOT Weaknesses: \"Brain Drain: Skilled professionals in tech, data, and science live abroad, creating a domestic talent shortage.\"; \"Under-resourced Institutions: Universities lack computational power and funding, limiting AI innovation.\"; p.20 \"Zimbabwe's success in AI transformation depends on the quality, quantity, and distribution of AI-capable talent.\" Launched 13 Mar 2026 (UN Zimbabwe, 14 Mar 2026, https://zimbabwe.un.org/en/node/311859). GAIRI 2025 (mirror copy, nsp.nanet.go.kr, 'published in January 2026'): \"Zimbabwe 126 12.00 29.37 53.00 27.63 23.00 31.45\" (D&D = 'human capital, sector maturity and technology diffusion'). IndabaX Zimbabwe 2026, 4-5 June 2026, Arrupe Jesuit University, Harare (deeplearningindaba.com)."
+  },
+  "24": {
+   "row": 24,
+   "status": "VERIFIED",
+   "finding": "RCZ grants portal: two research calls; manufacturing up to US$45,000 (2025)",
+   "note": "SGCI member council; funder of manufacturing call unnamed; calls closed early 2025",
+   "source": "https://grants.rczgrants.org/",
+   "year": 2025,
+   "value": 45000,
+   "unit": "US$ maximum per Zimbabwean applicant (manufacturing research call)",
+   "basis": "phase2",
+   "quote": "RCZ 'Grants Management System' (linked as \"Grants Management System\" from https://www.rcz.ac.zw/; contacts www.rcz.ac.zw, secretary@rcz.ac.zw; re-fetched 2 Dec 2026): Tanzania-Zimbabwe manufacturing research call, Zimbabwean applicants \"maximum USD 45,000\", \"Projects can last up to 36 months.\", deadline 22 Jan 2025, no funder or partner council named; energy call: \"Funding is open, on a competitive basis, to Zimbabwean researchers in engineering, physical and social sciences\"; \"The deadline for submission of applications is 14 February 2025 by 1700hrs.\" SGCI https://sgciafrica.org/science-granting-councils/ (modified 18 Jun 2026): \"The Research Council of Zimbabwe (RCZ) was established in 1986 to promote, direct, supervise and coordinate research.\""
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "Checker's own checks (2 Dec 2026): (1) Big Deal 2025ir2: no Zimbabwe mention, no exits section; (3) TechCabal '60 major M&A deals ... 2025' (15 visible, rest behind sign-in): no Zimbabwe; domain search techcabal/disruptafrica/techzim: only off-target or non-startup deals (Portnet Software/ZARNet 2015 SAP reseller; Webdev classifieds 2015; ZOL ISP 2012); (4) StartupBlink /top-startups/zimbabwe: no listed startup acquired or exited. Researcher B: AVCA 2025, Briter AIR 2025, Partech 2025, Disrupt Africa (Africabookings 2020, e-commerce, off-target per ruling 13). No page states zero exits, so not ABSENT."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "~171 tracked startups (StartupList Africa, 2026)",
+   "note": "All tech sectors; no DeepTech split; StartupBlink top list 22 (Jan 2025)",
+   "source": "https://www.startuplist.africa/countries/zimbabwe",
+   "year": 2026,
+   "value": 171,
+   "unit": "tracked startups (StartupList Africa, all tech sectors)",
+   "basis": "phase2",
+   "quote": "StartupList Africa 'Startups in Zimbabwe: Companies, Funding & Investors' (re-fetched 2 Dec 2026): \"StartupList Africa tracks 171 Zimbabwe startups, which have raised $31.3M across 29 rounds.\"; \"StartupList Africa, “Startups in Zimbabwe”, updated 2 Dec 2026.\" (US$31.3M is cumulative, not R23). StartupBlink https://startupblink.com/top-startups/zimbabwe: \"22 Top startups in Zimbabwe for January 2025\" (a top list, not a census)."
+  }
+ },
+ "t3": {
+  "102": "Education 5.0 innovation hubs at six state universities (from 2018), rising research output (~520 articles in 2023), a reported STEM share of 23.8% of tertiary graduates (2024) and ZCHPC as a rare national HPC asset.",
+  "103": "No current R&D-spending data and only a 2012 researcher figure (95 per million), few resident patents (26 in 2024), tiny venture funding (US$1M–10M in 2025, Big Deal band), no dedicated IP enforcement law and severe brain drain (35,938 UK work visas in one year).",
+  "107": "Track whether the STI Start-Up and Knowledge-Based Economy Promotion Bill is enacted, whether the ZCHPC 300 TF upgrade was delivered, and find an itemised 2025 startup-funding total (Big Deal gives only a US$1M–10M band) and R&D-spending figures."
+ }
+}

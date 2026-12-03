@@ -1,0 +1,116 @@
+{
+ "slug": "lesotho",
+ "rows": {
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 15.4% of tertiary graduates (2018)",
+   "note": "Share, not headcount; matches GII 2025 (15.4%, 2018)",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=LSO&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2018,
+   "value": 15.35961872,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "LSO|2018|15.35961872"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.49 (2025)",
+   "note": "B-READY 2025: regulatory framework 55.6, public services 39.3, operational efficiency 54.2",
+   "source": "https://api.worldbank.org/v2/country/LSO/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.4884651,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "LSO|2025|-0.4884651; IC.BRE.P1.RF 2025|55.577204680752; IC.BRE.P2.PS 2025|39.2658205066538; IC.BRE.P3.OE 2025|54.1859569135011"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "6": {
+   "row": 6,
+   "status": "VERIFIED",
+   "finding": "1 of 3 universities (NUL) has science, health, agriculture faculties (2026)",
+   "note": "Botho, Limkokwing not counted: ICT, health information management, architecture only",
+   "source": "https://www.che.ac.ls/institutions/",
+   "year": 2026,
+   "value": 1,
+   "unit": "universities with engineering, science, health or agriculture faculties (of 3 CHE-listed universities)",
+   "basis": "phase2",
+   "quote": "CHE 'Institutions' page (footer '© 2026'): Public Institutions incl. 'National University Of Lesotho'; Private Institutions incl. 'Limkokwing University Of Creative technology', 'Botho University' (the only three named universities). nul.ls (19 Oct 2024, 49th convocation): 'Faculty of Agriculture', 'Faculty of Health Sciences', 'Faculty of Science and Technology'. CHE Botho accredited list (© 2026): BSc Computing, Mobile Computing, Computer Networking, Data Science, Health Information Management; no faculty names; no nursing, medicine, science, engineering or agriculture programme. CHE Limkokwing accredited list (© 2026): 'Faculty of Information and Communication and Technology', 'Faculty of Architecture and Built Environment' (Diploma in Architectural Technology); no science, engineering, health or agriculture faculty."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "4 doctoral degrees conferred by NUL, 2 of them PhDs (2025)",
+   "note": "Flagship only; one session; also LLD (honorary status unstated), nursing doctorate",
+   "source": "https://www.lena.gov.ls/?p=34993",
+   "year": 2025,
+   "value": 4,
+   "unit": "doctoral degrees conferred, NUL 50th convocation postgraduate ceremony",
+   "basis": "phase2",
+   "quote": "LENA 'NUL WRAPS UP 50TH CONVOCATION' ('Maseru, Oct.30'): 'conferment of 393 graduands in postgraduate studies'; 'conferment of four doctoral degrees, 209 Masters Degrees, 96 honours degrees and 87 postgraduate diplomas.'; 'Meanwhile former Chief Justice Mahapela Lehohla, the late Mrs. Mosebo Chabane, Mr. Lebata Posane and Mr. Tapole Folela were conferred with doctoral degrees in Doctor of Laws, Doctor of Nursing Practice, Doctor of Philosophy in Animal Science and Doctor of Philosophy in English and Linguistics respectively.' (no 'honorary' on page). Year: LENA 'NUL LAST DAY OF 50TH CONVOCATION' ('Maseru, Sept.26'): 'This concludes to the number of graduates for 2025 to 1,775'."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "NDTS: early-stage finance limited by lack of angel investors (2024)",
+   "note": "No ABAN-listed network (Dec 2026); no angel network found",
+   "source": "https://www.policyvault.africa/wp-content/uploads/2025/09/LSO60.pdf",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "Lesotho's National Digital Transformation Strategy: Agenda 2030 (cover 2024), s.2.5 Digital Business, p.56: 'Access to finance for digital startups faces even greater restrictions, with commercial banks hesitant to lend and early-stage financing limited due to a lack of angel investors, limited grant-funding mechanisms, and entrepreneurs' limited awareness and access to existing financing opportunities in the region.' ABAN API network_directory?search=lesotho returns [] (2 Dec 2026)."
+  },
+  "26": {
+   "row": 26,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": ""
+  },
+  "38": {
+   "row": 38,
+   "status": "VERIFIED",
+   "finding": "NDTS: regulatory environment not agile, does not sufficiently enable digital ecosystem (2024)",
+   "note": "No Startup Act or bill found; Senate backed MSME licence-fee waiver (2026)",
+   "source": "https://www.policyvault.africa/wp-content/uploads/2025/09/LSO60.pdf",
+   "year": 2024,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "NDTS 2024, s.2.5 Digital Business, p.54: 'Lesotho's regulatory environment is not agile and does not sufficiently enable the development of the digital ecosystem.' ... 'This includes facilitating the entry of Fintech companies, improving access to financial products and services, and establishing regulatory sandboxes, among other measures.' 'To encourage technological innovation and develop local digital businesses, it is imperative to create an environment that is conducive to financial sector innovation'. Note: LENA 'SENATE BACKS FEE WAIVER TO BOOST YOUTH-OWNED BUSINESSES' (7 May 2026): 'Business Licensing and Registration (Amendment) Regulations, 2025' waive Schedule 15 fees for MSMEs."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Lesotho Entrepreneurship Hub (CAFI): tailored mentorship; incubation by 10 support organisations (2026)",
+   "note": "Programme mentoring; no standing mentor network; Startup Grind Maseru 618 members",
+   "source": "https://cafi.org.ls/programmes-cafi/entrepreneurship-hub/apply-for-incubation/",
+   "year": 2026,
+   "value": 10,
+   "unit": "Enterprise Support Organizations delivering incubation incl. mentorship (6th cycle)",
+   "basis": "phase2",
+   "quote": "CAFI 'CALL FOR APPLICATIONS 6th Incubation Cycle – Lesotho Entrepreneurship Hub & Seed Financing Facility' (modified 2026-10-13): 'Needs assessment to tailored mentorship, coaching, and industry expertise'; 'The incubation will be delivered by 10 Enterprise Support Organizations (ESOs):' NUL Innovation Hub, Rise, IGGLE Incubation, RIEDS Consulting, SMME Support Network Lesotho, TEN, BEDCO, SNKH, Johanne Industrials, Lerotholi Polytechnic; cycle Jan–Jul 2027, deadline 30 Oct 2026; no individual mentors named. Hub page (modified 2025-03-31), ESO role: 'Provide mentorship and coaching to the enterprises on various aspects of enterprise development'. Startup Grind Maseru: '618 members'."
+  }
+ },
+ "t3": {
+  "107": "Investigate STEM graduate counts (only a 15.4% share, 2018) and a national PhD count (NUL conferred 4 doctoral degrees in 2025, 2 of them PhDs), the status of the Research and Innovation Fund and the planned Royal Science and Technology Park, and whether NUL runs a technology transfer office; diaspora links with South Africa are a further lever."
+ }
+}

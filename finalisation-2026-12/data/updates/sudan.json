@@ -1,0 +1,213 @@
+{
+ "slug": "sudan",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: latest GB.XPD.RSDV.GD.ZS value 2005; none since",
+   "source": "https://api.worldbank.org/v2/country/SDN/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrnev=1",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "mrnev=1: SDN|2005|0.225; UIS EXPGDP.TOT latest 2005; SDN not in GII 2025 ranking"
+  },
+  "9": {
+   "row": 9,
+   "status": "NO-SERIES",
+   "finding": "",
+   "note": "No data: SP.POP.SCIE.RD.P6 empty for all years; no GII 2025 profile",
+   "source": "https://api.worldbank.org/v2/country/SDN/indicator/SP.POP.SCIE.RD.P6?format=json&date=1960:2025",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase1",
+   "quote": "WB mrnev=1 batch: no SDN record (control returned data); GII 2025: not in ranking of 139"
+  },
+  "32": {
+   "row": 32,
+   "status": "VERIFIED",
+   "finding": "Internet users 18.6% of population (2017)",
+   "note": "Latest WB/ITU value; DataReportal 28.7% (Digital 2026)",
+   "source": "https://api.worldbank.org/v2/country/SDN/indicator/IT.NET.USER.ZS?format=json&mrv=15",
+   "year": 2017,
+   "value": 18.60000038,
+   "unit": "% of population",
+   "basis": "phase1",
+   "quote": "SDN|2017|18.60000038"
+  },
+  "35": {
+   "row": 35,
+   "status": "VERIFIED",
+   "finding": "Manufacturing 10.1% of GDP (2024)",
+   "note": "UNIDO SDG 9.2.1, constant 2020 US$; WB 5.1% (2009)",
+   "source": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=NV_IND_MANF&areaCode=729&pageSize=500",
+   "year": 2024,
+   "value": 10.14,
+   "unit": "% of GDP (constant 2020 US$)",
+   "basis": "phase1",
+   "quote": "Sudan|2024.0|10.14|PERCENT|CA"
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 28.6% of tertiary graduates (2015)",
+   "note": "Latest available; share; 16.0% in 2012; no GII profile",
+   "source": "https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700&geoUnit=SDN&indicatorMetadata=false&version=20261110-392b682a",
+   "year": 2015,
+   "value": 28.62498,
+   "unit": "% of tertiary graduates in STEM (UIS FOSGP.5T8.F500600700)",
+   "basis": "phase1",
+   "quote": "SDN|2015|28.62498"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -1.74 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/SDN/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -1.7438138,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "SDN|2025|-1.7438138; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "23": {
+   "row": 23,
+   "status": "ABSENT",
+   "finding": "None above US$100k (2025)",
+   "note": "Big Deal 2025 map: no deal of US$100k or more",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 0,
+   "unit": "US$ (deals ≥US$100k)",
+   "basis": "phase2",
+   "quote": "Map legend 'No deal activity above $100k' (country shown grey; read twice independently, 1 Dec 2026). Text: 'In 26 country though, we were not able to identify any deal above $100k'"
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "31 doctorates approved at one SUST Senate session (Dec 2023)",
+   "note": "SUST only; one session; lower bound; war delayed results nine months",
+   "source": "https://www.sustech.edu/2023/12/9224/",
+   "year": 2023,
+   "value": 31,
+   "unit": "doctorate degrees approved (SUST Senate Meeting No. 2-2023)",
+   "basis": "phase2",
+   "quote": "SUST news 'Senate Meeting No. 2-2023: SUST Approves a Number of 1998 Graduates' (meeting Wed 27 Dec 2023): 'the total number of graduates is 1995' ... '1888 with bachelor's degrees' ... '31 with doctorate degrees' ... '71 master's degrees' ... '5 postgraduate diplomas'. 'Allow me to consider this session as the first to approve the graduates' results' ... 'a second session to complete the remaining results'; results 'were delayed for nine months' by the war (outbreak April). No national doctoral count: MoHESR indicators page has enrolment only (researcher A)."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "GAIRI 2025 rank 186/195; Development & Diffusion pillar 11.97/100",
+   "note": "GAIRI 2025 (mirror copy); pre-war (2021): 50%+ digital firms struggle to hire",
+   "source": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+   "year": 2025,
+   "value": 11.97,
+   "unit": "GAIRI 2025 Development & Diffusion pillar score (0-100)",
+   "basis": "phase2",
+   "quote": "Oxford Insights Government AI Readiness Index 2025 (8th edition, published Jan 2026; nanet mirror): 'Sudan 186 0.00 24.50 17.36 14.55 11.97 23.02' (Rank, Policy Capacity, AI Infrastructure, Governance, Public Sector Adoption, Development & Diffusion, Resilience); 'South Sudan 194 ...' separate row; 'Development and Diffusion - the Index pillar measuring human capital, sector maturity and technology diffusion'; 'we assess the AI readiness of 195 countries'. Note: WB DE4A Sudan (data to mid-Oct 2021, pre-war) p.18 'over 50% of digital businesses surveyed believe that attracting applicants with appropriate skill sets is a big challenge' https://documents1.worldbank.org/curated/en/099062323175524277/pdf/P176361015e0f50d10b59f0191913079f51.pdf"
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "SSWA leads diaspora affairs; SPaKTEN network of 215 diaspora experts (2026)",
+   "note": "SSWA knowledge-transfer programme active (2026); remittances 0.05% GDP (2024), from 2.0% (2023)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2020/11/CF_Sudan-v.2-1.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative (agency + expert network)",
+   "basis": "phase2",
+   "quote": "EUDiF Sudan factsheet ('Editing & update: EUDiF (2026)'; AFFORD 2020 research): 'SSWA sits within the Ministry of Cabinet Affairs'; it 'is responsible for diaspora affairs, policy development, and coordination of diaspora services'; SSWA 1998; 'The SPaKTEN network is comprised of 215 experts based in 34 different countries.'; 'It was due to start developing a formal diaspora policy in 2020.' Note: allAfrica FR (SUNA, 12 May 2026) SSWA SG meeting 'en présence du directeur du programme de transfert des connaissances' https://fr.allafrica.com/stories/202605130484.html . WB BX.TRF.PWKR.DT.GD.ZS SDN (lastupdated 2026-11-11): 2025 0.0198, 2024 0.0459, 2023 2.0000; 2025 is under half of 2024 with no confirmation, so 2024 used (rule 7); 2024 collapse confirmed by 2025. Sudan Tribune ?p=314199 forum dateline 'May 20, Khartoum' prints no year, so the forum year is not used."
+  },
+  "36": {
+   "row": 36,
+   "status": "VERIFIED",
+   "finding": "EGDI 0.28, rank 178 of 193 (2024)",
+   "note": "GAIRI 2025 (mirror copy) rank 186/195; CBOS plans fintech innovation lab (2026–30)",
+   "source": "https://desapublications.un.org/sites/default/files/publications/2024-10/Technical%20Appendix%20%28Web%20version%29%2030102024.pdf",
+   "year": 2024,
+   "value": 0.2759,
+   "unit": "UN E-Government Development Index (0-1)",
+   "basis": "phase2",
+   "quote": "UN E-Government Survey 2024 Technical Appendix, 'Table 2.1 E-Government Development Index (EGDI) and E-Participation for Africa region': 'Sudan Northern Africa Middle EGDI M1 178 0.2759 0.1293 0.4392 0.2593 0.0685 LIC'; 'South Sudan Eastern Africa Low EGDI L1 192 0.1191 ...' separate row; survey covers 'all 193 Member States'. Check: mean(0.1293, 0.4392, 0.2593) = 0.2759. GAIRI 2025 (mirror copy) 'Sudan 186 ...' of 195. CBOS Strategic Plan 2026-2030 (foreword dated 31 Dec 2025) https://cbos.gov.sd/sites/default/files/strategic_plan_2026_2030.pdf : 'تأسيس مختبر الابتكار المالي (Inclusion Financial Innovation Lab)' - planned initiative; no sandbox in the text."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "2 ABAN-listed angel networks: Sudan Angels, Tera-b Angel Network (2025)",
+   "note": "Both Khartoum; names via ABAN API; Startup Grind promotes 'Angels Network' (2026)",
+   "source": "https://abanangels.org/aban-network-directory/",
+   "year": 2025,
+   "value": 2,
+   "unit": "angel networks (ABAN member directory)",
+   "basis": "phase2",
+   "quote": "ABAN directory: 'ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.'; country filter 'Sudan 2' (no separate South Sudan). ABAN REST API https://abanangels.org/wp-json/wp/v2/network_directory?network_country=44&per_page=50 : 2 entries, id 533 'Tera-b Angel Network' (2025-07-11) and id 532 'Sudan Angels' (2025-07-11), both class_list 'network_country-sudan', 'network_city-khartoum'. Startup Grind Khartoum event 'Navigating MENA Markets for Sudanese-Led Founders' (virtual, Jun 17, 2026): 'engaging diaspora investors, and strengthening a connected ecosystem, while also raising awareness of the Angels Network.'"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "10 tracked startups (StartupList Africa, 2026)",
+   "note": "Payments, e-commerce, software; none deep-tech. VC4A: 21 ventures incl. AI",
+   "source": "https://www.startuplist.africa/countries/sudan",
+   "year": 2026,
+   "value": 10,
+   "unit": "tracked startups (StartupList Africa, all tech sectors)",
+   "basis": "phase2",
+   "quote": "'StartupList Africa tracks 10 Sudan startups, which have raised $12.1M across 5 rounds.' ('updated 2 Dec 2026'; title 'Startups in Sudan'): Elevate Pay, Alsoug.com, Cashi, Capital Plus, Bravo Sudan, Samaverce Software, Tender.sd, ZOOL SOUQ, SDPay, 3lyna (Khartoum/Bahri). US$12.1M is cumulative. VC4A https://vc4a.com/ventures/country/sudan/?lang=en : 'Only displaying the first 10 out of 21 results'; shown include Deep Solve (Artificial intelligence), Quhafa (Renewable energy); undated profiles, (c) 2026."
+  },
+  "38": {
+   "row": 38,
+   "status": "NOT-FOUND",
+   "finding": "",
+   "note": "Not found after full source check (Dec 2026)",
+   "source": "",
+   "year": null,
+   "value": null,
+   "unit": "",
+   "basis": "phase2",
+   "quote": "No page states that Sudan has no startup or MSME legal framework (rulings 7, 18). WB DE4A Sudan (c 2022, data to Oct 2021, pre-war): p.19 'absence of national policies or enabling environment targeting digital businesses are key challenges'; p.77 'There is no clear government strategy or roadmap on support of digital businesses'; p.78 'gaps in the regulatory framework hamper the emergence and growth of digital businesses'; 'there is no specific tax regulatory framework in the country that captures' [the economic activities of start-ups]; 'taxation policies do not cater to the start-up ecosystem' - policies, strategy and a startup tax regime, not a startup/MSME legal framework. Checks: researcher (1) MCDT site, ESCWA Sudan SME legal library; (2) i4Policy Startup Acts library 14 Nov 2025 (Sudan not mentioned); checker (3) EN press search (startup act/bill/MSME law; CGIAR MSME policy brief and UNDP 26 Apr 2026 private-sector release fetched: no framework statement); (4) Arabic search (no Sudan startup law or bill; Nov 2025 digital bodies only)."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "Private-sector acceleration programmes, e.g. Haggar Acceleration Program (WB DE4A, 2022)",
+   "note": "Pre-war, latest available; private companies collaborate on Orange Corners (2026)",
+   "source": "https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Digital-Economy-RepSudan-jun22.pdf",
+   "year": 2022,
+   "value": null,
+   "unit": "corporate accelerator (qualitative)",
+   "basis": "phase2",
+   "quote": "WB DE4A Diagnostic Assessment for the Republic of Sudan (c 2022; situation 'up to mid-October 2021'), Ch.5 p.77: 'The Sudanese private sector has also launched acceleration programs for entrepreneurs (e.g., Haggar Acceleration program).' Note: Orange Corners Sudan (Copyright 2026; news to 20.07.2026) https://www.orangecorners.com/country/sudan/ FAQ: 'Implemented by 249Startups in collaboration with leading private sector companies.' Partner names appear only as logos (alt text: Bank of Khartoum, CTC; link/filename only: Haggar Group, Elnefeidi, UCB Sudan), so not named in the note."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "Solar demand from families, businesses surged since early 2024 (UNDP, 2026)",
+   "note": "Used for irrigation, clinics, small firms; no AI/IoT demand data found",
+   "source": "https://www.undp.org/sudan/press-releases/solar-power-could-keep-sudans-farms-and-businesses-running-grid-collapses-urgent-investment-and-reform-needed-secure-its",
+   "year": 2026,
+   "value": null,
+   "unit": "industry demand (qualitative; cleantech)",
+   "basis": "phase2",
+   "quote": "UNDP Sudan, '18 May 2026, Khartoum': 'Solar power could keep Sudan's farms and businesses running as grid collapses' ... study 'Solar Energy Value Chains in Sudan' 'finds that demand for solar has surged since early 2024 as families and businesses seek alternatives to a failing grid'; 'It allows farmers to irrigate fields, clinics to keep vaccines cold and small businesses to stay open, even during war.'; diesel generators 'cost up to ten times more to run than a solar system.' On-target as cleantech/climate hardware (R32 definition; ruling 16)."
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Micromentor volunteer mentors matched to Orange Corners entrepreneurs in Sudan (2025)",
+   "note": "Programme mentoring; no standing mentor network; pilot also in Egypt, Palestine",
+   "source": "https://www.orangecorners.com/?p=12029",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (programme mentoring)",
+   "basis": "phase2",
+   "quote": "Orange Corners, 21.09.2025, 'Micromentor connects Orange Corners entrepreneurs with virtual mentors': 'Orange Corners and Micromentor have teamed up in Sudan, the Palestinian Territories and Egypt for a six-month pilot'; '71 Orange Corners entrepreneurs were matched with Micromentor's global pool of volunteer business mentors.' (three countries; Sudan share not stated); named mentor 'strategic business consultant Tamer Mady'. Startup Grind Khartoum https://www.startupgrind.com/khartoum/ : '325 members', 'Presented by 249Startups', virtual talks, no chapter mentoring programme (off-target as headline, ruling 1). Endeavor: 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'"
+  }
+ },
+ "t3": {
+  "103": "Talent flight is severe (71% of surveyed University of Khartoum staff were outside Sudan in 2026), visible VC is limited to about $11.5M for a single fintech (Elevate), with no 2025 deal above US$100k recorded (Big Deal); no startup act was found, and there is no AI strategy or HPC capacity.",
+  "107": "Confirm current operating status of SUST, ARC and Africa City of Technology, find a current STEM graduate share (latest 28.6%, 2015), a national PhD count (one SUST session approved 31 doctorates in Dec 2023) and researcher counts, check whether the two ABAN-listed angel networks (Sudan Angels, Tera-b) are active, and track the MCDT Port Sudan data centre and Baldna rollout."
+ }
+}

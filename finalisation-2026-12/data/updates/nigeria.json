@@ -1,0 +1,200 @@
+{
+ "slug": "nigeria",
+ "rows": {
+  "5": {
+   "row": 5,
+   "status": "VERIFIED",
+   "finding": "0.28% of GDP (2019)",
+   "note": "Up from 0.13% (2007); GII 2025 also 0.28%",
+   "source": "https://api.worldbank.org/v2/country/NGA/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=15",
+   "year": 2019,
+   "value": 0.28444,
+   "unit": "% of GDP",
+   "basis": "phase1",
+   "quote": "NGA|2019|0.28444; 2007|0.13223 (>2x across 12-year gap: flagged); GII 2025 2.3.2 0.28 (2019) r77"
+  },
+  "9": {
+   "row": 9,
+   "status": "VERIFIED",
+   "finding": "22 researchers per million (2019)",
+   "note": "No newer WB/UIS value",
+   "source": "https://api.worldbank.org/v2/country/NGA/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=15",
+   "year": 2019,
+   "value": 22.12011,
+   "unit": "researchers (FTE) per million people",
+   "basis": "phase1",
+   "quote": "NGA|2019|22.12011; 2007|37.55812; GII 2025 2.3.1 22.12 (2019) r105"
+  },
+  "23": {
+   "row": 23,
+   "status": "VERIFIED",
+   "finding": "~US$343M raised in 2025 (86 ventures raised ≥$100k)",
+   "note": "Africa: The Big Deal; Partech US$572M incl. debt",
+   "source": "https://thebigdeal.substack.com/p/2025ir2",
+   "year": 2025,
+   "value": 343000000,
+   "unit": "USD",
+   "basis": "phase1",
+   "quote": "Nigeria ($343m) underperformed in 2025; ...number of ventures raising $100k or more in 2025 (86)"
+  },
+  "37": {
+   "row": 37,
+   "status": "VERIFIED",
+   "finding": "WGI regulatory quality score -0.65 (2025)",
+   "note": "WGI proxy; no B-READY coverage",
+   "source": "https://api.worldbank.org/v2/country/NGA/indicator/GOV_WGI_RQ.EST?source=3&format=json&mrv=5",
+   "year": 2025,
+   "value": -0.6455435,
+   "unit": "WGI estimate (approx. -2.5 to +2.5)",
+   "basis": "phase1",
+   "quote": "NGA|2025|-0.6455435; IC.BRE.P1.RF/P2.PS/P3.OE: no non-empty value any year (mrnev=1, total 0)"
+  },
+  "8": {
+   "row": 8,
+   "status": "VERIFIED",
+   "finding": "Over 66 research institutes nationally (press count, 2025)",
+   "note": "Guardian and Leadership; no official total; ARCN lists 14 agricultural units",
+   "source": "https://guardian.ng/features/despite-huge-investment-research-outlets-fail-to-stimulate-development-address-local-needs/",
+   "year": 2025,
+   "value": 66,
+   "unit": "research institutes (press count, \"over 66\"; reporter narration, no source named)",
+   "basis": "phase2",
+   "quote": "The Guardian (Gbenga Salau, 22 Mar 2025), reporter narration: \"Nigeria has established over 66 research institutes with the goal of promoting innovation\". Second outlet, Leadership (Toby Moses, c. Aug 2025) https://leadership.ng/nigerias-snoozing-research-institutions/ : \"Nigeria has over 66 research institutions, most of which are established and funded by the federal government.\" (editorial voice, unattributed). ARCN https://arcn.gov.ng/mandate/research (© 2025): 13 named research institutes plus the National Centre for Agricultural Mechanization; \"Home to more than 9,000 scientists, researchers, technicians and staff\"; no count sentence. FMIST mandate page: no count."
+  },
+  "13": {
+   "row": 13,
+   "status": "VERIFIED",
+   "finding": "STEM 23.4% of university graduates (2019)",
+   "note": "Computed from NUC 2019 Table 4.5.4; universities only; dated; excl. built environment",
+   "source": "http://www.nuc.edu.ng/wp-content/uploads/2021/07/2019-NIGERIAN-UNIVERSITY-SYSTEM-STATISTICAL-DIGEST-CONDENSED-VERSION-FINAL-2_compressed.pdf",
+   "year": 2019,
+   "value": 23.43,
+   "unit": "% of university graduates (all levels, all modes) in Sciences, Computing, Engineering & Technology; computed 62,610 / 267,229",
+   "basis": "phase2",
+   "quote": "NUC Statistical Digest 2019, Ch. 4: \"In 2019 there were 267,229 graduates across all programmes and all modes, comprising 150,731 males and 116,498 females.\" Table 4.5.4 (p.280; cols FT Grad M/F, PT Grad M/F, FT PG M/F, PT PG M/F, Total M/F, Grand Total): \"Sciences 16,248 13,161 89 59 3,899 2,036 358 159 20,594 15,415 36,009\"; \"Computing 5,490 2,371 83 42 694 284 201 85 6,468 2,782 9,250\"; \"Engineering and Technology 11,432 2,032 138 31 2,900 414 344 60 14,814 2,537 17,351\"; \"Environmental Sciences 4,934 1,506 22 14 1,293 381 113 34 6,362 1,935 8,297\"; \"Grand Total 108,203 89,670 8,995 6,847 26,455 15,589 7,078 4,392 150,731 116,498 267,229\". Checker re-added every row: all match. 36,009+9,250+17,351 = 62,610; /267,229 = 23.43%. Incl. Environmental Sciences: 70,907 = 26.53%. UIS FOSGP.5T8.F500600700 NGA empty; NUC home lists no digest after 2019; 2018 digest client_error."
+  },
+  "14": {
+   "row": 14,
+   "status": "VERIFIED",
+   "finding": "5,244 PhD graduates from Nigerian universities (2019)",
+   "note": "Computed from NUC 2019 Tables 4.3.4/4.4.4 (FT 4,411, PT 833); dated",
+   "source": "http://www.nuc.edu.ng/wp-content/uploads/2021/07/2019-NIGERIAN-UNIVERSITY-SYSTEM-STATISTICAL-DIGEST-CONDENSED-VERSION-FINAL-2_compressed.pdf",
+   "year": 2019,
+   "value": 5244,
+   "unit": "PhD graduates (sum of printed full-time and part-time M/F counts, all Nigerian universities)",
+   "basis": "phase2",
+   "quote": "NUC Statistical Digest 2019, full-time postgraduate output (Table 4.3.1 p.~234 and 4.3.4 p.243; cols PGD M/F, Masters M/F, Ph.D. M/F, Total M/F, Grand): \"Grand Total 6,363 3,735 17,084 10,451 3,008 1,403 26,455 15,589 42,044\"; part-time (Tables 4.4.1 p.246 and 4.4.4 p.262): \"Grand Total 2,368 1,374 4,175 2,720 535 298 7,078 4,392 11,470\". 3,008+1,403 = 4,411; 535+298 = 833; total 5,244. Column sums re-added by checker (42,044 and 11,470 match). \"In 2019 there were 267,229 graduates across all programmes and all modes\". No digest after 2019 on NUC home; 2018 digest unreachable."
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "AI talent shortage; strategy cites 3% of IT professionals in AI/robotics (2025)",
+   "note": "3% from NCS president interview; GAIRI 2025 (mirror): Development & Diffusion 56th",
+   "source": "https://ncair.nitda.gov.ng/wp-content/uploads/2026/07/National-Artificial-Intelligence-Strategy-19092025.pdf",
+   "year": 2025,
+   "value": 3,
+   "unit": "% of IT professionals focused on AI and robotics (NCS president interview, cited in National AI Strategy)",
+   "basis": "phase2",
+   "quote": "National AI Strategy (cover \"SEPTEMBER, 2025\") p.36: \"Following an interview by the president of Nigeria Computer Society (49), only 3% of IT professionals focus on AI and robotics.\"; \"The shortage of skilled AI professionals poses a significant hurdle and weakness to Nigeria's ambition of becoming a frontrunner in global AI development.\" GAIRI 2025 (mirror copy, Jan 2026 version) https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf : \"Nigeria 70 80.50 39.10 78.13 47.46 39.45 42.66\" (Rank, Policy Capacity, AI Infrastructure, Governance, Public Sector Adoption, Development & Diffusion, Resilience); p.52 \"Nigeria - amongst the highest ranking countries globally from the continent - is strongest on Development and Diffusion (56th)\"."
+  },
+  "18": {
+   "row": 18,
+   "status": "VERIFIED",
+   "finding": "IEEE lists 22 student branches; 20+ GDG on Campus chapters (2026)",
+   "note": "IEEE list undated, incl. polytechnics; IndabaX at UI; Enactus champion ABU",
+   "source": "https://r8.ieee.org/nigeria/about-us/student-branches",
+   "year": 2026,
+   "value": 22,
+   "unit": "IEEE student branches listed (STB codes; incl. 2 federal polytechnics and IMT Enugu)",
+   "basis": "phase2",
+   "quote": "IEEE Nigeria Section page \"SB Codes of Student Branches in Nigeria\": 22 STB-coded entries (UNILAG, OAU, FUT Akure, Rivers State Univ. of Sc. & Tech, Babcock, Univ. of Ado Ekiti, Ambrose Alli, LASU, IMT Enugu, Nnamdi Azikiwe, FUT Owerri, UI, UNIPORT, Covenant, Akanu Ibiam Fed. Poly, LAUTECH, AUN, BUK, UNN, Uniuyo, Fed. Poly Nekede, FUT Minna) + SBC61881 and SBA28371 sub-units; no total stated; only date \"© Copyright 2026 IEEE\". GDG on Campus: researcher's search 20 Nigerian chapter pages; checker's site search 19 chapter pages + EKSU event page; union 25 distinct chapters. IndabaX https://deeplearningindaba.com/2026/indabax-nigeria/ : \"University of Ibadan, Ibadan, Oyo State, Nigeria\", \"11 - 14 May 2026\". Enactus https://enactus.org/nigeria/ : \"National Champion: Ahmadu Bello University, Zaria, Kaduna State\" (2026-08-13, Lagos)."
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Wema Bank corporate venturing arm: average cheque US$40k (2025)",
+   "note": "NLNG–NCDMB US$9M for university research chairs (Nov 2026)",
+   "source": "https://techcabal.com/2025/11/17/wema-bank-vc/",
+   "year": 2025,
+   "value": 40000,
+   "unit": "USD average cheque (Wema Bank corporate venturing arm)",
+   "basis": "phase2",
+   "quote": "TechCabal \"How Wema Bank, a $552 million bank, is investing in startups from all sectors\" (URL dated 17 Nov 2025; page shows no date): \"The corporate venturing arm sits within the bank's broader innovation structure.\"; \"The bank is sector-agnostic and invests in startups building competing products, with an average check size of $40,000.\"; \"We look across industries like climate and energy, identity, data infrastructure, security, AI, agent networks, and mobility\". Fund size and deal count not stated. Note: Nairametrics 11 Nov 2026 https://nairametrics.com/2026/11/11/nlng-ncdmb-commit-n12-78-billion-to-research-in-six-nigerian-universities/ : NLNG and NCDMB \"have committed $9 million (N12.78 billion) to establish professorial research chairs in six Nigerian universities\"; each \"$1.5 million (N2.13 billion)\"."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "3,458 tracked startups (StartupList Africa, 2026)",
+   "note": "All sectors; 50 AI startups in TechCabal tracker (2025)",
+   "source": "https://www.startuplist.africa/countries/nigeria",
+   "year": 2026,
+   "value": 3458,
+   "unit": "tracked startups (StartupList Africa, all tech sectors)",
+   "basis": "phase2",
+   "quote": "\"StartupList Africa tracks 3,458 Nigerian startups, which have raised $9.1B across 1,759 rounds.\" \"1,585 investors have backed them.\" (\"updated 1 Dec 2026\"; sectors FinTech, E-Commerce, AgriTech shown without counts). Note: TechCabal Insights (published 1 Apr 2026) https://insights.techcabal.com/?p=1329 : \"Nigeria (50), South Africa (49), and Kenya (31) remain Africa's dominant AI hubs\"; \"we have reviewed 207 AI startups across Africa in 2025, benchmarked against 104 companies tracked in 2022\"; chart source Okolo (2022) dataset."
+  },
+  "31": {
+   "row": 31,
+   "status": "VERIFIED",
+   "finding": "Abuja Technology Village (IASP member, under construction); FabLabs at 7 universities (2024)",
+   "note": "IASP: infrastructure works at advanced stage; FabLabs donated by French embassy",
+   "source": "https://www.iasp.ws/our-members/directory/@6185",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "basis": "phase2",
+   "quote": "IASP directory (undated, fetched 1 Dec 2026): \"Abuja Technology Village Free Zone Company\", Abuja, Nigeria, member category \"Full\"; \"Abuja Technology Village Science and Technology Park (STP)\" \"poised to become Africa's preferred destination for technology research\"; \"primary infrastructure construction works are in an advanced stage.\" UNILAG news \"From Equipment Rooms to Innovation Hubs: UNILAG Champions New Vision For FABLABs\" (3 Mar 2026) https://unilag.edu.ng/?p=70562 : Embassy of France in 2024 \"the donation of fully equipped and installed FABLABs to seven Nigerian universities\" (universities not named)."
+  },
+  "44": {
+   "row": 44,
+   "status": "VERIFIED",
+   "finding": "MTN Nigeria accelerator: ₦100M grant pool, mentorship, pilot projects (2025)",
+   "note": "Wema Hackaholics backed 100+ ventures; MTN Cloud Accelerator graduated 20 (2025)",
+   "source": "https://techeconomy.ng/mtn-nigeria-ignites-innovation-with-100-million-from-africa-for-africa-startup-accelerator",
+   "year": 2025,
+   "value": 100000000,
+   "unit": "NGN grant pool (MTN Nigeria \"From Africa, for Africa\" Startup Accelerator Programme)",
+   "basis": "phase2",
+   "quote": "Techeconomy (2 Jul 2025): \"MTN Nigeria has officially rolled out\" the \"From Africa, for Africa\" Startup Accelerator Programme; \"₦100 million grant pool\"; \"MTN's telco and cloud infrastructure\"; \"Expert mentorship and technical advisory support\"; \"connections to venture capital investors\"; \"Ongoing support via pilot projects and membership in MTN's alumni network\"; sectors \"fintech, agritech, healthtech, edtech, AI, e-commerce, and cybersecurity\"; \"MTN will select its first cohort in September 2025.\" Note: TechCabal https://techcabal.com/2025/11/17/wema-bank-vc/ \"Through Hackaholics, we have had the privilege of supporting over 100 successful ventures\"; TechCabal https://techcabal.com/2025/12/03/why-nigerias-startup-ecosystem-needs-more-corporate-buyers/ \"marked the graduation of 20 early-stage startups from MTN's 12-week Cloud Accelerator program\" (Demo Day 28 Nov 2025, Lagos)."
+  },
+  "46": {
+   "row": 46,
+   "status": "VERIFIED",
+   "finding": "25% of CEOs report large-scale AI use in products (PwC, 2026)",
+   "note": "Self-reported; 9% in strategy; Zipline drones serve 1,300+ health facilities",
+   "source": "https://www.pwc.com/ng/en/assets/pdf/ceo-survey-nigerian-perspective-2026.pdf",
+   "year": 2026,
+   "value": 25,
+   "unit": "% of Nigerian CEOs reporting large-scale AI use in products, services and customer experiences (self-reported)",
+   "basis": "phase2",
+   "quote": "PwC 29th Global CEO Survey, Nigerian perspective, p.13: \"A quarter of CEOs (25%) report applying AI to a large or very large extent in demand generation activities such as sales, marketing and customer service\"; \"the same number report large-scale use in products, services and customer experiences.\"; \"only 9% report applying AI extensively to direction setting, including strategy, planning and corporate review.\"; AI \"is being applied across Nigerian organisations in defined use cases rather than enterprise-wide transformation.\" p.3: \"conducted between 30 September and 10 November 2025\"; \"4,454 CEOs across 95 countries and territories, including Nigeria\" (Nigeria n not stated). Note: TechCabal (2026) https://techcabal.com/2026/05/28/zipline-targets-100-million-nigerians-with-12-new-hubs-by-2028/ : \"we are serving over 1,300 health facilities and about six million people\" (hubs Kaduna, Cross River, Bayelsa)."
+  },
+  "49": {
+   "row": 49,
+   "status": "VERIFIED",
+   "finding": "Google Accelerator Africa (4 Nigerians, 2026); Orange Corners Lagos; MTN accelerators",
+   "note": "Orange Corners: 180 firms, latest listed cohort 2024; GCIP cleantech 75 founders",
+   "source": "https://techpoint.africa/news/4-nigerian-startups-for-googles-accelerator/",
+   "year": 2026,
+   "value": 4,
+   "unit": "Nigerian startups in Google for Startups Accelerator Africa Class 10",
+   "basis": "phase2",
+   "quote": "Techpoint (21 Apr 2026): \"10th cohort\"; 15 pan-African startups from \"nearly 2,600 applications\"; Nigerian startups Bani, MasteryHive AI, Regxta, Termii; \"continues to offer equity-free support\"; focus on \"deep-tech and AI-native solutions\". Orange Corners Nigeria https://www.orangecorners.com/country/nigeria/ : \"implemented by FATE Foundation\"; \"180 businesses across nine cohorts\"; six-month cycles, 20 entrepreneurs; Lagos; \"The next cohort will start in July 2024.\" MTN: Techeconomy 2 Jul 2025 (₦100M \"From Africa, for Africa\" accelerator, first cohort Sep 2025) and TechCabal Dec 2025 (20 graduates of MTN's 12-week Cloud Accelerator, 28 Nov 2025). GCIP: CcHUB 26 Oct 2026 https://cchub.africa/meet-three-women-founders-from-gcip-nigeria/ \"Of the 75 founders in the Global Cleantech Innovation Programme (GCIP) Nigeria, 27 are women.\""
+  },
+  "51": {
+   "row": 51,
+   "status": "VERIFIED",
+   "finding": "Endeavor Nigeria mentor network (40 profiles listed); five added 2026",
+   "note": "Startup Grind Lagos: 9,789 members; events undated",
+   "source": "https://nigeria.endeavor.org/our-network/mentors/",
+   "year": 2026,
+   "value": 40,
+   "unit": "mentor profiles listed (Endeavor Nigeria mentors page; no total stated)",
+   "basis": "phase2",
+   "quote": "Endeavor Nigeria mentors page (undated; no pagination): 40 profiles; \"Our mentors are world-class CEOs, business leaders, investors, academics, and entrepreneurs\"; list runs alphabetically (34 names, Abubakar Suleiman to Yinka Sanni), then six appended incl. Tunde Fafunwa, Yewande Sadiku, Oscar N. Onyema, Tomi Otudeko, Folabi Esan. News https://nigeria.endeavor.org/endeavor-nigeria-welcomes-new-mentors-to-its-network-to-support-high-growth-entrepreneurs/ (\"Lagos, Nigeria — 27 August 2026\"): five new mentors; \"Endeavor mentors volunteer their time, expertise and networks to support entrepreneurs\". Note: https://www.startupgrind.com/lagos/ \"9789 members\"; \"Meet and learn from awesome entrepreneurs, coaches and mentors at our monthly meetups here in Lagos, Nigeria.\"; no Lagos event dates shown."
+  }
+ },
+ "t3": {
+  "102": "Scale and capital access: about US$343M raised in 2025, with 86 ventures raising US$100k or more (Big Deal), while Partech counts Africa's highest deal count (102 deals, US$572M equity plus debt) and 118 active local and foreign equity investors. Remittances of US$20.9bn (2024) point to a large diaspora. Research output is growing (9,799 articles in 2023), and AI capability is emerging around NCAIR, the N-ATLaS LLM and startups such as Awarri and Intron."
+ }
+}
