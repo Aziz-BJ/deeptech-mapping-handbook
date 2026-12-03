@@ -148,14 +148,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "10 tracked startups (StartupList Africa, 2026)",
-   "note": "Payments, e-commerce, software; none deep-tech. VC4A: 21 ventures incl. AI",
-   "source": "https://www.startuplist.africa/countries/sudan",
+   "finding": "10 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "Payments, e-commerce, software firms; none deep-tech",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 10,
-   "unit": "tracked startups (StartupList Africa, all tech sectors)",
-   "basis": "phase2",
-   "quote": "'StartupList Africa tracks 10 Sudan startups, which have raised $12.1M across 5 rounds.' ('updated 2 Dec 2026'; title 'Startups in Sudan'): Elevate Pay, Alsoug.com, Cashi, Capital Plus, Bravo Sudan, Samaverce Software, Tender.sd, ZOOL SOUQ, SDPay, 3lyna (Khartoum/Bahri). US$12.1M is cumulative. VC4A https://vc4a.com/ventures/country/sudan/?lang=en : 'Only displaying the first 10 out of 21 results'; shown include Deep Solve (Artificial intelligence), Quhafa (Renewable energy); undated profiles, (c) 2026."
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"SD Sudan | North Africa | 10 | 0.1% | $12.2M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used). Note: Phase 2 (country page, updated 2 Dec 2026): Elevate Pay, Alsoug.com, Cashi, Capital Plus, Bravo Sudan, Samaverce Software, Tender.sd, ZOOL SOUQ, SDPay, 3lyna.",
+   "basis": "refresh"
   },
   "38": {
    "row": 38,
@@ -204,6 +204,54 @@
    "unit": "qualitative (programme mentoring)",
    "basis": "phase2",
    "quote": "Orange Corners, 21.09.2025, 'Micromentor connects Orange Corners entrepreneurs with virtual mentors': 'Orange Corners and Micromentor have teamed up in Sudan, the Palestinian Territories and Egypt for a six-month pilot'; '71 Orange Corners entrepreneurs were matched with Micromentor's global pool of volunteer business mentors.' (three countries; Sudan share not stated); named mentor 'strategic business consultant Tamer Mady'. Startup Grind Khartoum https://www.startupgrind.com/khartoum/ : '325 members', 'Presented by 249Startups', virtual talks, no chapter mentoring programme (off-target as headline, ruling 1). Endeavor: 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'"
+  },
+  "25": {
+   "row": 25,
+   "status": "VERIFIED",
+   "finding": "Orange Corners implemented by 249Startups with leading private-sector companies (2026)",
+   "note": "Private-sector bridge, not R&D contracts; logos CTC, Bank of Khartoum, Haggar",
+   "source": "https://www.orangecorners.com/country/sudan/",
+   "year": 2026,
+   "value": null,
+   "unit": "corporate partnership (qualitative)",
+   "quote": "Orange Corners Sudan page (re-fetched by cross-checker 3 Dec 2026; Copyright 2026; latest news 20.07.2026): FAQ \"Orange Corners is an initiative of the Kingdom of the Netherlands, Implemented by 249Startups\" [in collaboration with leading private sector companies]; \"At the same time, Orange Corners Sudan serves as a bridge between these innovative entrepreneurs and the private sector\". Partner logos: CTC (alt text \"CTC logo\", ctcgroupltd.com), Bank of Khartoum (alt text \"logo bank of khartoum\", bankofkhartoum.com), Haggar (logo file Haggar-300x123.jpg, haggargroup.ae), Elnefeidi (logo file, elnefeidi.com), UCB (logo file, linkedin.com/company/ucbsudan). No R&D contracts described. No spam links.",
+   "basis": "refresh"
+  },
+  "45": {
+   "row": 45,
+   "status": "VERIFIED",
+   "finding": "Orange Corners: Dutch gov + leading private companies via 249Startups",
+   "note": "Partner logos: CTC, Bank of Khartoum, Haggar, Elnefeidi, UCB (2026)",
+   "source": "https://www.orangecorners.com/country/sudan/",
+   "year": 2026,
+   "value": null,
+   "unit": "public-private partnership (qualitative)",
+   "quote": "Orange Corners Sudan page (re-fetched by cross-checker 3 Dec 2026; Copyright 2026): FAQ \"Orange Corners is an initiative of the Kingdom of the Netherlands, Implemented by 249Startups\" [in collaboration with leading private sector companies]; Kingdom of the Netherlands also as logo (alt text \"kingdom of the netherlands logo\") linking to the Netherlands embassy page for Khartoum. Partner logos: CTC, Bank of Khartoum (alt text), Haggar, Elnefeidi, UCB (logo files and links only). \"Dutch gov\" verified. No spam links.",
+   "basis": "refresh"
+  },
+  "48": {
+   "row": 48,
+   "status": "VERIFIED",
+   "finding": "249Startups launching GEW Sudan 2025 with Port Sudan business exhibition",
+   "note": "Kickoff announced Nov 2025; GEW Sudan 2022 (Khartoum) showed 20+ startups",
+   "source": "https://www.genglobal.org/sudan/news/entrepreneurship-sudan-challenges-opportunities-and-resilience",
+   "year": 2025,
+   "value": null,
+   "unit": "event (qualitative)",
+   "quote": "GEN, \"Entrepreneurship in Sudan: Challenges, Opportunities, and Resilience\", 19 Nov 2025 (Khansa Alhag, GEN Ambassador for Sudan); re-fetched by independent re-checker 3 Dec 2026, no spam: \"249Startups is launching Global Entrepreneurship Week – Sudan with the Sudan Business Exhibition in Port Sudan.\"; \"249Startups invites you to attend the Sudan Business Exhibition in Port Sudan\" (kickoff event for GEW Sudan); theme \"Entrepreneurship in Sudan: Challenge and Resilience.\" Announcement only: no counts and no event dates printed; the page does not say the event opened or took place. Note fact from the current cell: GEW Sudan 2022 (Khartoum), 20+ startups exhibited (https://www.genglobal.org/sudan/news/gew-sudan-2022).",
+   "basis": "refresh"
+  },
+  "30": {
+   "row": 30,
+   "status": "VERIFIED",
+   "finding": "No disclosed deeptech rounds; VC4A lists AI healthtech Deep Solve (2026)",
+   "note": "Also solar-wind Quhafa (Port Sudan); best-known VC-backed is fintech Elevate",
+   "source": "https://vc4a.com/ventures/deep-solve/?lang=fr",
+   "year": 2026,
+   "value": null,
+   "unit": "venture maturity (qualitative)",
+   "quote": "VC4A Deep Solve profile (undated; page (c) 2026; re-fetched by independent re-checker 3 Dec 2026, no spam; description \"Deep Solve is a MedTech startup transforming diagnostics through AI.\"): \"Deep Solve\"; \"Diagnose Faster, Treat Better with Precision ai & Sudan Lab ai.\"; \"Khartoum, Soudan\"; sectors \"Intelligence artificielle\", \"HealthTech\"; \"We are scaling a SaaS model across emerging markets\"; stage/funding behind login (\"Se connecter pour afficher les détails\"). VC4A Quhafa (https://vc4a.com/ventures/quhafa/?lang=en): \"Port Sudan hybrid solar & wind Power System\"; \"Port Sudan, Sudan\"; \"Renewable energy\"; image path /2026/04/ (re-fetched 3 Dec 2026, no spam). No rounds: StartupList \"tracks 10 Sudan startups, which have raised $12.1M across 5 rounds\" (all payments/e-commerce/software; Phase 2 checker re-fetch 2 Dec 2026); Big Deal 2025 no Sudan deal >=US$100k (R23). Elevate: TechCrunch 6 Jun 2024 (https://techcrunch.com/2024/06/06/once-serving-war-torn-sudan-elevate-now-services-other-emerging-markets/).",
+   "basis": "refresh"
   }
  },
  "t3": {

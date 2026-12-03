@@ -124,14 +124,26 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "~171 tracked startups (StartupList Africa, 2026)",
-   "note": "All tech sectors; no DeepTech split; StartupBlink top list 22 (Jan 2025)",
-   "source": "https://www.startuplist.africa/countries/zimbabwe",
+   "finding": "171 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $31.4M funding",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 171,
-   "unit": "tracked startups (StartupList Africa, all tech sectors)",
-   "basis": "phase2",
-   "quote": "StartupList Africa 'Startups in Zimbabwe: Companies, Funding & Investors' (re-fetched 2 Dec 2026): \"StartupList Africa tracks 171 Zimbabwe startups, which have raised $31.3M across 29 rounds.\"; \"StartupList Africa, “Startups in Zimbabwe”, updated 2 Dec 2026.\" (US$31.3M is cumulative, not R23). StartupBlink https://startupblink.com/top-startups/zimbabwe: \"22 Top startups in Zimbabwe for January 2025\" (a top list, not a census)."
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"ZW Zimbabwe | Southern Africa | 171 | 1.3% | $31.4M | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026.",
+   "basis": "refresh"
+  },
+  "34": {
+   "row": 34,
+   "status": "VERIFIED",
+   "finding": "ZCHPC at UZ; China-aided Phase 2 commissioned (Aug 2025)",
+   "note": "Phase 1: 36 TF Inspur; Phase 2 adds HPC cloud; capacity unstated",
+   "source": "https://www.zimbabwenow.co.zw/articles/17077/govt-launches-landmark-high-performance-computing-centre-in-strategic-china-zim-alliance",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (national HPC centre)",
+   "quote": "Zimbabwe Now, 'Govt Launches Landmark High Performance Computing Centre in Strategic China-Zim Alliance' (20 August 2025; re-fetched by cross-checker 3 Dec 2026; no spam links): President Mnangagwa 'officially commissioned and accepted the handover of the China-Aided Zimbabwe Centre for High Performance Computing' at the University of Zimbabwe (Phase 2); no capacity figure. Note facts: top500.org news 'Zimbabwe to Deploy 300-Teraflop Supercomputer from Inspur' (Aug. 14, 2018, re-fetched): 'its 36-teraflop Inspur cluster'; 'The 36-teraflop system at ZCHPC on the campus of the University of Zimbabwe in Harare'. Herald 'Supercomputer to drive innovation, development' (undated, re-fetched): 'The second phase, installed in 2024, incorporates High-Performance Computing Cloud and Data Centre services'; no capacity figure.",
+   "basis": "refresh"
   }
  },
  "t3": {

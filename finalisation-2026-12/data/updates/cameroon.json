@@ -159,15 +159,15 @@
   },
   "47": {
    "row": 47,
-   "status": "NOT-FOUND",
-   "finding": "",
-   "note": "Not found after full source check (Dec 2026)",
-   "source": "",
-   "year": null,
+   "status": "VERIFIED",
+   "finding": "Pan-African UNDP timbuktoo ManuTech Hub (Addis) selected 3 Cameroonian startups (2025)",
+   "note": "Cohort One, May 2025; EquipSense, Yama; in Mar 2026 acceleration cohort",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-05/undp_timbuktoo_cohort_1_booklet_version_2_004.pdf",
+   "year": 2025,
    "value": null,
-   "unit": "",
-   "basis": "phase2",
-   "quote": "No programme specifically for deep-tech or science-based ventures found. Checker's checks: (1) UNDP UniPod/timbuktoo: FR search found no Cameroon UniPod; UNDP WACA regional AI bootcamp (UniPod Guinea, Conakry, 3 Dec 2025) participants \"Benin, Chad, Côte d'Ivoire, Gabon, Guinea, Mali, Mauritania, Rwanda, Senegal and Togo\" (no Cameroon). (4) Hub programmes with a deep-tech track: FR search found only general programmes (Scale 32 / Enovation Factory + UNDP; Enovation Factory) and the OIF Congo Basin eco-innovation incubator call (Jan 2026; environmental eco-innovation, no deep tech). Researcher's checks: Africa Prize 2025 and 2026 shortlists (no Cameroon); AAS (no GCA link); SNIA instruments planned only (OECD.AI \"Proposed or under development\"). Technipole Sup'Valor (ENSP incubator, 2009) is a general incubator and already in R31."
+   "unit": "deep-tech programme (qualitative; pan-African, hosted in Ethiopia)",
+   "quote": "timbuktoo ManuTech Hub Cohort One booklet (linked from UNDP Ethiopia 'timbuktoo ManuTech Hub - Meet the first cohort', 'May 27, 2025'; fetched 3 Dec 2026): 'engine for advanced manufacturing and industrial technology'; 'Addis Ababa Ethiopia'; country 'Cameroon': EquipSense ('2023') 'offer plug-and-play IoT sensors with machine-learning analytics', 'At the current growth stage'; Yama Sustainable Agriculture ('2019') 'automating organic-fertiliser production with solar energy and AI-driven nutrient mixing', 'commercial deployments under way'; ETS EAZYTECH AFRICA ('2021') 'fight energy poverty with modular, battery-free solar-and-briquette', 'The firm's MVP is already in the market.' First-cohort page: 'The inaugural timbuktoo ManuTech call drew 639 applications from across Africa'; 'the final 40 standout startups that make up the ManuTech Hub's first cohort'. UNDP Ethiopia 'Moving on to the Acceleration Cohort' ('March 5, 2026', https://www.undp.org/ethiopia/blog/moving-acceleration-cohort): 'startups from 7 countries (Cameroon, DR Congo, Ethiopia, Kenya, Nigeria, Tanzania and Uganda)' (Cameroonian names not given). Ruling 19 (Burundi precedent, same booklet). Phase 2 found no in-country deep-tech programme (no Cameroon UniPod; general programmes only).",
+   "basis": "refresh"
   },
   "51": {
    "row": 51,
@@ -180,11 +180,37 @@
    "unit": "mentors listed for FI Yaoundé programme (current and past, cumulative)",
    "basis": "phase2",
    "quote": "Read 2 Dec 2026. Heading \"Yaounde Mentors\"; label \"Yaounde Spring 2027\"; \"See the list of current and past mentors for the Yaounde program below.\" 57 names, e.g. \"Alphonse Nafack: CEO @ Afriland First Bank Cameroun\"; \"Corine Fonkoue: Chef de projet Entrepreneuriat @ Orange Digital Center\"; \"Catherine Bissama: Intellectual Property Advisor|Accredited OAPI Patent and trademark Attorney @ JING & Partners\"; \"Serge Ntamack: Public Policy and Law Executive @ Cameroon Angels Network\"; \"Vanessa Ongmetana: Head of GICAM SME Development Centre @ GICAM\"; \"Steffe Kenfack: CEO @ African AI Solutions\". Apply page https://fi.co/apply/yaounde: \"Yaounde Spring 2027\", start \"Mar 16, 2027\", \"100% in-person\", \"Intro Deadline\" Dec 15, 2026; \"Join our structured accelerator for weekly mentorship, AI toolkits, and funding introductions.\" Researcher's page https://fi.co/s/yaounde lists 24 'Local support' names (\"top local investors, advisors, and mentors\"), none individually labelled mentor."
+  },
+  "12": {
+   "row": 12,
+   "status": "VERIFIED",
+   "finding": "University–industry R&D collaboration score 36.3, rank 63 (GII 2025)",
+   "note": "Survey indicator; research–industry co-publications 0.7%, rank 111",
+   "source": "https://www.wipo.int/edocs/gii-ranking/2025/cm.pdf",
+   "year": 2025,
+   "value": 36.3,
+   "unit": "GII 2025 indicator 5.2.2 score (0–100)",
+   "quote": "WIPO GII 2025 Cameroon profile (re-fetched by cross-checker 3 Dec 2026): 'Cameroon ranks 116th among the 139 economies featured in the GII 2025.'; '5.2.1 Public research–industry co-publications, % 0.7 111'; '5.2.2 University–industry R&D collaboration† 36.3 63'; '5.2 Innovation linkages 21 87'. The dagger marks a survey indicator. The word 'Moderate' is not printed on the page, so the old label is removed. 'of 139' is not used: the page prints the indicator rank only, not the number of economies with data for it.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "236 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $36.3M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 236,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"CM Cameroon | Central Africa | 236 | 1.8% | $36.3M | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026.",
+   "basis": "refresh"
   }
  },
  "t3": {
   "103": "R&D spending and researcher counts are not reported, resident patenting is minimal (56 resident applications via OAPI, 2025), and funding is thin (US$1M–10M in 2025, Big Deal band; Partech counted US$14M across 3 deals in 2024). Infrastructure is the weakest GII pillar (rank 134), with 46% internet use and no public HPC; about a third of new doctors emigrate.",
   "104": "Medical devices (Himore Medical's Cardiopad), off-grid solar with PAYG technology (upOwa, in which EDF took a majority stake in 2024) and biomedical research (Centre Pasteur, CIRCB) are the nearest deep-tech strengths. ENSPY, the University of Buea and AIMS Cameroon could anchor deep-tech programmes.",
-  "107": "Research-institute budgets under the research ministry (MINRESI, IRAD) and a list of the 18 public research, control and S&T monitoring bodies counted by OACPS (2023), Waspito's status and website, ActivSpaces' current activity, and any deep-tech programmes at ENSPY or Buea."
+  "107": "Research-institute budgets under the research ministry (MINRESI, IRAD) and a list of the 18 public research, control and S&T monitoring bodies counted by OACPS (2023), Waspito's status and website, ActivSpaces' current activity, and any deep-tech programmes at ENSPY or Buea.",
+  "102": "Scientific output is growing, from about 843 S&T articles in 2018 to about 1,547 in 2023, and science and engineering graduates are 31% of all graduates. GII 2025 ranks Cameroon 63rd for university–industry R&D collaboration.",
+  "106": "Nascent: an emerging digital-startup ecosystem without a dedicated national deep-tech pipeline, Startup Act or specialised deep-tech financing; three Cameroonian startups joined the pan-African timbuktoo ManuTech Hub (2025)."
  }
 }

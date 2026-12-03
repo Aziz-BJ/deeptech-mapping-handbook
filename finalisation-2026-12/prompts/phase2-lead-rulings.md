@@ -68,3 +68,9 @@
 
 ## Ruling 21 (3 Dec 2026, Libya R14)
 A statement that only part of an indicator is absent (e.g. "no provision for doctoral students in science, technology or engineering" while non-STEM doctorates exist) is not ABSENT for the whole row, and its value is never 0. Enter VERIFIED with the partial-absence statement as the finding, value null and a qualitative unit, so the clustering input reads the count as missing rather than zero. Full absence (no doctoral provision at all, e.g. Djibouti R14) stays ABSENT.
+
+## Ruling 22 (3 Dec 2026, Seychelles R33/R50 refresh)
+A general statement of absence ("there are no tech hubs or incubators") does not make a row ABSENT, even when it is the newest dated statement, if specific dated evidence shows a named entity operating at about the same time (a 2026 call for applicants, a groundbreaking). The row stays VERIFIED on the specific evidence and the general statement goes in the note. Ruling 20 still applies when the newest evidence is an absence statement and no specific evidence contradicts it.
+
+## Ruling 23 (3 Dec 2026, Botswana R12)
+A qualitative label taken from an index ("Weak", "Strong") may stay in a finding only if the index itself marks it (e.g. the GII country profile's strength/weakness markers for that indicator). Otherwise strip it (Cameroon "Moderate" precedent).

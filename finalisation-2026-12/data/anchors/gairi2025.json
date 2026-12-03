@@ -1,0 +1,1097 @@
+{
+  "index": {
+    "name": "Government AI Readiness Index 2025",
+    "short_name": "GAIRI 2025",
+    "publisher": "Oxford Insights",
+    "edition": "8th edition; version published January 2026, superseding the report published December 2025",
+    "url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+    "url_note": "Mirror copy hosted by the Korean National Assembly Library (accepted under lead ruling 5). Publisher page https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/ could not be fetched in this session (permission prompt unanswered); earlier agents report the official PDF is behind a download form.",
+    "countries_assessed": 195,
+    "structure": "69 Indicators across 14 Dimensions within six core Pillars",
+    "full_rankings_header": "Country Rank Policy Capacity AI Infrastructure Governance Public Sector Adoption Development & Diffusion Resilience",
+    "pillars": [
+      {
+        "name": "Policy Capacity",
+        "table_column_label": "Policy Capacity",
+        "definition": "the government can design and implement effective AI policies aligned with a clear, national policy vision for how AI benefits the country.",
+        "definition_full": "the government can design and implement effective AI policies aligned with a clear, national policy vision for how AI benefits the country. It must demonstrate clear commitment to this policy by assigning resources to this vision and engaging in international cooperation to address AI’s global nature.",
+        "definition_source": "p.10, completes the lead-in \"To the extent that…\" (\"Building: To the extent that…\"); first sentence given in 'definition', whole passage in 'definition_full'"
+      },
+      {
+        "name": "AI Infrastructure",
+        "table_column_label": "AI Infrastructure",
+        "definition": "there is adequate compute capacity and enabling technical infrastructure that the government and other actors can rely on over the long term to develop and use AI.",
+        "definition_full": "there is adequate compute capacity and enabling technical infrastructure that the government and other actors can rely on over the long term to develop and use AI. There is sufficient, high-quality data for working on a wide range of problems using AI that is accessible and flows securely within and across the border.",
+        "definition_source": "p.10, completes the lead-in \"To the extent that…\" (\"Building: To the extent that…\"); first sentence given in 'definition', whole passage in 'definition_full'"
+      },
+      {
+        "name": "Governance",
+        "table_column_label": "Governance",
+        "definition": "the government has clear governance principles that it promotes to shape how AI can be developed and adopted while protecting people’s rights and societal interests.",
+        "definition_full": "the government has clear governance principles that it promotes to shape how AI can be developed and adopted while protecting people’s rights and societal interests. These principles are promoted through its own public sector practices and structures, supporting their wider implementation, and ensuring an adaptive environment for regulatory compliance with respect to AI.",
+        "definition_source": "p.10, completes the lead-in \"To the extent that…\" (\"Building: To the extent that…\"); first sentence given in 'definition', whole passage in 'definition_full'"
+      },
+      {
+        "name": "Public Sector Adoption",
+        "table_column_label": "Public Sector Adoption",
+        "definition": "the government’s digital policy encourages testing how AI can help to solve public sector challenges.",
+        "definition_full": "the government’s digital policy encourages testing how AI can help to solve public sector challenges. Where AI proves effective, the government scales AI solutions, demonstrating this through its e-government delivery capabilities.",
+        "definition_source": "p.10, completes the lead-in \"To the extent that…\" (\"Building: To the extent that…\"); first sentence given in 'definition', whole passage in 'definition_full'"
+      },
+      {
+        "name": "Development & Diffusion",
+        "table_column_label": "Development & Diffusion",
+        "definition": "there is a mature AI sector that can meet the needs of local clients and consumers, and can push forward long-term AI innovation backed up by sufficient human capital to meet the demand for wider AI technology diffusion among industry players, researchers, and civil society who work on AI applications in their domains..",
+        "definition_full": "there is a mature AI sector that can meet the needs of local clients and consumers, and can push forward long-term AI innovation backed up by sufficient human capital to meet the demand for wider AI technology diffusion among industry players, researchers, and civil society who work on AI applications in their domains.",
+        "definition_source": "p.10, completes the lead-in \"To the extent that…\" (\"Building: To the extent that…\"); first sentence given in 'definition', whole passage in 'definition_full'",
+        "name_in_text": "Development and Diffusion",
+        "other_description": "p.24: \"'Development and Diffusion' - the Index pillar measuring human capital, sector maturity and technology diffusion\""
+      },
+      {
+        "name": "Resilience",
+        "table_column_label": "Resilience",
+        "definition": "the government manages the social, economic, and environmental challenges brought by a societal transition towards widespread AI adoption.",
+        "definition_full": "the government manages the social, economic, and environmental challenges brought by a societal transition towards widespread AI adoption. This includes actively monitoring and preparing for new risks to national safety and security as AI development and diffusion progresses.",
+        "definition_source": "p.10, completes the lead-in \"To the extent that…\" (\"Building: To the extent that…\"); first sentence given in 'definition', whole passage in 'definition_full'",
+        "other_description": "p.48: \"This pillar measures how countries are engaging with AI safety and security.\""
+      }
+    ],
+    "pillar_definition_lead_in": "p.10: \"To what extent can a government harness AI to benefit the public? Each Pillar provides us with an answer.\"",
+    "dimensions_note": "14 Dimensions are shown only in Figure 2 (p.9), a graphic; names and pillar assignments are not in the extractable text, and no dimension scores are printed.",
+    "overall_score_note": "The Full Rankings table prints Rank and the six pillar scores only. No overall Index score is printed for any African country anywhere in the report (regional sections pp.38-41 MENA, pp.50-53 Sub-Saharan Africa checked). Overall scores appear only for a few non-African countries in regional text (e.g. p.19 United States 'an overall AI readiness score of 88.36'). The overall score is NOT the simple mean of the six pillars (US pillar mean = 87.68 vs printed 88.36), so it cannot be derived from the table. Footnote 6 (p.59): 'The full dataset can be downloaded on our webpage.' (no URL printed).",
+    "version_note": "p.1: 'This version was published in January 2026. It supersedes the report published in December 2025'. p.59 fn 6: 'Please note that an earlier publication of the Government AI Readiness Index 2025 in December 2025 included incorrect scores and rankings. This report includes updated, validated data.' Press coverage from the December release (e.g. Egypt 51st, Nigeria 72nd) therefore differs from this table (Egypt 52, Nigeria 70).",
+    "regional_context": {
+      "Sub-Saharan Africa": "p.50: 'Global rank: 9th', 'Average score: 29.12'",
+      "Middle East and North Africa": "p.38: 'Global rank: 5th', 'Average score: 45.51'"
+    }
+  },
+  "status": "COMPLETE",
+  "countries": {
+    "MAR": {
+      "printed_name": "Morocco",
+      "rank": 86,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 23.0,
+        "AI Infrastructure": 48.12,
+        "Governance": 78.75,
+        "Public Sector Adoption": 34.9,
+        "Development & Diffusion": 30.81,
+        "Resilience": 39.78
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Morocco 86 23.00 48.12 78.75 34.90 30.81 39.78",
+      "verification": "2 reads agree"
+    },
+    "ZAF": {
+      "printed_name": "South Africa",
+      "rank": 65,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 43.0,
+        "AI Infrastructure": 60.05,
+        "Governance": 76.58,
+        "Public Sector Adoption": 64.93,
+        "Development & Diffusion": 37.28,
+        "Resilience": 40.81
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "South Africa 65 43.00 60.05 76.58 64.93 37.28 40.81",
+      "verification": "2 reads agree"
+    },
+    "EGY": {
+      "printed_name": "Egypt",
+      "rank": 52,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 100.0,
+        "AI Infrastructure": 47.71,
+        "Governance": 67.5,
+        "Public Sector Adoption": 60.07,
+        "Development & Diffusion": 47.68,
+        "Resilience": 61.14
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Egypt 52 100.00 47.71 67.50 60.07 47.68 61.14",
+      "verification": "2 reads agree"
+    },
+    "KEN": {
+      "printed_name": "Kenya",
+      "rank": 68,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 69.0,
+        "AI Infrastructure": 39.17,
+        "Governance": 70.63,
+        "Public Sector Adoption": 62.14,
+        "Development & Diffusion": 35.48,
+        "Resilience": 70.74
+      },
+      "page": "p.63",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Kenya 68 69.00 39.17 70.63 62.14 35.48 70.74",
+      "verification": "2 reads agree"
+    },
+    "NGA": {
+      "printed_name": "Nigeria",
+      "rank": 70,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 80.5,
+        "AI Infrastructure": 39.1,
+        "Governance": 78.13,
+        "Public Sector Adoption": 47.46,
+        "Development & Diffusion": 39.45,
+        "Resilience": 42.66
+      },
+      "page": "p.65",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Nigeria 70 80.50 39.10 78.13 47.46 39.45 42.66",
+      "verification": "2 reads agree"
+    },
+    "SEN": {
+      "printed_name": "Senegal",
+      "rank": 96,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 61.0,
+        "AI Infrastructure": 37.03,
+        "Governance": 63.38,
+        "Public Sector Adoption": 28.47,
+        "Development & Diffusion": 31.39,
+        "Resilience": 36.54
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Senegal 96 61.00 37.03 63.38 28.47 31.39 36.54",
+      "verification": "2 reads agree"
+    },
+    "CIV": {
+      "printed_name": "Côte D'Ivoire",
+      "rank": 95,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 57.5,
+        "AI Infrastructure": 41.21,
+        "Governance": 60.63,
+        "Public Sector Adoption": 19.02,
+        "Development & Diffusion": 27.94,
+        "Resilience": 57.53
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Côte D'Ivoire 95 57.50 41.21 60.63 19.02 27.94 57.53",
+      "verification": "2 reads agree"
+    },
+    "GHA": {
+      "printed_name": "Ghana",
+      "rank": 78,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 53.5,
+        "AI Infrastructure": 46.12,
+        "Governance": 66.25,
+        "Public Sector Adoption": 53.35,
+        "Development & Diffusion": 33.68,
+        "Resilience": 41.81
+      },
+      "page": "p.62",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Ghana 78 53.50 46.12 66.25 53.35 33.68 41.81",
+      "verification": "2 reads agree"
+    },
+    "TUN": {
+      "printed_name": "Tunisia",
+      "rank": 88,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 19.5,
+        "AI Infrastructure": 43.61,
+        "Governance": 59.0,
+        "Public Sector Adoption": 51.19,
+        "Development & Diffusion": 36.68,
+        "Resilience": 36.76
+      },
+      "page": "p.67",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Tunisia 88 19.50 43.61 59.00 51.19 36.68 36.76",
+      "verification": "2 reads agree"
+    },
+    "DZA": {
+      "printed_name": "Algeria",
+      "rank": 89,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 65.5,
+        "AI Infrastructure": 43.12,
+        "Governance": 59.0,
+        "Public Sector Adoption": 26.42,
+        "Development & Diffusion": 33.86,
+        "Resilience": 34.44
+      },
+      "page": "p.59",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Algeria 89 65.50 43.12 59.00 26.42 33.86 34.44",
+      "verification": "2 reads agree"
+    },
+    "SOM": {
+      "printed_name": "Somalia",
+      "rank": 164,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 15.0,
+        "AI Infrastructure": 25.1,
+        "Governance": 25.29,
+        "Public Sector Adoption": 11.21,
+        "Development & Diffusion": 22.33,
+        "Resilience": 29.85
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Somalia 164 15.00 25.10 25.29 11.21 22.33 29.85",
+      "verification": "2 reads agree"
+    },
+    "RWA": {
+      "printed_name": "Rwanda",
+      "rank": 74,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 73.0,
+        "AI Infrastructure": 33.92,
+        "Governance": 78.75,
+        "Public Sector Adoption": 53.62,
+        "Development & Diffusion": 29.36,
+        "Resilience": 55.62
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Rwanda 74 73.00 33.92 78.75 53.62 29.36 55.62",
+      "verification": "2 reads agree"
+    },
+    "ETH": {
+      "printed_name": "Ethiopia",
+      "rank": 91,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 49.5,
+        "AI Infrastructure": 28.45,
+        "Governance": 54.88,
+        "Public Sector Adoption": 44.65,
+        "Development & Diffusion": 38.7,
+        "Resilience": 49.09
+      },
+      "page": "p.62",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Ethiopia 91 49.50 28.45 54.88 44.65 38.70 49.09",
+      "verification": "2 reads agree"
+    },
+    "UGA": {
+      "printed_name": "Uganda",
+      "rank": 113,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 12.0,
+        "AI Infrastructure": 33.92,
+        "Governance": 45.75,
+        "Public Sector Adoption": 70.84,
+        "Development & Diffusion": 20.91,
+        "Resilience": 33.65
+      },
+      "page": "p.67",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Uganda 113 12.00 33.92 45.75 70.84 20.91 33.65",
+      "verification": "2 reads agree"
+    },
+    "MUS": {
+      "printed_name": "Mauritius",
+      "rank": 67,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 65.5,
+        "AI Infrastructure": 48.72,
+        "Governance": 72.5,
+        "Public Sector Adoption": 65.63,
+        "Development & Diffusion": 38.52,
+        "Resilience": 36.76
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Mauritius 67 65.50 48.72 72.50 65.63 38.52 36.76",
+      "verification": "2 reads agree"
+    },
+    "TZA": {
+      "printed_name": "United Republic of Tanzania",
+      "rank": 93,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 15.5,
+        "AI Infrastructure": 34.68,
+        "Governance": 66.25,
+        "Public Sector Adoption": 69.24,
+        "Development & Diffusion": 29.23,
+        "Resilience": 35.98
+      },
+      "page": "p.68",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "United Republic of Tanzania 93 15.50 34.68 66.25 69.24 29.23 35.98",
+      "verification": "2 reads agree"
+    },
+    "NAM": {
+      "printed_name": "Namibia",
+      "rank": 110,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 19.5,
+        "AI Infrastructure": 34.85,
+        "Governance": 52.88,
+        "Public Sector Adoption": 44.8,
+        "Development & Diffusion": 28.21,
+        "Resilience": 47.15
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Namibia 110 19.50 34.85 52.88 44.80 28.21 47.15",
+      "verification": "2 reads agree"
+    },
+    "ZMB": {
+      "printed_name": "Zambia",
+      "rank": 82,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 53.5,
+        "AI Infrastructure": 35.25,
+        "Governance": 61.25,
+        "Public Sector Adoption": 53.49,
+        "Development & Diffusion": 30.08,
+        "Resilience": 50.11
+      },
+      "page": "p.68",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Zambia 82 53.50 35.25 61.25 53.49 30.08 50.11",
+      "verification": "2 reads agree"
+    },
+    "ZWE": {
+      "printed_name": "Zimbabwe",
+      "rank": 126,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 12.0,
+        "AI Infrastructure": 29.37,
+        "Governance": 53.0,
+        "Public Sector Adoption": 27.63,
+        "Development & Diffusion": 23.0,
+        "Resilience": 31.45
+      },
+      "page": "p.68",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Zimbabwe 126 12.00 29.37 53.00 27.63 23.00 31.45",
+      "verification": "2 reads agree"
+    },
+    "BWA": {
+      "printed_name": "Botswana",
+      "rank": 109,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 19.5,
+        "AI Infrastructure": 40.13,
+        "Governance": 60.63,
+        "Public Sector Adoption": 39.11,
+        "Development & Diffusion": 27.83,
+        "Resilience": 32.04
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Botswana 109 19.50 40.13 60.63 39.11 27.83 32.04",
+      "verification": "2 reads agree"
+    },
+    "CMR": {
+      "printed_name": "Cameroon",
+      "rank": 116,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 34.5,
+        "AI Infrastructure": 34.92,
+        "Governance": 53.75,
+        "Public Sector Adoption": 22.49,
+        "Development & Diffusion": 29.23,
+        "Resilience": 39.93
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Cameroon 116 34.50 34.92 53.75 22.49 29.23 39.93",
+      "verification": "2 reads agree"
+    },
+    "MWI": {
+      "printed_name": "Malawi",
+      "rank": 149,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 23.0,
+        "AI Infrastructure": 28.7,
+        "Governance": 37.88,
+        "Public Sector Adoption": 5.78,
+        "Development & Diffusion": 18.57,
+        "Resilience": 35.6
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Malawi 149 23.00 28.70 37.88 5.78 18.57 35.60",
+      "verification": "2 reads agree"
+    },
+    "COD": {
+      "printed_name": "Democratic Republic of the Congo",
+      "rank": 144,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 23.0,
+        "AI Infrastructure": 19.98,
+        "Governance": 46.75,
+        "Public Sector Adoption": 17.58,
+        "Development & Diffusion": 23.45,
+        "Resilience": 28.09
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Democratic Republic of the Congo 144 23.00 19.98 46.75 17.58 23.45 28.09",
+      "verification": "2 reads agree"
+    },
+    "MOZ": {
+      "printed_name": "Mozambique",
+      "rank": 161,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 8.0,
+        "AI Infrastructure": 29.21,
+        "Governance": 30.79,
+        "Public Sector Adoption": 21.2,
+        "Development & Diffusion": 11.46,
+        "Resilience": 35.42
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Mozambique 161 8.00 29.21 30.79 21.20 11.46 35.42",
+      "verification": "2 reads agree"
+    },
+    "MDG": {
+      "printed_name": "Madagascar",
+      "rank": 168,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 27.37,
+        "Governance": 30.16,
+        "Public Sector Adoption": 30.87,
+        "Development & Diffusion": 11.93,
+        "Resilience": 19.54
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Madagascar 168 0.00 27.37 30.16 30.87 11.93 19.54",
+      "verification": "2 reads agree"
+    },
+    "BEN": {
+      "printed_name": "Benin",
+      "rank": 90,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 61.0,
+        "AI Infrastructure": 26.99,
+        "Governance": 61.25,
+        "Public Sector Adoption": 63.05,
+        "Development & Diffusion": 26.89,
+        "Resilience": 34.9
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Benin 90 61.00 26.99 61.25 63.05 26.89 34.90",
+      "verification": "2 reads agree"
+    },
+    "TGO": {
+      "printed_name": "Togo",
+      "rank": 124,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 16.0,
+        "AI Infrastructure": 32.13,
+        "Governance": 55.0,
+        "Public Sector Adoption": 41.04,
+        "Development & Diffusion": 12.04,
+        "Resilience": 35.37
+      },
+      "page": "p.67",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Togo 124 16.00 32.13 55.00 41.04 12.04 35.37",
+      "verification": "2 reads agree"
+    },
+    "BFA": {
+      "printed_name": "Burkina Faso",
+      "rank": 127,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 23.0,
+        "AI Infrastructure": 23.39,
+        "Governance": 48.13,
+        "Public Sector Adoption": 48.35,
+        "Development & Diffusion": 15.03,
+        "Resilience": 30.78
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Burkina Faso 127 23.00 23.39 48.13 48.35 15.03 30.78",
+      "verification": "2 reads agree"
+    },
+    "MLI": {
+      "printed_name": "Mali",
+      "rank": 152,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 4.0,
+        "AI Infrastructure": 29.54,
+        "Governance": 38.0,
+        "Public Sector Adoption": 26.67,
+        "Development & Diffusion": 18.12,
+        "Resilience": 17.64
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Mali 152 4.00 29.54 38.00 26.67 18.12 17.64",
+      "verification": "2 reads agree"
+    },
+    "NER": {
+      "printed_name": "Niger",
+      "rank": 184,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 18.43,
+        "Governance": 38.92,
+        "Public Sector Adoption": 16.35,
+        "Development & Diffusion": 9.19,
+        "Resilience": 22.46
+      },
+      "page": "p.65",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Niger 184 0.00 18.43 38.92 16.35 9.19 22.46",
+      "verification": "2 reads agree"
+    },
+    "CPV": {
+      "printed_name": "Cabo Verde",
+      "rank": 122,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 15.5,
+        "AI Infrastructure": 35.0,
+        "Governance": 35.49,
+        "Public Sector Adoption": 66.55,
+        "Development & Diffusion": 11.59,
+        "Resilience": 36.58
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Cabo Verde 122 15.50 35.00 35.49 66.55 11.59 36.58",
+      "verification": "2 reads agree"
+    },
+    "SYC": {
+      "printed_name": "Seychelles",
+      "rank": 140,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 8.0,
+        "AI Infrastructure": 43.75,
+        "Governance": 39.66,
+        "Public Sector Adoption": 26.98,
+        "Development & Diffusion": 11.77,
+        "Resilience": 25.67
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Seychelles 140 8.00 43.75 39.66 26.98 11.77 25.67",
+      "verification": "2 reads agree"
+    },
+    "LBY": {
+      "printed_name": "Libya",
+      "rank": 134,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 39.0,
+        "AI Infrastructure": 43.8,
+        "Governance": 24.88,
+        "Public Sector Adoption": 2.09,
+        "Development & Diffusion": 18.88,
+        "Resilience": 47.61
+      },
+      "page": "p.63",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Libya 134 39.00 43.80 24.88 2.09 18.88 47.61",
+      "verification": "2 reads agree"
+    },
+    "SDN": {
+      "printed_name": "Sudan",
+      "rank": 186,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 24.5,
+        "Governance": 17.36,
+        "Public Sector Adoption": 14.55,
+        "Development & Diffusion": 11.97,
+        "Resilience": 23.02
+      },
+      "page": "p.67",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Sudan 186 0.00 24.50 17.36 14.55 11.97 23.02",
+      "verification": "2 reads agree"
+    },
+    "AGO": {
+      "printed_name": "Angola",
+      "rank": 141,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 15.5,
+        "AI Infrastructure": 30.77,
+        "Governance": 53.03,
+        "Public Sector Adoption": 29.51,
+        "Development & Diffusion": 14.14,
+        "Resilience": 19.35
+      },
+      "page": "p.59",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Angola 141 15.50 30.77 53.03 29.51 14.14 19.35",
+      "verification": "2 reads agree"
+    },
+    "GAB": {
+      "printed_name": "Gabon",
+      "rank": 133,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 16.0,
+        "AI Infrastructure": 35.19,
+        "Governance": 51.25,
+        "Public Sector Adoption": 16.48,
+        "Development & Diffusion": 20.37,
+        "Resilience": 27.58
+      },
+      "page": "p.62",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Gabon 133 16.00 35.19 51.25 16.48 20.37 27.58",
+      "verification": "2 reads agree"
+    },
+    "COG": {
+      "printed_name": "Congo",
+      "rank": 178,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 12.0,
+        "AI Infrastructure": 22.41,
+        "Governance": 31.49,
+        "Public Sector Adoption": 3.89,
+        "Development & Diffusion": 17.8,
+        "Resilience": 20.39
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Congo 178 12.00 22.41 31.49 3.89 17.80 20.39",
+      "verification": "2 reads agree"
+    },
+    "SLE": {
+      "printed_name": "Sierra Leone",
+      "rank": 175,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 27.5,
+        "AI Infrastructure": 25.64,
+        "Governance": 15.92,
+        "Public Sector Adoption": 15.28,
+        "Development & Diffusion": 10.91,
+        "Resilience": 31.16
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Sierra Leone 175 27.50 25.64 15.92 15.28 10.91 31.16",
+      "verification": "2 reads agree"
+    },
+    "LBR": {
+      "printed_name": "Liberia",
+      "rank": 189,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 8.0,
+        "AI Infrastructure": 27.05,
+        "Governance": 3.5,
+        "Public Sector Adoption": 24.92,
+        "Development & Diffusion": 9.77,
+        "Resilience": 13.85
+      },
+      "page": "p.63",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Liberia 189 8.00 27.05 3.50 24.92 9.77 13.85",
+      "verification": "2 reads agree"
+    },
+    "GMB": {
+      "printed_name": "Gambia (Republic of The)",
+      "rank": 153,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 15.5,
+        "AI Infrastructure": 32.99,
+        "Governance": 37.79,
+        "Public Sector Adoption": 15.32,
+        "Development & Diffusion": 10.31,
+        "Resilience": 33.01
+      },
+      "page": "p.62",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Gambia (Republic of The) 153 15.50 32.99 37.79 15.32 10.31 33.01",
+      "verification": "2 reads agree"
+    },
+    "GIN": {
+      "printed_name": "Guinea",
+      "rank": 183,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 4.0,
+        "AI Infrastructure": 28.91,
+        "Governance": 20.63,
+        "Public Sector Adoption": 6.01,
+        "Development & Diffusion": 11.63,
+        "Resilience": 32.79
+      },
+      "page": "p.62",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Guinea 183 4.00 28.91 20.63 6.01 11.63 32.79",
+      "verification": "2 reads agree"
+    },
+    "MRT": {
+      "printed_name": "Mauritania",
+      "rank": 138,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 34.5,
+        "AI Infrastructure": 28.63,
+        "Governance": 40.53,
+        "Public Sector Adoption": 30.05,
+        "Development & Diffusion": 16.0,
+        "Resilience": 23.85
+      },
+      "page": "p.64",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Mauritania 138 34.50 28.63 40.53 30.05 16.00 23.85",
+      "verification": "2 reads agree"
+    },
+    "BDI": {
+      "printed_name": "Burundi",
+      "rank": 185,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 11.5,
+        "AI Infrastructure": 16.63,
+        "Governance": 11.63,
+        "Public Sector Adoption": 36.43,
+        "Development & Diffusion": 12.19,
+        "Resilience": 16.62
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Burundi 185 11.50 16.63 11.63 36.43 12.19 16.62",
+      "verification": "2 reads agree"
+    },
+    "DJI": {
+      "printed_name": "Djibouti",
+      "rank": 148,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 11.5,
+        "AI Infrastructure": 37.67,
+        "Governance": 12.26,
+        "Public Sector Adoption": 26.8,
+        "Development & Diffusion": 22.81,
+        "Resilience": 23.89
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Djibouti 148 11.50 37.67 12.26 26.80 22.81 23.89",
+      "verification": "2 reads agree"
+    },
+    "COM": {
+      "printed_name": "Comoros",
+      "rank": 171,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 7.5,
+        "AI Infrastructure": 31.82,
+        "Governance": 10.24,
+        "Public Sector Adoption": 34.47,
+        "Development & Diffusion": 10.01,
+        "Resilience": 27.53
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Comoros 171 7.50 31.82 10.24 34.47 10.01 27.53",
+      "verification": "2 reads agree"
+    },
+    "ERI": {
+      "printed_name": "Eritrea",
+      "rank": 193,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 25.35,
+        "Governance": 6.67,
+        "Public Sector Adoption": 0.0,
+        "Development & Diffusion": 15.96,
+        "Resilience": 13.69
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Eritrea 193 0.00 25.35 6.67 0.00 15.96 13.69",
+      "verification": "2 reads agree"
+    },
+    "SSD": {
+      "printed_name": "South Sudan",
+      "rank": 194,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 24.39,
+        "Governance": 4.63,
+        "Public Sector Adoption": 1.88,
+        "Development & Diffusion": 11.43,
+        "Resilience": 22.73
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "South Sudan 194 0.00 24.39 4.63 1.88 11.43 22.73",
+      "verification": "2 reads agree"
+    },
+    "TCD": {
+      "printed_name": "Chad",
+      "rank": 182,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 20.51,
+        "Governance": 48.67,
+        "Public Sector Adoption": 4.53,
+        "Development & Diffusion": 10.1,
+        "Resilience": 26.76
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Chad 182 0.00 20.51 48.67 4.53 10.10 26.76",
+      "verification": "2 reads agree"
+    },
+    "CAF": {
+      "printed_name": "Central African Republic",
+      "rank": 192,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 11.5,
+        "AI Infrastructure": 22.64,
+        "Governance": 2.25,
+        "Public Sector Adoption": 13.91,
+        "Development & Diffusion": 9.56,
+        "Resilience": 11.77
+      },
+      "page": "p.60",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Central African Republic 192 11.50 22.64 2.25 13.91 9.56 11.77",
+      "verification": "2 reads agree"
+    },
+    "GNQ": {
+      "printed_name": "Equatorial Guinea",
+      "rank": 187,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 28.09,
+        "Governance": 18.86,
+        "Public Sector Adoption": 2.85,
+        "Development & Diffusion": 12.67,
+        "Resilience": 27.29
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Equatorial Guinea 187 0.00 28.09 18.86 2.85 12.67 27.29",
+      "verification": "2 reads agree"
+    },
+    "STP": {
+      "printed_name": "Sao Tome and Principe",
+      "rank": 180,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 0.0,
+        "AI Infrastructure": 29.52,
+        "Governance": 27.86,
+        "Public Sector Adoption": 15.63,
+        "Development & Diffusion": 10.03,
+        "Resilience": 19.58
+      },
+      "page": "p.66",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Sao Tome and Principe 180 0.00 29.52 27.86 15.63 10.03 19.58",
+      "verification": "2 reads agree"
+    },
+    "GNB": {
+      "printed_name": "Guinea Bissau",
+      "rank": 195,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 4.0,
+        "AI Infrastructure": 23.24,
+        "Governance": 10.11,
+        "Public Sector Adoption": 2.02,
+        "Development & Diffusion": 10.5,
+        "Resilience": 14.66
+      },
+      "page": "p.62",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Guinea Bissau 195 4.00 23.24 10.11 2.02 10.50 14.66",
+      "verification": "2 reads agree"
+    },
+    "SWZ": {
+      "printed_name": "Eswatini",
+      "rank": 137,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 16.0,
+        "AI Infrastructure": 35.45,
+        "Governance": 42.99,
+        "Public Sector Adoption": 34.88,
+        "Development & Diffusion": 10.61,
+        "Resilience": 29.06
+      },
+      "page": "p.61",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Eswatini 137 16.00 35.45 42.99 34.88 10.61 29.06",
+      "verification": "2 reads agree"
+    },
+    "LSO": {
+      "printed_name": "Lesotho",
+      "rank": 131,
+      "of": 195,
+      "overall": null,
+      "overall_note": "not printed in Full Rankings table (pillar scores only); no regional-section score found",
+      "pillars": {
+        "Policy Capacity": 34.5,
+        "AI Infrastructure": 28.79,
+        "Governance": 38.79,
+        "Public Sector Adoption": 36.83,
+        "Development & Diffusion": 17.59,
+        "Resilience": 25.63
+      },
+      "page": "p.63",
+      "source_url": "https://nsp.nanet.go.kr/nsp-data/plan/doc/20260223/202602231041504921.pdf",
+      "row_as_printed": "Lesotho 131 34.50 28.79 38.79 36.83 17.59 25.63",
+      "verification": "2 reads agree"
+    }
+  }
+}

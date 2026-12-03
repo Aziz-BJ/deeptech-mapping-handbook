@@ -135,15 +135,15 @@
   },
   "21": {
    "row": 21,
-   "status": "NOT-FOUND",
-   "finding": "",
-   "note": "Not found after full source check (Dec 2026)",
-   "source": "",
-   "year": null,
-   "value": null,
-   "unit": "",
-   "basis": "phase2",
-   "quote": ""
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: Guinea Bissau Business Angel Association (2026)",
+   "note": "Bissau-based; ABAN directory miscodes its country; activity undocumented",
+   "source": "https://abanangels.org/wp-content/uploads/2026/07/ABAN-Final-SnapshotJan-June-2026.pdf",
+   "year": 2026,
+   "value": 1,
+   "unit": "angel networks (ABAN member listing)",
+   "quote": "ABAN '2026 Progress Snapshot' ('January - June'), re-fetched 3 Dec 2026, list under 'Countries reached': \"Guinea Angel Investor Network (GAIN)\" / \"Guinea Bissau Business Angel Association\" / \"Accra Angels Network\" (no separate Guinea-Bissau country label). ABAN directory (https://abanangels.org/aban-network-directory/), re-fetched: \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; country filter 'Ghana 4', 'Guinea 1', 'Guinea Bissau 0'; city filter 'Accra 3', 'Bissau 1', 'Conakry 1'. Phase 2 API record (id 559, coded network_country-ghana, network_city-bissau) UNVERIFIABLE in this pass (wp-json permission block); 'Ghana' therefore left out of the note.",
+   "basis": "refresh"
   },
   "22": {
    "row": 22,
@@ -196,14 +196,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "1 tracked startup (StartupList Africa, 2026)",
+   "finding": "1 tracked startup (StartupList Africa, Dec 2026)",
    "note": "Edtech Nha Scola, no rounds; StartupBlink lists 0 startups",
-   "source": "https://www.startuplist.africa/countries/guinea-bissau",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 1,
-   "unit": "tracked startups",
-   "basis": "phase2",
-   "quote": "\"StartupList Africa tracks 1 Guinea Bissau startup.\" Nha Scola (Bissau, Guinea-Bissau), edtech; no rounds"
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"GW Guinea Bissau | West Africa | 1 | 0.0% | Not disclosed |\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used). Note: Phase 2 (country page): Nha Scola (Bissau, Guinea-Bissau), edtech; no rounds. StartupBlink 0 is from the current R27 cell.",
+   "basis": "refresh"
   },
   "34": {
    "row": 34,
@@ -268,6 +268,6 @@
  },
  "t3": {
   "103": "Funding is near-absent with no verified investors, only small donor grants (EU IDEA FIN up to €5,000) and contest prizes; higher education is small (UAC plus private universities such as Lusófona) and the business climate weak (WGI regulatory quality -1.23, 2025).",
-  "107": "Implementation of ENTD.GW 2025–2030 under the transitional government formed after the 26 Nov 2025 military takeover; current UAC and INEP research capacity (latest evidence 2014); angel networks, investors, exits and deeptech programmes (none found in Dec 2026)."
+  "107": "Implementation of ENTD.GW 2025–2030 under the transitional government formed after the 26 Nov 2025 military takeover; current UAC and INEP research capacity (latest evidence 2014); activity of the one ABAN-listed angel network; investors, exits and deeptech programmes (none found in Dec 2026)."
  }
 }

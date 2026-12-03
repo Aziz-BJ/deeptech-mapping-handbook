@@ -108,6 +108,18 @@
    "unit": "sector adoption evidence (qualitative)",
    "basis": "phase2",
    "quote": "GSMA 'Driving digital transformation of the economy in Malawi' p.25: \"IoT solutions are starting to be used by companies in Malawi\"; \"Illovo Sugar Malawi uses AI, IoT sensors and energy-monitoring systems for mill production and safety.\" p.27: \"there are low scores for mobile commerce, AI and innovation, tech startups, and IOT\"; \"a low score for digital business pillar of 14\". Press release dated \"Thursday 20 August, 2026\"."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "40 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $67M across 12 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/malawi",
+   "year": 2026,
+   "value": 40,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 40 Malawi startups, which have raised $67M across 12 rounds. 14 investors have backed them.\" (StartupList Africa, “Startups in Malawi”, updated 3 Dec 2026; matches index row \"MW Malawi | Southern Africa | 40 | 0.3% | $67M | SaaS\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
   }
  },
  "t3": {}

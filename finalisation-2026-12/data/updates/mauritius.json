@@ -108,6 +108,18 @@
    "unit": "",
    "basis": "phase2",
    "quote": "n/a. Checker's own checks (3 Dec 2026): Big Deal 2025ir2 (13 Jan 2026) has no Mauritius mention and no exit/M&A/IPO text; StartupBlink Mauritius page client_error; EN press search (Mauritian startup acquired 2025-2026) found only Mauritius-as-buyer and services deals; FR search resolved DiliTrust-PROmeeting (product line of a 20-year-old IT firm, 2022). No page states zero exits for Mauritius, so not ABSENT."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "84 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $827.8M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 84,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"MU Mauritius | Southern Africa | 84 | 0.6% | $827.8M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026.",
+   "basis": "refresh"
   }
  },
  "t3": {

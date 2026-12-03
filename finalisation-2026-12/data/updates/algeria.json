@@ -112,14 +112,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "2,300 labelled startups of 7,800+ registered on Startup.dz (2025)",
-   "note": "All sectors; same 2,300 reported Jul 2024; StartupList tracks 58 (2026)",
-   "source": "https://www.tsa-algerie.com/du-nouveau-pour-les-startups-en-algerie-ce-qui-change/",
-   "year": 2025,
-   "value": 2300,
-   "unit": "startups holding the Startup label (all sectors)",
-   "basis": "phase2",
-   "quote": "TSA, Badreddine Khris, 14 décembre 2025: 'Selon les statistiques officielles, plus de 7.800 startups se sont enregistrées sur la plateforme dédiée (Startup.dz), dont 2.300 bénéficiant du label « Start-up »'. Launchbaseafrica 18 Jul 2024: 'over 2,300 startups have now been officially labelled'. StartupList Africa (updated 2 Dec 2026): 'StartupList Africa tracks 58 Algeria startups'."
+   "finding": "58 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; 2,300 labelled startups on Startup.dz (2025)",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 58,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"DZ Algeria | North Africa | 58 | 0.4% | $288.8M | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026. Note: TSA, Badreddine Khris, 14 décembre 2025: 'Selon les statistiques officielles, plus de 7.800 startups se sont enregistrées sur la plateforme dédiée (Startup.dz), dont 2.300 bénéficiant du label « Start-up »'.",
+   "basis": "refresh"
   },
   "45": {
    "row": 45,
@@ -144,6 +144,42 @@
    "unit": "projects to be selected (2nd edition, stated aim)",
    "basis": "phase2",
    "quote": "CERIST: 'Applications are now open for the second edition of the Aljazair Builders program.'; 'an initiative dedicated to discovering, mentoring, and developing innovative projects'; 'Receive advice and mentorship from experts and specialists'; 'select and support 100 innovative projects'; 'before June 12, 2026'. Endeavor local offices: 'Endeavor Tunisia launched in 2017 and supports high-impact entrepreneurs in Tunisia and Algeria.' ITWeb 24 Jun 2026: 'access to early-stage funding, mentorship and market networks remains a challenge for many entrepreneurs'."
+  },
+  "50": {
+   "row": 50,
+   "status": "VERIFIED",
+   "finding": "Over 100 university incubators nationwide (minister, Jan 2026)",
+   "note": "124-incubator national network activated by Feb 2026; economist Lamiri: 'only 15' (2025)",
+   "source": "https://algerie-eco.com/?p=234807",
+   "year": 2026,
+   "value": 100,
+   "unit": "university incubators (lower bound, 'plus de 100')",
+   "quote": "algerie-eco, 'Start-up : Remise de prix aux cinq meilleurs incubateurs à l'échelle nationale', Rédaction AE, credit APS, 26 janvier 2026, re-fetched by checker 3 Dec 2026: Minister of the Knowledge Economy, Start-ups and Micro-enterprises Noureddine Ouadah announced 'le lancement prochain d'un réseau national d'incubateurs universitaires', 'rappelant que le pays compte plus de 100 incubateurs universitaires'. Note sources: (1) MENA Startup Digest, 25 Feb 2026, 'Algeria Launches National Network of 124 University Incubators to Boost Startup Ecosystem' (https://menastartupdigest.com/?p=31574), checker fetch 3 Dec 2026: 'The network already comprises 124 university business incubators and 117 entrepreneurship development centers'; the network was 'officially activated' (cites mesrs.dz and Echorouk). Corroborating count: We Are Tech Africa, Samira Njoya, 26 Jun 2025 (https://www.wearetech.africa/en/fils-uk/news/tech/algeria-targets-20-000-startups-by-2029-through-university-incubators): '124 incubators are currently active within Algeria's higher education and research institutions.' (2) GTAI, Verena Matschoß, 03.06.2025 (https://www.gtai.de/de/trade/algerien/specials/start-up-oekosystem-in-algerien-waechst-1898912), checker fetch 3 Dec 2026: Abdelhak Lamiri, KAS study April 2025: 'Heute haben wir nur 15 Inkubatoren im Land, es bräuchte mindestens 1.000, um die Entwicklung des Landes sicherzustellen.' Old cell basis (launchbaseafrica, Jul 2024, researcher fetch): 'the creation of 104 entrepreneurial support centers designed to nurture small businesses' (auto-entrepreneur drive; never called incubators).",
+   "basis": "refresh"
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Over 15% of Algerian startups founded by diaspora (Dec 2025 statement)",
+   "note": "Stated by state secretary for the national community abroad",
+   "source": "https://algerie-eco.com/?p=232020",
+   "year": 2025,
+   "value": 15,
+   "unit": "% of startups founded by diaspora (lower bound, 'plus de 15 %')",
+   "quote": "algerie-eco, 'Algérie : plus de 15 % des start-up fondées par la diaspora', Rédaction AE, 8 décembre 2025, re-fetched by checker 3 Dec 2026: Sofiane Chaib, Secretary of State in charge of the National Community Abroad, closing the 'Journée de la communauté' of the 4th African Startup Conference (Algiers, 6–8 Dec 2025): 'plus de « 15 % des start-up algériennes ont été fondées par des Algériens de la diaspora »'. Same official, GTAI 03.06.2025: 'entfallen rund 15 Prozent der Start-ups auf Algerierinnen und Algerier, die im Ausland leben.' Conflicting press report (synthesis only): TSA 14 Dec 2025, 20%.",
+   "basis": "refresh"
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "ENSIA incubator supports applied AI projects, especially smart agriculture",
+   "note": "ASF–CERIST–Deep Minds national deep-tech incubation programme agreed Jun 2025, to be launched",
+   "source": "https://unctad.org/system/files/non-official-document/cstd2025-26_ai_c01_algeria_en.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "programme (qualitative)",
+   "quote": "UNCTAD CSTD 2025-26, 'Contribution by Algeria to the CSTD 2025-2026 priority theme on Science, Technology and Innovation in the age of AI', 17 Nov 2025, re-fetched by checker 3 Dec 2026: 'The second mechanism focuses on university incubators, which support the development of AI and data-focused startups'; 'A notable example is the incubator at the National School of Artificial Intelligence, which supports applied projects,' 'especially in smart agriculture and other priority sectors.' Note source: algerie-eco, Rédaction AE, 2 juin 2025 (https://algerie-eco.com/2025/06/02/partenariat-asf-cerist-deep-minds-mobiliser-600-millions-pour-accelerer-1-000-projets-technologiques-dici-2029/), re-fetched by checker: 'Une convention de partenariat tripartite a été signée, dimanche à Alger, entre le Fonds algérien des start-up (Algerian Startup Fund -ASF), le Centre de recherche sur l'information scientifique et technique (CERIST) et l'entreprise Deep Minds en vue de lancer un programme national d'incubation et d'accélération des projets technologiques émergents'; 'notamment en matière de deep tech et d'innovations futurs'. No launch reported. CERIST/DeepMinds press release 28 May 2025 (researcher fetch): 'will co-develop and scale transformative deep tech programs'.",
+   "basis": "refresh"
   }
  },
  "t3": {

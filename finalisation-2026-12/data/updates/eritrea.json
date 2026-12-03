@@ -184,14 +184,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "0 startups listed (StartupList Africa, 2026)",
+   "finding": "0 startups listed (StartupList Africa, Dec 2026)",
    "note": "One of 3 African countries with none listed (Dec 2026)",
    "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 0,
-   "unit": "startups listed (StartupList Africa)",
-   "quote": "51 of Africa's 54 countries have at least one startup listed. 3 have none yet. (Eritrea not in the 51-country table; missing: Comoros, Eritrea, São Tomé and Príncipe)",
-   "basis": "phase2"
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"51 of Africa's 54 countries have at least one startup listed.\" \"3 have none yet.\" (StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026). The 51-row table was checked: no row for Comoros, Eritrea or São Tomé and Príncipe.",
+   "basis": "refresh"
   },
   "30": {
    "row": 30,

@@ -216,6 +216,18 @@
    "unit": "active mentors (Endeavor South Africa; page metadata modified 2023-09-21)",
    "basis": "phase2",
    "quote": "southafrica.endeavor.org/about-us (metadata modified 2023-09-21; footer \"© 2026\"): \"has enlisted the support of 165 active mentors who provide rich expertise in a variety of industries.\"; \"Since its launch, Endeavor South Africa has selected 97 Entrepreneurs, leading 73 companies\"; \"Endeavor South Africa opened its offices in 2004.\" startupgrind.com/cape-town: \"14828 members\"; \"mingle with potential mentors and investors\"; next event 28 Jan 2027."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "2,392 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; StartupBlink 2026 tracks 1,252 (#52 globally)",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 2392,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"ZA South Africa | Southern Africa | 2,392 | 18.5% | $14.0B | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: fetched 3 Dec 2026 it served an older snapshot, old template titled \"South Africa startups | StartupList Africa\", no \"tracks\" sentence, no updated date. Note: Note fact from current R27 cell: \"1,252 startups tracked (StartupBlink 2026)\" / \"#52 globally\" (https://www.startupblink.com/startup-ecosystem/south-africa).",
+   "basis": "refresh"
   }
  },
  "t3": {

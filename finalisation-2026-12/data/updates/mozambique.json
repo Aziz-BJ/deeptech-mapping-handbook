@@ -144,6 +144,18 @@
    "unit": "% of Mozambican CEOs (n=38) expecting AI in business processes, workflows and tech platforms within 3 years",
    "quote": "PwC 28.º CEO Survey – Moçambique, \"Janeiro 2025\"; \"38 respostas em Moçambique\"; p.6 \"Para os próximos três anos, 26% dos CEO em Moçambique esperam integrar a IA na estratégia de negócios principal\" … \"61% acreditam que ela será utilizada em processos e fluxos de trabalho empresariais e plataformas tecnológicas\"; p.7 \"Previsões de integração da IA nos próximos 3 anos\". Note: US ITA CCG Mozambique Digital Economy (2026-04-08) \"traditional businesses are slow to adopt digital technologies\"",
    "basis": "phase2"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "49 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $6.7M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 49,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"MZ Mozambique | Southern Africa | 49 | 0.4% | $6.7M | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: fetched 3 Dec 2026 it served an older snapshot, old template titled \"Mozambique\", no \"tracks\" sentence, no updated date.",
+   "basis": "refresh"
   }
  },
  "t3": {

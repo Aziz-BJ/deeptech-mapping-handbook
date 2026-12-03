@@ -100,14 +100,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "~42 tracked startups (StartupList Africa, 2026)",
+   "finding": "42 tracked startups (StartupList Africa, Dec 2026)",
    "note": "All tech sectors, incl. bank Oragroup; not deep-tech only",
-   "source": "https://www.startuplist.africa/countries/togo",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 42,
-   "unit": "tracked startups (StartupList Africa, all tech sectors)",
-   "basis": "phase2",
-   "quote": "'StartupList Africa tracks 42 Togo startups, which have raised $192.8M across 23 rounds.' '35 investors have backed them.' Citation 'updated 2 Dec 2026'. Visible list includes Oragroup SA (banking), Gozem, Ohana Africa, CVReady (AI CV scoring), ALIA (AI/language data). US$192.8M is cumulative (not R23). Replaces Tracxn-derived '300+ registered startups'."
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"TG Togo | West Africa | 42 | 0.3% | $192.8M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026. Note: Phase 2 (country page, updated 2 Dec 2026): visible list includes Oragroup SA (banking), Gozem, Ohana Africa, CVReady (AI CV scoring), ALIA (AI/language data).",
+   "basis": "refresh"
   },
   "44": {
    "row": 44,
@@ -156,6 +156,18 @@
    "unit": "programme mentoring (qualitative)",
    "basis": "phase2",
    "quote": "CIO Mag, 13 Aug 2022: 'cette 1ère édition de la startup challenge de Moov Africa Togo'; 'Trois d'entre eux seront retenus pour être accompagnés dans leur maturation.'; coordinator: 'de l'accompagnement en termes de formations' and 'du mentoring d'experts de leurs domaines respectifs'. No mentors named or counted. Startup Grind Lomé: 309 members, no organisers, no local events (not a standing network)."
+  },
+  "21": {
+   "row": 21,
+   "status": "VERIFIED",
+   "finding": "1 ABAN-listed angel network: TOGOBAN (2026)",
+   "note": "Branch launched in Lomé by commerce minister (Mar 2024); members unpublished",
+   "source": "https://abanangels.org/wp-content/uploads/2026/07/ABAN-Final-SnapshotJan-June-2026.pdf",
+   "year": 2026,
+   "value": 1,
+   "unit": "angel networks (ABAN member listing)",
+   "quote": "ABAN '2026 Progress Snapshot' ('January - June'), re-fetched 3 Dec 2026, list under 'Countries reached' (country label TOGO): \"Togo Business Angel Network(TOGOBAN)\". ABAN directory (https://abanangels.org/aban-network-directory/), re-fetched: \"ABAN is a thriving community with 75 member networks spanning 37 African countries and the diaspora.\"; filters 'Togo 1', 'Lome 1'. Note fact: republicoftogo.com 'Investisseurs providentiels', 31 Mars 2024 (https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/investisseurs-providentiels), re-fetched: \"La branche togolaise baptisée 'TOGOBAN' a été lancée samedi à Lomé\" \"par Rose Kayi Mivedor-Sambiani, la ministre du Commerce.\" 2018 launch year NOT used: the Oct 2018 Disrupt Africa article body could not be read (old.disruptafrica.com permission block), so TOGOBAN is not confirmed as the 2018 group.",
+   "basis": "refresh"
   }
  },
  "t3": {

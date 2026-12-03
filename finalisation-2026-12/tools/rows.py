@@ -22,6 +22,8 @@ BANNED_DOMAINS = (
     "jgmust-edu.org", "innosl.com", "smartpredict.ai", "keamedicals.com",
     "varriwa.com", "frim.org.mw", "udsn.cg", "ibapgbissau.org", "anader.ci",
     "iend.org", "comesa.int", "techgistafrica.com", "www.csir.org.gh", "konza.go.ke", "algeriatech.news", "uncst.go.ug", "afri-carrieres.com",
+    "ansi.ne",  # SEO-cloaked spam shown to search crawlers (Dec 2026)
+    "nstc.org.zm",  # canonical and menu links redirected to ushort.org (Dec 2026)
 )
 
 # (tab name as exported to .xlsx, slug used for files, ISO3)

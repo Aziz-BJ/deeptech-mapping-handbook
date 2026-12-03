@@ -168,6 +168,18 @@
    "unit": "",
    "basis": "phase2",
    "quote": "National MSME Policy 2024-2029 (Ministry of Commerce, Industry and Trade; launched 6 Feb 2025), Annex Pillar 1 Enabling Business Environment, Baseline: \"Currently no legislation to support growth of MSMEs in the country.\"; Output: \"Enactment of Small Business Act.\"; Activity: \"2. Development of Small Business Act.\"; s.7.4.1 \"development and enactment of Small Business/MSME Act\"; s.8.4 \"i. Enactment of an MSME Business Act.\"; s.7.7.9 \"leveraging sandbox regulations within the Central Bank\". No Startup Act or tabled MSME bill found (searches Dec 2026; 2026 Budget Speech 27 Feb 2026 silent)."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "7 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; no funding disclosed on index",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 7,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"SZ Eswatini | Southern Africa | 7 | 0.1% | Not disclosed | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

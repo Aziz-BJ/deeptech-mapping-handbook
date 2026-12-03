@@ -192,6 +192,18 @@
    "unit": "programme",
    "basis": "phase2",
    "quote": "allAfrica (launch \"le lundi 17 mars 2025\", Ouagadougou): AFP-PME launched \"un dispositif d'accélération des PME dénommé « Faso Scale-Up »\"; 23 companies at least three years old; \"qui va durer 90 jours\"; support \"grâce à des mentorats, des formations et des partenariats avec des experts\". Mentors not named or counted. Startup Grind llms.txt: no Ouagadougou/Burkina chapter. ODC Summer Challenge \"coaching de la part de Orange Digital Center\" = own-staff coaching (ruling 17, not used)."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "29 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $14M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 29,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"BF Burkina Faso | West Africa | 29 | 0.2% | $14M | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

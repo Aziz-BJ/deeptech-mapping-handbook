@@ -108,9 +108,58 @@
    "unit": "qualitative (programme mentoring)",
    "basis": "phase2",
    "quote": "VC4A 'Orange Corners Democratic Republic of Congo – VC4A' (Kinshasa): 'Orange Corners DRC is a 10-month coaching program that aims to support project leaders and startup founders'; 'Personalised support from mentors and experts who will help you develop your project and overcome obstacles;'; 'The program is deployed by Ingenious City'; update 10 May 2025: 'la liste des 38 entrepreneur·es retenu·es pour intégrer sa Cohorte 2025'. Note fact, Orange Corners RDC brochure (Jan 2025) https://orangecorners.com/app/uploads/2025/01/Brochure-Orange-Corners-RDC-24.pdf : 'Mentoring et coaching'; 'leur partager votre expertise/ expérience en devenant mentor du programme'; 'Les personnes interessées à mentorer peuvent remplir le formulaire via ce lien'. No standing network: Endeavor 'We have offices in Kenya, Morocco, Nigeria, South Africa, and Tunisia.'; Startup Grind Goma '151 members', no chapter mentoring."
+  },
+  "30": {
+   "row": 30,
+   "status": "VERIFIED",
+   "finding": "Unranked for insufficient national activity; Kinshasa 817th city (StartupBlink 2025)",
+   "note": "GSEI 2025 (mirror copy); Kinshasa up 61 from 2024 (878th)",
+   "source": "https://www.startupsg.gov.sg/public/inline-images/Startup_Blink_Global_Startup_Ecosystem_Index_2025_web.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (StartupBlink rank)",
+   "quote": "StartupBlink 'Global Startup Ecosystem Index 2025' (mirror copy on Startup SG, Singapore government portal; fetched by cross-checker 3 Dec 2026; the startupblink.com copy returned client_error), section 'Contender Ecosystems': 'This section highlights countries with emerging startup scenes that have not yet reached the global top 100'; 'It also features cities ranked by StartupBlink (1,473 cities globally),' 'located in countries not yet ranked due to insufficient national activity.'; table 'Country City Global Rank Annual Growth Total Score': 'Democratic Republic of the Congo Kinshasa 817 +34.6% 0.208'. 'APPENDIX: TOP 1,000 CITIES 2025', 'Rank City Rank Change (from 2024) Total Score': '817 Kinshasa +61 0.208'. No other DRC city. StartupBlink DRC page (live, fetched 3 Dec 2026): 'Democratic Republic of the Congo's startup scene is still young and is not ranked in the GSEI 2024'; city row '1st new 878th new 0.154' under '2024 National Rank CityGlobal Rank'; no 2026 label. Osiris (11 Jul 2024, citing Agence Ecofin, https://www.osiris.sn/rdc-kinshasa-entre-dans-le-classement-mondial-des-meilleurs-ecosystemes-start.html): Kinshasa 'a fait son entrée dans le classement' of the GSEI 2024, '878e place', 'n'était pas présente dans le classement en 2023'. Replaces 'Nascent; unranked globally (StartupBlink 2026)': no 2026 edition is readable on an open page; the 2025 report is the newest accessible edition (rule 8, newer year). 'Nascent' had no source.",
+   "basis": "refresh"
+  },
+  "20": {
+   "row": 20,
+   "status": "VERIFIED",
+   "finding": "Directorate of Congolese Abroad (2006); no comprehensive diaspora policy (2025)",
+   "note": "Remittances 2.82% of GDP (WB 2024); UK-funded diaspora BRIDGE programme (2026)",
+   "source": "https://diasporafordevelopment.eu/wp-content/uploads/2020/07/CF_DRC-v.1.pdf",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative",
+   "quote": "EUDiF DRC factsheet v.1 ('Original research:' AFFORD (2020); 'Editing & update:' EUDiF (2026); fetched 3 Dec 2026): 'through the Inter-ministerial Order n° 130/CAB/MINAFFECI/014 of 13 July 2006,' ... 'the creation, organisation and functioning of the Directorate of Congolese Abroad (DCE).'; lead ministry 'Ministry of Foreign Affairs and International Cooperation'; 'As of 2025, the Democratic Republic of the Congo still does not have a comprehensive national diaspora engagement policy,'; 'Remittances inflow (USD million): 2,001'; 'Remittances as a share of GDP: 2.82%' (World Bank 2024). Note: AFFORD 'ABC-DRC: Building Resilient Investment and Diaspora Growth Ecosystems (BRIDGE)' (https://afford-uk.org/?p=18291, © 2026): 'was an incubator and accelerator programme running between January and March 2026.'; 'Funded by the UK Foreign, Commonwealth and Development Office (FCDO)'; 'delivered by AFFORD UK and MDF'; aims to 'position the diaspora as a catalyst for wider UK investor participation.'; 'A Demo and Policy Day held in Kinshasa in late March 2026'. The ToR's '20+ mentors' is a target, not a count, and is not used. Replaces the 2023 TechCabal op-ed finding with protocol check (1). Cross-checker (3 Dec 2026) re-fetched both pages: EUDiF credits 'AFFORD (2020)' / 'EUDiF (2026)', 'As of 2025, the Democratic Republic of the Congo still does not have a comprehensive national diaspora engagement policy', remittances 2.82% with source 'World Bank (2024)'; AFFORD BRIDGE page gives no SME, mentor or award count.",
+   "basis": "refresh"
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "Pan-African UNDP timbuktoo ManuTech Hub (Addis) selected 4 DRC startups (2025)",
+   "note": "Cohort One May 2025 (SmartAgro Tech, Likita); DRC in 2026 acceleration cohort",
+   "source": "https://www.undp.org/sites/g/files/zskgke326/files/2025-05/undp_timbuktoo_cohort_1_booklet_version_2_004.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "deep-tech programme (qualitative; pan-African, hosted in Ethiopia)",
+   "quote": "timbuktoo ManuTech Hub Cohort One booklet (linked from UNDP Ethiopia 'timbuktoo ManuTech Hub - Meet the first cohort', https://www.undp.org/ethiopia/publications/timbuktoo-manutech-hub-meet-first-cohort, 'May 27, 2025'; fetched by cross-checker 3 Dec 2026): 'The manutech hub is timbuktoo's engine for advanced manufacturing and industrial technology.'; 'Addis Ababa Ethiopia'. Four entries with country 'DRC': SmartAgro Tech (founded 2019, 11 employees) 'precision agriculture services using advanced drone technology equipped with multispectral sensors', 'On its growth track'; GreenTek Solar RDC (2019, 11) 'integrates solar power, real-time soil moisture monitoring, and predictive maintenance', 'firm in growth stage'; Likita Systems (2019, 9) AI platform combining IoT vibration, temperature and energy data to forecast machine failures (stage not stated); UFUNDILAB (2022, 6) solar pumps, drip kits and mills for agricultural mechanisation. First-cohort page: 'The inaugural timbuktoo ManuTech call drew 639 applications from across Africa'; 40 startups in the cohort. UNDP Ethiopia 'Moving on to the Acceleration Cohort' ('March 5, 2026', https://www.undp.org/ethiopia/blog/moving-acceleration-cohort): 'startups from 7 countries (Cameroon, DR Congo, Ethiopia, Kenya, Nigeria, Tanzania and Uganda)'; top 20 of 67 that pitched; no startup named, so the DRC startup(s) in it are not identified. Ruling 19 (Burundi and Cameroon precedent, same booklet). Replaces 'No dedicated DeepTech program; AI academy announced Oct 2025': the national AI academy announcement (Oct 2025) stays in R42. Re-checked by independent re-checker 3 Dec 2026: booklet (4 DRC entries, hub 'Addis Ababa Ethiopia') and the 5 Mar 2026 blog (67 pitched, top 20 chosen, 7 countries incl. DR Congo; no spam) re-fetched.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "48 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $387M across 49 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/dr-congo",
+   "year": 2026,
+   "value": 48,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 48 DR Congo startups, which have raised $387M across 49 rounds.\" (StartupList Africa, “Startups in DR Congo”, updated 3 Dec 2026; matches index row \"CD DR Congo | Central Africa | 48 | 0.4% | $387M | Marketplace\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
   }
  },
  "t3": {
-  "107": "Investigate the IP office and OAPI/ARIPO position (the DRC has no GII 2025 profile), a current STEM graduate share (latest 15.5%, 2016) and a national PhD count (UNIKIN proclaimed 82 doctorates in one 2025 session), and whether Startup Act labelling has started. Verify websites for INRB (inrb.cd), INERA, Nuru, FEC and Congo Business Angels."
+  "107": "Investigate the IP office and OAPI/ARIPO position (the DRC has no GII 2025 profile), a current STEM graduate share (latest 15.5%, 2016) and a national PhD count (UNIKIN proclaimed 82 doctorates in one 2025 session), and whether Startup Act labelling has started. Verify websites for INRB (inrb.cd), INERA, Nuru, FEC and Congo Business Angels.",
+  "101": "The DRC's DeepTech ecosystem is embryonic: R&D spending was last measured at 0.41% of GDP (2015), with about 10 researchers per million and 243 scientific articles (2023). StartupList Africa tracks 48 startups (Dec 2026), and StartupBlink left the country unranked in its 2025 index (Kinshasa was 817th among cities)."
  }
 }

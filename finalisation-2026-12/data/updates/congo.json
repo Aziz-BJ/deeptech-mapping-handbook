@@ -156,6 +156,30 @@
    "unit": "sector adoption evidence (qualitative)",
    "basis": "phase2",
    "quote": "GSMA, 'Driving Digital Transformation of the Economy in The Republic of Congo' (June 2026), p.27: 'For example, companies such as the Zanaga Iron Ore Project are exploring the use of AI and real-time analytics' 'to map mineral-rich zones, autonomous equipment and remote monitoring to reduce risk and improve yield,' 'and digital systems to optimise extraction and maintenance.' fn 20 'Zanaga Iron Ore Project website.' Note: World Bank DE4A Republic of Congo (Dec 2020) p.8 'Digital culture, however, is still low in Congo, which hinders demand for digital services.'"
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "Pan-African Qualcomm Make in Africa selected Congolese solar-IoT startup Mvutu (2026)",
+   "note": "Apr–Nov 2026 cohort, 10 of 1,200+; ARCAI AI research centre (2022)",
+   "source": "https://businessday.ng/technology/article/qualcomm-taps-nigerian-startups-others-for-elite-africa-deep-tech-cohort-as-ip-race-intensifies/",
+   "year": 2026,
+   "value": null,
+   "unit": "deep-tech programme (qualitative; pan-African, no base stated)",
+   "quote": "BusinessDay, Royal Ibeh, 13 Apr 2026 (fetched by cross-checker 3 Dec 2026): Qualcomm's 2026 Make in Africa cohort, 'underscoring a growing race to build Intellectual Property (IP) and scale deep-technology innovation on the continent'; Qualcomm 'picked 10 early-stage companies from more than 1,200 applications'; 'now in its fourth year'; 'MVUTU (Republic of the Congo): Solar‑powered IoT cold storage solution.' No base city or office named. Qualcomm programme page (https://www.qualcomm.com/company/locations/africa/qualcomm-make-in-africa.md): 'equity-free mentorship program'; areas 'Internet of Things (IoT), Extended Reality (XR), Compute (AI-PC), 5G'; mentorship April 2026 to November 2026; 'virtual finale event in December 2026'; no base or eligible-country list. Note: UNECA 'AI Research Center, Congo Brazaville' (https://www.uneca.org/node/7975): 'On 24 February 2022, ECA and the Government of the Republic of Congo inaugurated the African Research Center'; 'Located within the Denis Sassou-Nguesso University in Kintélé.'; objective 'Incentivize entrepreneurship and facilitate collaboration between AI researchers and experts in different sectors.'; the page describes no programme that selects, funds, incubates or accelerates startups. Cross-checker ruling: ARCAI is a research centre, not a programme supporting deep-tech startups or science-based ventures, so it moves to the note (it stays in R34 and Table 3 rows 102 and 104). Ruling 19 (pan-African programme, national venture selected); no page states a base. Same programme in R25 (grant), allowed under ruling 9. Replaces the note 'Only explicit deep-tech programme found'.",
+   "basis": "refresh"
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "13 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $37.5M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 13,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"CG Congo | Central Africa | 13 | 0.1% | $37.5M | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {

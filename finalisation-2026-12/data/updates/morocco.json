@@ -111,15 +111,15 @@
   },
   "27": {
    "row": 27,
-   "finding": "~483 tracked startups (StartupList Africa, 2026)",
+   "status": "VERIFIED",
+   "finding": "483 tracked startups (StartupList Africa, Dec 2026)",
    "note": "All sectors; DeepTech 10% of 2024 deal volume (African Business)",
-   "source": "https://www.startuplist.africa/countries/morocco",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 483,
-   "unit": "tracked startups (StartupList Africa, all tech sectors)",
-   "quote": "\"StartupList Africa tracks 483 Moroccan startups, which have raised $779.5M across 214 rounds.\" \"161 investors have backed them.\" (\"updated 2 Dec 2026\"; sectors FinTech, E-Commerce, EdTech shown without counts; US$779.5M is cumulative). African Business, \"Morocco rising: Inside the Kingdom's startup and VC revolution\" (URL path 2026/03; no byline or date on page; figure unattributed): \"The DeepTech sector is also gaining momentum, accounting for 10 per cent of deal volume in 2024.\"",
-   "basis": "phase2",
-   "status": "VERIFIED"
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"MA Morocco | North Africa | 483 | 3.7% | $779.5M | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026. Note: African Business, \"Morocco rising: Inside the Kingdom's startup and VC revolution\" (URL path 2026/03; no byline or date on page; figure unattributed): \"The DeepTech sector is also gaining momentum, accounting for 10 per cent of deal volume in 2024.\"",
+   "basis": "refresh"
   },
   "33": {
    "row": 33,
@@ -156,6 +156,18 @@
    "quote": "Le Desk, 29 Apr 2026 (La Rédaction, MAP), minister delegate Amal El Fallah Seghrouchni's answer in the Chambre des conseillers, 28 Apr: \"La 4e édition de Gitex Africa Morocco, tenue à Marrakech du 7 au 9 avril\"; \"plus de 55 000 visiteurs, contre 52 000 lors de l'édition précédente\"; \"1 500 exposants issus de 58 pays\"; \"412 investisseurs représentant plus de 35 pays\"; \"Plus de 4 600 réunions d'affaires ont été organisées\"; \"l'intelligence artificielle appliquée à des secteurs stratégiques\". Le Matin, 9 May 2025 (https://lematin.ma/nation/deeptech-summit-2025-explore-lia-et-les-technologies-de-rupture/278421/amp): UM6P \"accueille la deuxième édition du Deeptech Summit\"; \"Du 8 au 9 mai 2025, l'Université Mohammed VI Polytechnique (UM6P) de Benguérir accueille\".",
    "basis": "phase2",
    "status": "VERIFIED"
+  },
+  "50": {
+   "row": 50,
+   "status": "VERIFIED",
+   "finding": "12 support structures (ideation, incubation, pre-acceleration) selected for Innov Invest (2024)",
+   "note": "Independent commission; incl. Startup Maroc, Impact Lab; plus Technopark's 5 sites",
+   "source": "https://fr.le360.ma/economie/financement-des-startups-innovantes-tamwilcom-devoile-la-liste-des-structures-daccompagnement_YRW5EH374RBLRMAGLI72UPJDFA/",
+   "year": 2024,
+   "value": 12,
+   "unit": "Innov Invest partner support structures, 3rd edition (4 ideation, 6 incubation, 2 pre-acceleration)",
+   "quote": "le360, Lahcen Oudoud, 'Financement des startups innovantes: Tamwilcom dévoile la liste des structures d'accompagnement partenaires', 08/01/2024, re-fetched by checker 3 Dec 2026: 'Au nombre de douze, ces structures sélectionnées par une commission indépendante, composée d'experts nationaux et internationaux, assureront le déploiement de la nouvelle génération de l'offre de financement en faveur des startups innovantes.' Idéation: Enactus, Incubooster, Univers Startup & Entrepreneur, Euromed Innovation Center (EIC); Incubation: Cluster CE3M, Cluster EnR, Emerging Business Factory (EBF), R&D Maroc, Réseau Entreprendre Maroc (REM), Startup Maroc; Pré-accélération: Impact Lab, SB3S (3rd edition, Fonds Innov Invest). EcoActu 8 Jan 2024 (https://ecoactu.ma/fonds-innov-invest-tamwilcom/, researcher fetch): 'douze SAP ont été sélectionnées par une commission indépendante'. Technopark 5 sites: carried from the verified R31 cell (https://www.technopark.ma).",
+   "basis": "refresh"
   }
  },
  "t3": {

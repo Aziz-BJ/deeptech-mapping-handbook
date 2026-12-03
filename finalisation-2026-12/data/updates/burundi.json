@@ -76,14 +76,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "8 tracked startups (StartupList Africa, 2026)",
+   "finding": "8 tracked startups (StartupList Africa, Dec 2026)",
    "note": "Payments, marketplace, delivery, mobility firms; VC4A lists 68 ventures (all sectors)",
-   "source": "https://www.startuplist.africa/countries/burundi",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 8,
-   "unit": "startups tracked (StartupList Africa)",
-   "basis": "phase2",
-   "quote": "'StartupList Africa tracks 8 Burundi startups.' ('StartupList Africa, “Startups in Burundi”, updated 2 Dec 2026.'): Baza Burundi, AfriPay, Tokende, Kilakitu, Kashflow, EastMarket, Planet Pay, IBloTec; every one 'Not disclosed' / 'No rounds'; no sector tags. VC4A Burundi: 'Only displaying the first 10 out of 68 results.' (self-registered, all sectors)."
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"BI Burundi | East Africa | 8 | 0.1% | Not disclosed | Marketplace\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used). Note: Phase 2 (country page, updated 2 Dec 2026): Baza Burundi, AfriPay, Tokende, Kilakitu, Kashflow, EastMarket, Planet Pay, IBloTec. VC4A Burundi: 'Only displaying the first 10 out of 68 results.' (self-registered, all sectors).",
+   "basis": "refresh"
   },
   "31": {
    "row": 31,
@@ -144,9 +144,22 @@
    "unit": "deep-tech programme (qualitative; pan-African, hosted in Ethiopia)",
    "basis": "phase2",
    "quote": "timbuktoo ManuTech Hub Cohort One booklet (published on UNDP Ethiopia 'timbuktoo ManuTech Hub - Meet the first cohort', https://www.undp.org/ethiopia/publications/timbuktoo-manutech-hub-meet-first-cohort, 'May 27, 2025', which links this PDF): 'The manutech hub is timbuktoo's engine for advanced manufacturing and industrial technology.'; hub in Addis Ababa, Ethiopia; 639 applications, 40 startups from across Africa (profiles: Ethiopia 12, Nigeria 7, DRC 4, Kenya 3, Cameroon 3, Zambia 3, Tanzania 2, Malawi 2, South Africa 1, Uganda 1, Zimbabwe 1, Burundi 1); 'Vision Boosters', country 'Burundi', founded 2024, 5 employees; real-time quality-inspection systems that blend inexpensive sensors and AI analytics; 'A prototype is in pilot.' Only Burundi entry of 40. UNDP Ethiopia 'Moving on to the Acceleration Cohort' (March 5, 2026): top 20 from Cameroon, DR Congo, Ethiopia, Kenya, Nigeria, Tanzania and Uganda; Burundi not named. Ruling 19 (pan-African programme, national venture selected)."
+  },
+  "52": {
+   "row": 52,
+   "status": "VERIFIED",
+   "finding": "WB Digital Foundations Project (PAFEN), US$92M; 61% committed (2026)",
+   "note": "Broadband, digital public services; US$50M at 2022 approval (WB API)",
+   "source": "https://www.wearetech.africa/fr/fils/actualites/tech/transformation-numerique-la-banque-mondiale-evalue-les-progres-du-pafen-au-burundi",
+   "year": 2026,
+   "value": 92,
+   "unit": "US$ million (World Bank financing)",
+   "quote": "WeAreTech Africa, \"Transformation numérique : la Banque mondiale évalue les progrès du PAFEN au Burundi\" (re-fetched by cross-checker 3 Dec 2026; \"Date de création : vendredi, 27 mars 2026 12:09\", Samira Njoya;no spam): \"Lancé en 2024 et financé à hauteur de 92 millions de dollars par l'institution financière\"; \"taux d'engagement budgétaire de 61 % à mi‑parcours\"; \"accélérer sa mise en œuvre à l'horizon 2028\". Second outlet, same site (https://www.wearetech.africa/fr/fils/actualites/tech/le-burundi-accelere-sa-transformation-numerique-avec-un-projet-de-92-millions, \"mardi, 17 septembre 2024\"): \"financé à hauteur de 92 millions de dollars par la Banque mondiale\"; \"Projet d'appui aux fondations de l'économie numérique (PAFEN)\"; \"vise à améliorer l'accès à l'Internet haut débit\". Note: US$50M at 2022 approval from the current cell (WB API P176396). The US$42M additional grant (WB PAD5527) could not be re-fetched (no provenance), so the 50+42 split is not entered. US$92M not confirmed in a World Bank document (projects page needs JavaScript).",
+   "basis": "refresh"
   }
  },
  "t3": {
-  "107": "Find a national PhD count (Université du Burundi alone recorded 19 theses defended in 2025), a current STEM graduate share (latest confirmed 19.7%, 2018), a deeptech venture count (StartupList tracks 8 startups, none with disclosed rounds), tech parks or compute capacity, a Startup Act or entrepreneurship strategy, and verify websites for BujaHub, SETIC and the digital economy ministry."
+  "107": "Find a national PhD count (Université du Burundi alone recorded 19 theses defended in 2025), a current STEM graduate share (latest confirmed 19.7%, 2018), a deeptech venture count (StartupList tracks 8 startups, none with disclosed rounds), tech parks or compute capacity, a Startup Act or entrepreneurship strategy, and verify websites for BujaHub, SETIC and the digital economy ministry.",
+  "105": "Donor- and state-led model: UNDP (Moonshot, AI strategy), the World Bank (US$92M Digital Foundations) and Orange Corners, with a small generalist hub scene (BujaHub, Impact Hub, BBIN, CTJEBU) and debt finance from state youth/women banks."
  }
 }

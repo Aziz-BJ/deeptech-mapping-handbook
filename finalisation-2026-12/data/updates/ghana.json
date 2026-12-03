@@ -148,14 +148,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "556 tracked startups (StartupList Africa, 2026)",
+   "finding": "556 tracked startups (StartupList Africa, Dec 2026)",
    "note": "All sectors; 13 AI startups in TechCabal tracker (2025)",
    "source": "https://www.startuplist.africa/countries/ghana",
    "year": 2026,
    "value": 556,
-   "unit": "tracked startups (StartupList Africa, all tech sectors)",
-   "quote": "\"StartupList Africa tracks 556 Ghanaian startups, which have raised $1.1B across 321 rounds.\" (updated 1 Dec 2026). TechCabal Insights (1 Apr 2026): \"Tunisia (11) and Ghana (13) have consolidated notable clusters.\"; \"207 AI Startups tracked (2025)\".",
-   "basis": "phase2"
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 556 Ghanaian startups, which have raised $1.1B across 321 rounds.\" (StartupList Africa, “Startups in Ghana”, updated 3 Dec 2026; matches index row \"GH Ghana | West Africa | 556 | 4.3% | $1.2B | SaaS\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Note: TechCabal Insights (1 Apr 2026): \"Tunisia (11) and Ghana (13) have consolidated notable clusters.\"; \"207 AI Startups tracked (2025)\".",
+   "basis": "refresh"
   },
   "31": {
    "row": 31,

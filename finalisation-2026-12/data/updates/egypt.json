@@ -148,14 +148,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "1,500+ active tech startups; ~40 semiconductor/deep-tech companies (2026)",
-   "note": "ITIDA/Startup Genome; StartupList tracks 1,125; 127 new AI ventures 2020–25",
-   "source": "https://itida.gov.eg/English/MediaCenter/Announcements/Documents/egypt-startup-ecosystem-report-2026.pdf",
+   "finding": "1,126 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; ~40 semiconductor/deep-tech companies (ITIDA/Startup Genome, 2026)",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
-   "value": 1500,
-   "unit": "active tech startups (ITIDA/Startup Genome)",
-   "basis": "phase2",
-   "quote": "\"The ecosystem now hosts more than 1,500 active ventures, ranking second in Africa by startup count and first in North Africa.\"; Semiconductors & Deep Tech Scale (2025): \"~40 companies; 5 exits\"; \"AI and Analytics lead new company formation with 127 ventures between 2020 and 2025\". Announcement: \"1,500+ Active Tech Startups\". StartupList: \"StartupList Africa tracks 1,125 Egyptian startups\"."
+   "value": 1126,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"EG Egypt | North Africa | 1,126 | 8.7% | $6.8B | E-Commerce\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: it served an older snapshot when fetched 3 Dec 2026. Note: ITIDA/Startup Genome Egypt startup ecosystem report 2026 (https://itida.gov.eg/English/MediaCenter/Announcements/Documents/egypt-startup-ecosystem-report-2026.pdf): Semiconductors & Deep Tech Scale (2025): \"~40 companies; 5 exits\".",
+   "basis": "refresh"
   },
   "33": {
    "row": 33,

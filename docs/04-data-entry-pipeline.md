@@ -115,6 +115,14 @@ page and poll its progress. One block takes about 2.2 s.
 A Google Doc's `/export` does **not** work for this: it redirects to another
 origin and the fetch fails. Trash the temporary file afterwards.
 
+**Fallback when the fetch fails** (seen in the desktop app's built-in browser,
+Dec 2026): split the minified JSON plan into parts of about 14,000 characters and
+pass each part straight into the page with the JavaScript tool, as a
+`String.raw` template string. Hash each part in the page
+(`crypto.subtle.digest('SHA-256', new TextEncoder().encode(part))`) and paste
+only if every hash matches the local file. Plan text containing a backtick or
+`${` would break this; check for both first.
+
 **Gotchas found in the run:**
 - **Merged Table 3 cells:** the Name box reports `C102:E102`, so accept
   `cell` or `cell:…` as a successful jump.

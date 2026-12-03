@@ -132,6 +132,54 @@
    "unit": "corporate innovation (qualitative)",
    "basis": "phase2",
    "quote": "Setondji, 'Publié le 15 juin 2026': 'MTN Bénin, en partenariat avec le Ministère de la Santé, lance le Hackathon Santé Y'ello Care 2026'; 'se déroulera du 22 au 23 juin 2026 au MTN Innovation Lab, situé à Ganhi' (Cotonou); participants 'bénéficieront d'un accompagnement par des experts'. Second source: La Nouvelle Tribune, 1 Jun 2026 (MTN Bénin Y'ello Care 2026): 'Un hackathon national viendra compléter ce dispositif'. Note fact: beninwebtv 13 Nov 2022 (R25 source), Moov Africa Startup Challenge first edition, 10 startups."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "80 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $20K across 6 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/benin",
+   "year": 2026,
+   "value": 80,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 80 Benin startups, which have raised $20K across 6 rounds.\" (StartupList Africa, “Startups in Benin”, updated 3 Dec 2026; matches index row \"BJ Benin | West Africa | 80 | 0.6% | $20K | SaaS\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
+  },
+  "12": {
+   "row": 12,
+   "status": "VERIFIED",
+   "finding": "Research–industry co-publications 0.2%, rank 139/139 (last)",
+   "note": "GII 2025; ABeVRIT replaced by ABRI (statutes Jul 2024)",
+   "source": "https://www.wipo.int/edocs/gii-ranking/2025/bj.pdf",
+   "year": 2025,
+   "value": 0.2,
+   "unit": "% public research–industry co-publications (GII 5.2.1)",
+   "quote": "GII 2025 Benin profile, re-fetched 3 Dec 2026: \"5.2.1 Public research–industry co-publications, % 0.2 139 ⬦\"; \"Benin ranks 118th among the 139 economies featured in the GII 2025.\" Note fact: gouv.bj, 'Agence Béninoise pour la Recherche et l'Innovation : Les sept membres du Conseil d'Administration installés', 27 Mar 2025 (https://www.gouv.bj/article/3034/agence-beninoise-recherche-innovation-sept-membres-conseil-administration-installes/), re-fetched: \"Cette nouvelle structure vient remplacer trois anciennes à savoir le CBRSI, l'ABeVRIT et le FNRSIT.\"; statutes adopted in \"Conseil des Ministres le 31 juillet 2024\"; ABRI \"l'unique organe de coordination et de mise en œuvre de la politique en matière de recherche et d'innovation\".",
+   "basis": "refresh"
+  },
+  "47": {
+   "row": 47,
+   "status": "VERIFIED",
+   "finding": "Benin AI Innovation Lab (Sèmè City)",
+   "note": "Also NEXT IMPACT grants: deeptech eligible, up to US$50k (2025)",
+   "source": "https://setondji.org/explore/opportunites/e_coordonnateur-du-benin-ai-innovation-lab-h-f",
+   "year": 2026,
+   "value": null,
+   "unit": "deeptech programme (qualitative)",
+   "quote": "Setondji job ad 'Coordonnateur du BENIN AI INNOVATION LAB (H/F)', 'Publié le 11 juin 2026', recruiter Sèmè City, re-fetched 3 Dec 2026: \"Le BENIN AI INNOVATION LAB est notre laboratoire dédié à l'intelligence artificielle et à la robotique.\"; \"Pilotez le BENIN AI INNOVATION LAB de Sèmè City à Cotonou.\" Note fact: VC4A NEXT IMPACT (https://vc4a.com/seme-city/next-impact/?lang=fr), re-fetched: \"une initiative du Gouvernement de la République du Bénin\", implemented by ADSC with World Bank support (FP2E); applications 16 May–14 June 2025; both tracks list \"deeptech (technologies de rupture, intelligence artificielle, biotechnologies, etc.)\"; Idéation up to USD 7,000 \"sans contrepartie\"; Création (creative industries, deeptech, climate/green economy) up to USD 50,000 \"moyennant une contrepartie de 10% au moins\"; support \"sur une durée de 6 mois\".",
+   "basis": "refresh"
+  },
+  "16": {
+   "row": 16,
+   "status": "VERIFIED",
+   "finding": "Knowledge-intensive employment 4.6% of workforce (2022)",
+   "note": "Proxy (GII rank 114); IMSP: ~20 data-science MSc graduates, ~10 AI theses",
+   "source": "https://www.wipo.int/edocs/gii-ranking/2025/bj.pdf",
+   "year": 2022,
+   "value": 4.6,
+   "unit": "% knowledge-intensive employment (GII 5.1.1)",
+   "quote": "GII 2025 Benin profile, re-fetched 3 Dec 2026: \"5.1.1 Knowledge-intensive employment, % 4.6 114 ⬦\" (data year 2022 from the current cell). Note fact: 'Anticipating the impacts of artificial intelligence on West Africa's aspiring digital services hub', credited 'Ministry of Digital Economy and Communications' (https://council.science/wp-content/uploads/2025/02/AI-Paper-Case-Study-Benin_V1.pdf; undated, ISC upload Feb 2025), re-fetched: IMSP data science master's \"since 2020\", \"already trained about twenty graduates\", \"around forty students currently undergoing training in this field\"; \"About ten theses in AI or related fields have already been defended at the IMSP.\"",
+   "basis": "refresh"
   }
  },
  "t3": {

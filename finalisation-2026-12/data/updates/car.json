@@ -280,14 +280,14 @@
   "27": {
    "row": 27,
    "status": "VERIFIED",
-   "finding": "1 tracked startup (StartupList Africa, 2026)",
+   "finding": "1 tracked startup (StartupList Africa, Dec 2026)",
    "note": "Cyberwebnic (anti-phishing), no rounds; DE4A 2020: apparently no active digital startups",
-   "source": "https://www.startuplist.africa/countries/central-african-republic",
+   "source": "https://www.startuplist.africa/countries",
    "year": 2026,
    "value": 1,
-   "unit": "startups tracked (all sectors)",
-   "basis": "phase2",
-   "quote": "StartupList (updated 3 Dec 2026): \"StartupList Africa tracks 1 Central African Republic startup.\" Cyberwebnic, Ouanda-djallé, internet security company, \"Anti-Phishing solutions\"; last round not disclosed, no rounds; no investors listed. StartupBlink CAR page: client_error. Note fact: WB DE4A RCA (2020) https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/DE4ACARFrenchuploadedwithACS.pdf — \"Malheureusement, il ne semble pas y avoir d'entreprise en démarrage travaillant dans le numérique en activité en RCA.\""
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"CF Central African Republic | Central Africa | 1 | 0.0% | Not disclosed | Security\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used). Note: Phase 2 (country page, updated 3 Dec 2026): Cyberwebnic, internet security company, \"Anti-Phishing solutions\"; no rounds. WB DE4A RCA (2020): \"Malheureusement, il ne semble pas y avoir d'entreprise en démarrage travaillant dans le numérique en activité en RCA.\"",
+   "basis": "refresh"
   }
  },
  "t3": {

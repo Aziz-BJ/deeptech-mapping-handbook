@@ -168,11 +168,36 @@
    "unit": "mentorship (qualitative)",
    "basis": "phase2",
    "quote": "WeAreTech Africa, 20 Nov 2023 (Melchior Koba): \"Trustee est une structure guinéenne d'appui à l'entrepreneuriat\"; \"Fondée en 2018 par Ibrahima Kalil Kaba\"; accelerator \"en leur fournissant un accès à des mentors expérimentés\"; \"des séances de pitchs, des réunions de mentorat, des séminaires\". Note: WB DE4A Guinea (© 2020) p.64: most centres \"manquant de personnel qualifié et de mentors expérimentés\"."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "27 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; raised $5.5M across 8 rounds (cumulative)",
+   "source": "https://www.startuplist.africa/countries/guinea",
+   "year": 2026,
+   "value": 27,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "\"StartupList Africa tracks 27 Guinea startups, which have raised $5.5M across 8 rounds. 12 investors have backed them.\" (StartupList Africa, “Startups in Guinea”, updated 3 Dec 2026; matches index row \"GN Guinea | West Africa | 27 | 0.2% | $5.6M | Payments\", StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.)",
+   "basis": "refresh"
+  },
+  "41": {
+   "row": 41,
+   "status": "VERIFIED",
+   "finding": "National AI roadmap 2026–2035 validated by ICT ministry (Dec 2025)",
+   "note": "Built on UNDP AILA (Oct 2025); AI-data strategy SNIAD 2026–2031 in drafting",
+   "source": "https://www.osiris.sn/ia-la-guinee-adopte-une-feuille-de-route-nationale-sur-dix-ans.html",
+   "year": 2025,
+   "value": null,
+   "unit": "national strategy (qualitative)",
+   "quote": "OSIRIS, 'IA : la Guinée adopte une feuille de route nationale sur dix ans', lundi 22 décembre 2025 (source credited 'Agence Ecofin, 22 décembre 2025'), re-fetched 3 Dec 2026: the 'ministère guinéen chargé des TIC' announced on Saturday 20 December 2025 the validation of its national AI roadmap for \"la période 2026-2035\", after a 19 Dec workshop \"organisé en collaboration avec le Programme des Nations unies pour le développement\"; \"La Guinée devient ainsi le premier pays francophone à adopter la méthodologie AILA.\" Confirmed by We Are Tech Africa, 12 avril 2026: \"le pays a adopté la démarche AILA du PNUD\" \"ayant conduit à l'élaboration d'une feuille de route nationale de l'intelligence artificielle\" \"pour la période 2026-2035\". Note fact: UNGM notice 311581 (UNDP, Guinea, published 19-Aug-2026): \"Stratégie Nationale de lIntelligence Artificielle IA (AILA) et des données (SNIAD 2026-2031)\", task \"lélaboration\". AILA Oct 2025 date from current cell (guineenews 18 Oct 2025). Agence Ecofin original not found by search.",
+   "basis": "refresh"
   }
  },
  "t3": {
   "103": "Gaps: very low R&D output (about 55 S&E articles in 2023 and 3 resident patent applications via OAPI in 2025), internet use at 33%, no startup act identified, c. $5.5M cumulative disclosed startup funding, women 28.5% of HE students and 9% of professors, and only 7.2% of firms funding R&D.",
   "105": "State-led and donor-supported: the state budget is the main R&D funder and partners the second, while support infrastructure is mostly digital and generalist (ANSUTEN hubs, Orange Digital Center, small maker spaces) with no deep-tech accelerator or tech park; UNDP's UniPod Guinée adds AI programming (a four-week regional AI bootcamp, 2025).",
-  "107": "Investigate mining local-content links to university labs, the status of the I&P Guinea fund, the planned AI strategy, implementation of the LORI research law (voted October 2025), and diaspora (TOKTEN) mentoring for scientists."
+  "107": "Investigate mining local-content links to university labs, the status of the I&P Guinea fund, the planned AI strategy, implementation of the LORI research law (voted October 2025), and diaspora (TOKTEN) mentoring for scientists.",
+  "106": "Nascent / pre-emergent deep-tech ecosystem, with policy momentum (national AI roadmap 2026–2035 validated in December 2025 and an AI and data strategy in preparation, national Tier III data centre, Transform Africa Summit 2025) not yet matched by funding or R&D capacity."
  }
 }

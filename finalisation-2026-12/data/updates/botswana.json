@@ -108,6 +108,42 @@
    "unit": "industry demand (qualitative)",
    "basis": "phase2",
    "quote": "US ITA Country Commercial Guide 'Botswana - Digital Economy' (last published 2025-12-08), AI section, sentence 3 (tool-truncated at 125 chars): 'Some local companies, such as those in mineral prospecting, are already leveraging AI technologies like Planetary AI's X...'; clause: 'Planetary AI's Xplore system, which uses semantic technology and machine learning to identify subsurface mineral patterns.'; sentence 5: 'This remains a largely untapped market with substantial opportunities for U.S. companies.' Note source: UNCTAD Botswana STI Policy Review (2023) https://unctad.org/node/42850 s.10.1 (p.112): 'Debswana is aggressively adopting frontier technologies, including the use of smart drills'; 'technological innovation in Botswana's mining industry takes place mostly through imported solutions'; s.5.4 (p.89): 'the adoption of frontier technologies in Botswana appears to be limited'; 'It ranks 111 on UNCTAD's Frontier Technologies Readiness Index'."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "59 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $25.7M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 59,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"BW Botswana | Southern Africa | 59 | 0.5% | $25.7M | SaaS\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited: fetched 3 Dec 2026 it served an older snapshot, \"StartupList Africa tracks 36 Botswana startups, which have raised $25.7M across 4 disclosed rounds.\" (updated 23 Oct 2026).",
+   "basis": "refresh"
+  },
+  "41": {
+   "row": 41,
+   "status": "VERIFIED",
+   "finding": "SmartBots digital strategy; national AI policy being finalised (Aug 2025)",
+   "note": "Research & Innovation Council Bill passed Jul 2026; AI policy adoption unconfirmed",
+   "source": "https://dailynews.gov.bw/news-detail/88106",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (strategy/policy)",
+   "quote": "Daily News (Botswana), 'Artificial Intelligence Policy in final stage' (13 Aug 2025; re-fetched by cross-checker 3 Dec 2026; no spam links): Assistant Minister of Communications and Innovation Shawn Nthaile: 'Government is working on finalising a National Artificial Intelligence (AI) Policy.'; Vice President Ndaba Gaolathe: 'through the SmartBots programme, Botswana was already taking steps.' Note facts: Daily News 'National Research and Innovation Council Bill passes' (30 Jul 2026, news-detail/92477, re-fetched): 'Parliament has passed the National Research and Innovation Council Bill on Wednesday.'; presented by David Tshere, Minister of Communication and Innovation. Researcher: Daily News 93397 (23 Sep 2026) 'SmartBots is the country's digital transformation strategy and action plan'. No AI policy adoption found (cross-checker search Dec 2026; Daily News 94332 of 26 Nov 2026 and 91032 of 16 Apr 2026 checked, no AI policy status).",
+   "basis": "refresh"
+  },
+  "12": {
+   "row": 12,
+   "status": "VERIFIED",
+   "finding": "University–industry R&D collaboration ranks 133/139",
+   "note": "GII 2025",
+   "source": "https://www.wipo.int/edocs/gii-ranking/2025/bw.pdf",
+   "year": 2025,
+   "value": null,
+   "unit": "qualitative (GII rank)",
+   "quote": "Current cell 'Weak: university–industry R&D collaboration ranks 133/139' (GII 2025 Botswana profile) with the label 'Weak:' stripped under lead ruling 23: the strength/weakness marker for indicator 5.2.1 could not be confirmed because bw.pdf could not be re-fetched in the refresh pass (WebFetch permission block). Rank 133/139 carried unchanged from the current cell. If the profile shows the weakness marker at 5.2.1, the label may be restored.",
+   "basis": "refresh"
   }
  },
  "t3": {

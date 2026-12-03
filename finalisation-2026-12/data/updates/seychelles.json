@@ -144,6 +144,30 @@
    "unit": "programme (qualitative)",
    "basis": "phase2",
    "quote": "SeyCCAT, 'Seychelles launches an incubator for coral-positive and nature-based enterprises' (undated; info sessions 18-19 Aug, deadline 15 September 2026): NISTI launched the Business, Technology & Innovation Incubator (BTI) under SeyCCAT's Ocean's Resolve Programme, backed by GFCR and the GOS-GEF-UNDP GEF 7 Blue Economy Project; areas: coral-positive tourism, nature-based solutions, circular economy, 'Blue technology (water quality monitoring, marine biotechnology, smart marine buoy systems)'; 'competitive access to the BTI Seed Fund for prototyping and piloting'; 12-month cohort; ventures must be Seychelles-owned."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "7 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $10.4M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 7,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"SC Seychelles | East Africa | 7 | 0.1% | $10.4M | FinTech\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
+  },
+  "50": {
+   "row": 50,
+   "status": "VERIFIED",
+   "finding": "BTI Incubator (NISTI): 12-month incubation cohort and seed fund (2026)",
+   "note": "Est. 2022 with one staff (UNCTAD 2024); inaugural cohort 2026",
+   "source": "https://seyccat.org/?p=3724",
+   "year": 2026,
+   "value": null,
+   "unit": "qualitative (named incubator)",
+   "quote": "SeyCCAT, 'Seychelles launches an incubator for coral-positive and nature-based enterprises' (undated; deadline 15 September 2026; info sessions 18-19 August; re-fetched by cross-checker 3 Dec 2026; no links on page, no spam): NISTI 'has launched the Business, Technology & Innovation Incubator (BTI)'; 'The BTI is now accepting applications for its inaugural 2026 cohort.'; successful applicants join 'a 12-month cohort receiving expert mentorship'; 'competitive access to the BTI Seed Fund for prototyping and piloting'. Note facts carried from the current R50 cell (UNCTAD STIP Review Seychelles 2024: BTI est. 14 Nov 2022, one staff member); UNCTAD PDF not re-fetched (WebFetch permission block). WB PID P519389 line ('there are no tech hubs or incubators', 05-Oct-2026) left out of the note: the PID could not be re-fetched in the refresh pass (lead instruction; ruling 22 keeps the row VERIFIED).",
+   "basis": "refresh"
   }
  },
  "t3": {

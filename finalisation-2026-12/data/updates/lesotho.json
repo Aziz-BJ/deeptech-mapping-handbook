@@ -108,9 +108,22 @@
    "unit": "Enterprise Support Organizations delivering incubation incl. mentorship (6th cycle)",
    "basis": "phase2",
    "quote": "CAFI 'CALL FOR APPLICATIONS 6th Incubation Cycle – Lesotho Entrepreneurship Hub & Seed Financing Facility' (modified 2026-10-13): 'Needs assessment to tailored mentorship, coaching, and industry expertise'; 'The incubation will be delivered by 10 Enterprise Support Organizations (ESOs):' NUL Innovation Hub, Rise, IGGLE Incubation, RIEDS Consulting, SMME Support Network Lesotho, TEN, BEDCO, SNKH, Johanne Industrials, Lerotholi Polytechnic; cycle Jan–Jul 2027, deadline 30 Oct 2026; no individual mentors named. Hub page (modified 2025-03-31), ESO role: 'Provide mentorship and coaching to the enterprises on various aspects of enterprise development'. Startup Grind Maseru: '618 members'."
+  },
+  "27": {
+   "row": 27,
+   "status": "VERIFIED",
+   "finding": "8 tracked startups (StartupList Africa, Dec 2026)",
+   "note": "All sectors; index lists $11M funding",
+   "source": "https://www.startuplist.africa/countries",
+   "year": 2026,
+   "value": 8,
+   "unit": "startups tracked (all sectors, StartupList Africa)",
+   "quote": "Index table row, cells joined by ' | ': \"LS Lesotho | Southern Africa | 8 | 0.1% | $11M | Renewable Energy\" (columns #, Country, Region, Startups, Share, Funding, Top sector; citation: StartupList Africa, “Startups in Africa, by country”, updated 3 Dec 2026.) Country page not cited (index value used).",
+   "basis": "refresh"
   }
  },
  "t3": {
-  "107": "Investigate STEM graduate counts (only a 15.4% share, 2018) and a national PhD count (NUL conferred 4 doctoral degrees in 2025, 2 of them PhDs), the status of the Research and Innovation Fund and the planned Royal Science and Technology Park, and whether NUL runs a technology transfer office; diaspora links with South Africa are a further lever."
+  "107": "Investigate STEM graduate counts (only a 15.4% share, 2018) and a national PhD count (NUL conferred 4 doctoral degrees in 2025, 2 of them PhDs), the status of the Research and Innovation Fund and the planned Royal Science and Technology Park, and whether NUL runs a technology transfer office; diaspora links with South Africa are a further lever.",
+  "103": "Talent and capital are thin: science and engineering are 15.4% of graduates and resident patent filings are near zero (1 in 2019). About 11% of the population lives abroad, mostly in South Africa. StartupList Africa lists 8 startups with $11M in funding (Dec 2026); no angel network, VC or exits were found."
  }
 }
