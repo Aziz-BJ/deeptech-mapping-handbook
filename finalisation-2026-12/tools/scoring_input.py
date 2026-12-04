@@ -11,6 +11,7 @@ import openpyxl
 from tools.rows import COUNTRIES
 from tools.status import classify, read_country
 from tools import scoring as S
+from tools.dataset import DISPLAY
 
 NEED = list(range(5, 53))   # whole Table 1: scorers may use cross-row evidence
 
@@ -33,7 +34,7 @@ def build(wb, updates_dir, only=None):
             rows[str(r)] = {"indicator": names[r], "status": classify(f, n, s),
                             "finding": f, "note": n, "source": s,
                             "quote": e.get("quote", "") if e.get("finding", "") == f else ""}
-        out[slug] = {"slug": slug, "country": tab, "iso3": iso, "rows": rows}
+        out[slug] = {"slug": slug, "country": DISPLAY.get(tab, tab), "iso3": iso, "rows": rows}
     return out
 
 

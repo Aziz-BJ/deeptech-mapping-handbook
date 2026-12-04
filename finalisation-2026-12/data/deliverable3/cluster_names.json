@@ -1,0 +1,14 @@
+{
+ "2": {
+  "name": "Leading ecosystems (market- and state-driven)",
+  "description": "The most developed ecosystems, ahead of the other clusters on every pillar, most of all talent and funding. State and market drivers are both high in almost every country (13 and 12 of 14) and research in 10; donor support is low in 8 and high only in Ghana. 9 lean market-driven (e.g. Egypt, South Africa, Kenya, Nigeria), 5 state-driven (e.g. Tunisia, Algeria, Mauritius)."
+ },
+ "1": {
+  "name": "Emerging ecosystems (balanced drivers)",
+  "description": "Mid-level ecosystems, between the other two clusters on every pillar; policy is their strongest pillar and infrastructure their weakest. On average the group sits close to the African mean on every driver: state support stands out in 8 of 13 countries, market in 5."
+ },
+ "0": {
+  "name": "Nascent ecosystems (donor-supported)",
+  "description": "The least developed ecosystems. Funding is by far the weakest pillar, then talent and startups. State and market drivers are low in most countries (15 and 18 of 27). Donor support stands out in 19; in the other 8 no driver stands out."
+ }
+}

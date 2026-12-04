@@ -89,30 +89,37 @@ The weakest indicators are:
    nstc.org.zm) and removed everywhere. The changes were entered, read back and
    the dataset rebuilt (`progress.md` has the run log).
 
-## Clustering method (code only; not yet run on the data)
+## Deliverable 3: country clusters (done 4 Dec 2026)
 
-`tools/scoring.py`, `simulate.py`, `clusters.py`, `run_clustering.py`,
-`rubric_merge.py`, `scoring_input.py` and `anchors.py`, with
-`prompts/scoring-rubric.md` (v2) and `prompts/scoring-dispatch.md`, implement the
-planned method:
-- each cell becomes a score distribution (numeric rows: log or per-person
-  transforms onto a 5th–95th percentile scale; qualitative rows: 0–4 rubric levels
-  from two scorers plus adjudication, steadied by the anchors);
-- 10,000 Monte Carlo draws give each country a maturity score and a driver profile
-  (state / market / donor / research) with error ranges;
-- Ward clustering per draw, aligned across draws, gives membership probabilities.
+The clustering ran on the finalised data, and the result is in the sheet tab
+"Deliverable 3 – Country Clusters". Full method, robustness and limits are in
+`deliverable3-method.md`. In brief:
+- **Scoring.** The qualitative rows were scored with rubric v3.1 by two independent scorers
+  per country (87.4% exact agreement, 99.2% within one level), and the disagreements were
+  settled by independent adjudicators.
+- **Simulation.** A maturity index and state / market / donor driver profiles, each with
+  ranges from 10,000 simulations.
+- **Clusters.** Three clusters, chosen by stability:
+  - **C1 Leading** (market- and state-driven), 14 countries;
+  - **C2 Emerging** (balanced drivers), 13;
+  - **C3 Nascent** (donor-supported), 27.
+- **Research-led** was tested as a fourth driver and shown as a column instead.
+- **Independent check.** A separate agent checked every value in the tab in two rounds,
+  and its findings were fixed before entry.
 
-`tests/test_scoring.py` checks the code on synthetic data. The rubric has had two
-calibration rounds (round 2: 94.6% exact agreement, 100% within one level).
-Full scoring and clustering have **not** been run: they wait for Aziz's
-go-ahead.
+Reproduce:
+```bash
+python3 -m tools.run_clustering data/clustering-input.csv data/deliverable3/rubric_final.json \
+  data/anchors/anchors.json OUT.json --draws 10000 --k 3 --drivers 3 \
+  --alt27 data/anchors/r27_alt_counts.json      # identical to data/deliverable3/result_k3.json
+```
 
 ## What is in this folder
 
 ```
 spec.md · plan.md · progress.md     design, task plan, run log
 protocol/                           per-row search protocol + indicator definitions
-prompts/                            agent briefs, dispatch templates, lead rulings 1–23, scoring rubric
+prompts/                            agent briefs, dispatch templates, lead rulings 1–23, scoring rubric v3.1, adjudication brief
 tools/ · tests/ · conftest.py       Python tools (python3 + openpyxl + pytest)
 data/updates/<slug>.json            every verified cell change + Table 3 line, per country (both passes)
 data/sections/<slug>.md             per-country write-up: every changed row with value, source, verbatim quote
@@ -123,6 +130,8 @@ data/sheet-before-table1|3.json     the sheet's values before the pass (for diff
 data/clustering-input.csv           final dataset, built from the post-refresh read-back
 data/anchors/                       GAIRI, IP treaty, AfriLabs and R27 anchor data with research notes
 data/refresh/                       refresh-pass research and verified entries, per regional group
+data/deliverable3/                  final qualitative scores, clustering result, tab content
+deliverable3-method.md              how every criterion was converted, scoring checks, robustness, limits
 data/coverage-report.md             coverage by status, indicator and country
 data/context.json                   ISO3 → population, GDP PPP, FCS and SIDS flags
 data/refresh-list.md                ~75 already-filled cells found outdated during research (acted on in the refresh pass)

@@ -56,4 +56,16 @@ All 108 blocks pasted through the built-in browser (Chrome was disconnected), ea
 - Fixed a label bug: the DRC country name was cut to 31 characters by the xlsx export ("…of the Cong"); the dataset now carries the full name. Values were unaffected.
 - Weakest rows unchanged: R26 exits (40%), R9 researchers (62%), R5 R&D spend (66%), R13 STEM graduates (72%). Weakest countries: CAR and Comoros (75%), Eritrea and South Sudan (77%).
 
-**Data work complete.** Waiting for the go-ahead before the scoring rubric v3 fixes, full scoring, simulation and clustering (Deliverable 3).
+**Data work complete.** Go-ahead for Deliverable 3 given 3 Dec 2026, 22:48.
+
+## Deliverable 3 — country clusters: done (4 Dec 2026)
+- **Rubric v3 → v3.1.** The 10 fixes from calibration round 2 were applied. Round 3 (Morocco, Senegal, Chad; two independent scorers) gave 89% exact agreement and 100% within one level; its findings produced v3.1 (count rules, the two-condition allowance, R30 non-deeptech ventures, items not yet started).
+- **Full scoring.** 18 independent scorers (2 per country, batches grouped differently): 1,179 pairs, 87.4% exact agreement, 99.2% within one level. Three independent adjudicators settled 159 disagreements (76 to A, 76 to B, 1 third level, 6 null) and reviewed 104 cells for consistency under four lead rulings (R36 openness, R52 donor scope, R38 decrees, proxy over default 0). One lead correction (Comoros R31 3 → 2, for consistency).
+- **Simulation and clustering.** 10,000 draws; maturity index from 8 equal-weight pillars; state / market / donor drivers. Three clusters chosen by stability (84% mean membership against 68–73% for 4–7). Research-led was tested as a fourth driver and not used: it is less stable and spreads across all clusters; it is shown as a column instead.
+- **Result.** C1 Leading (market- and state-driven), 14 countries; C2 Emerging (balanced drivers), 13; C3 Nascent (donor-supported), 27. Five borderline countries.
+- **Robustness.** With the brief's weights, 2 countries change cluster; with all size indicators per person, 3–6 do depending on the seed; ranking correlation 0.99 in both. The base clustering is identical across seeds.
+- **Independent check, two rounds.** It found and we fixed: three countries placed in a cluster they fall into less than half the time (now each goes to its most frequent cluster), a robustness check run at too few draws, overstated claims, and display details. Second round: all values match, wording fixed.
+- **Sheet.** The "Deliverable 3 – Country Clusters" tab was filled 4 Dec 2026, 01:13–01:15 (built-in browser): how-to-read notes, cluster summary, 54-country table, robustness checks. Read-back: 1,432 cells, 0 mismatches; no other tab changed. Columns C–E widened and the summary rows wrapped.
+- **Method note:** `deliverable3-method.md`.
+
+**Next (not started):** Deliverable 4 (recommendations), 5 (final report and infographics), 6 (donor mapping, optional).
