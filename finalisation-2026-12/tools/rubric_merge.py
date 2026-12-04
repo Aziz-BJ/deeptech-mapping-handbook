@@ -9,10 +9,17 @@ import json
 import os
 
 
+def _norm(m):
+    """Row keys as bare numbers ("12"), whichever style a scorer used ("R12" or "12")."""
+    return {str(k).lstrip("Rr"): v for k, v in (m or {}).items()}
+
+
 def load_dir(d):
     out = {}
     for p in glob.glob(os.path.join(d, "*.json")):
         x = json.load(open(p, encoding="utf-8"))
+        for k in ("scores", "counts", "funders"):
+            x[k] = _norm(x.get(k))
         out[x["slug"]] = x
     return out
 
@@ -55,6 +62,23 @@ def apply_adjudication(merged, rulings):
             merged[slug]["scores"][str(row)]["final"] = lvl
     return [(s, r) for s, m in merged.items() for r, e in m["scores"].items()
             if e["final"] is None and (e["a"] is not None or e["b"] is not None)]
+
+
+def apply_rulings(merged, rulings):
+    """rulings: {slug: {row: {"level": 0-4|None, "reason": str}}} from the adjudicators.
+
+    A ruling sets the final level, including null (the row is then filled by imputation).
+    The scorers' levels stay as they are, so a cell's range still spans A, B and the ruling.
+    Returns the cells that disagree but have no ruling.
+    """
+    for slug, rows in rulings.items():
+        for row, rl in rows.items():
+            e = merged[slug]["scores"][str(row).lstrip("Rr")]
+            e["final"] = rl["level"]
+            e["ruling"] = rl.get("reason", "")
+            e["adjudicated"] = True
+    return [(s, r) for s, m in merged.items() for r, e in m["scores"].items()
+            if not e.get("adjudicated") and e["a"] != e["b"]]
 
 
 def agreement(merged):

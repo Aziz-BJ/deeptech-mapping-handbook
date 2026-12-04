@@ -49,8 +49,10 @@ def run(rows, rubric, anchors, n=10000, k=None, n_drivers=3, weights=None, varia
     ref = C.ward(Xref, k)
     draws = (C.features(mat[i], {d: v[i] for d, v in prof.items()}) for i in range(n))
     memb, co = C.stability(draws, k, ref)
-    final = C.consensus(co, k)
-    final = C.align(final, ref, k)
+    consensus = C.align(C.consensus(co, k), ref, k)
+    # Each country goes to the cluster it falls in most often across the draws, so the
+    # reported membership is always the largest of its probabilities.
+    final = memb.argmax(axis=1)
     dom = np.stack([prof[d] for d in use], axis=2).argmax(axis=2)       # [n, c]
     out = {"k": k, "silhouette": sil, "drivers": list(use), "countries": {}}
     for ci, slug in enumerate(slugs):
@@ -66,7 +68,8 @@ def run(rows, rubric, anchors, n=10000, k=None, n_drivers=3, weights=None, varia
             "driver_profile": {d: round(float(np.median(v[:, ci])), 2) for d, v in prof.items()},
             "dominant_driver_prob": {d: round(float((dom[:, ci] == j).mean()), 3)
                                      for j, d in enumerate(use)},
-            "ref_cluster": int(ref[ci]), "cluster": int(final[ci]),
+            "ref_cluster": int(ref[ci]), "consensus_cluster": int(consensus[ci]),
+            "cluster": int(final[ci]),
             "membership": [round(float(x), 3) for x in memb[ci]],
         }
     out["rows_scores"] = {slug: {str(r): [round(float(x), 1) for x in
@@ -87,21 +90,31 @@ def main():
     ap.add_argument("dataset"); ap.add_argument("rubric"); ap.add_argument("anchors")
     ap.add_argument("out"); ap.add_argument("--draws", type=int, default=10000)
     ap.add_argument("--k", type=int); ap.add_argument("--drivers", type=int, default=3)
+    ap.add_argument("--alt27", help="JSON {slug: {alt: n}}: larger startup counts from other sources")
     a = ap.parse_args()
     rows = list(csv.DictReader(open(a.dataset, encoding="utf-8")))
     rubric = json.load(open(a.rubric, encoding="utf-8"))
     anchors = {int(r): v for r, v in json.load(open(a.anchors, encoding="utf-8")).items()}
-    res = run(rows, rubric, anchors, n=a.draws, k=a.k, n_drivers=a.drivers)
+    alt27 = None
+    if a.alt27:
+        alt27 = {s: v["alt"] for s, v in json.load(open(a.alt27, encoding="utf-8")).items()}
+    res = run(rows, rubric, anchors, n=a.draws, k=a.k, n_drivers=a.drivers, alt27=alt27)
     base = [res["countries"][s]["cluster"] for s in sorted(res["countries"])]
     sens = {}
     for name, kw in (("brief_weights", {"weights": BRIEF_WEIGHTS}),
                      ("all_per_person", {"variant": VARIANT_ALL_PC})):
-        alt = run(rows, rubric, anchors, n=min(a.draws, 2000), k=res["k"],
-                  n_drivers=a.drivers, **kw)
-        lab = [alt["countries"][s]["cluster"] for s in sorted(alt["countries"])]
-        sens[name] = {"adjusted_rand_vs_base": round(adjusted_rand(base, lab), 3),
-                      "maturity_median": {s: alt["countries"][s]["maturity"][1]
-                                          for s in alt["countries"]}}
+        alt = run(rows, rubric, anchors, n=a.draws, k=res["k"],
+                  n_drivers=a.drivers, alt27=alt27, **kw)
+        S = sorted(alt["countries"])
+        lab = C.align(np.array([alt["countries"][s]["cluster"] for s in S]),
+                      np.array(base), res["k"])
+        from scipy.stats import spearmanr
+        sens[name] = {"adjusted_rand_vs_base": round(adjusted_rand(base, list(lab)), 3),
+                      "rank_correlation": round(float(spearmanr(
+                          [res["countries"][s]["maturity"][1] for s in S],
+                          [alt["countries"][s]["maturity"][1] for s in S]).correlation), 3),
+                      "cluster": {s: int(l) for s, l in zip(S, lab)},
+                      "maturity_median": {s: alt["countries"][s]["maturity"][1] for s in S}}
     res["sensitivity"] = sens
     json.dump(res, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("k =", res["k"], "silhouette", res["silhouette"])
